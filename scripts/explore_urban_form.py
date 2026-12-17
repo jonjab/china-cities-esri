@@ -14,6 +14,7 @@ from pathlib import Path
 
 from china_cities_esri.config import load_config
 from china_cities_esri.explore import (
+    add_database_connections,
     add_folder_connection,
     inspect_geojson_files,
     inspect_tabular_files,
@@ -22,6 +23,7 @@ from china_cities_esri.explore import (
     scan_filesystem,
     walk_arcpy_datasets,
 )
+from china_cities_esri.gdb_audit import audit_geodatabases, render_gdb_audit_markdown
 from china_cities_esri.pro_env import require_arcpy
 
 
@@ -93,7 +95,9 @@ def main() -> int:
     print(f"Target: {target_dir}")
 
     connection_status: str | None = None
+    database_connection_status: str | None = None
     arcpy = None
+    aprx = None
     if not args.skip_aprx:
         arcpy = require_arcpy()
         aprx = arcpy.mp.ArcGISProject(str(aprx_path))
@@ -105,15 +109,38 @@ def main() -> int:
         except RuntimeError:
             arcpy = None
         connection_status = "Skipped (--skip-aprx)"
+        database_connection_status = "Skipped (--skip-aprx)"
 
     print("Scanning filesystem...")
     scan = scan_filesystem(target_dir)
 
+    if aprx is not None:
+        gdb_abs_paths = [(target_dir / rel).resolve() for rel in scan.gdb_paths]
+        local_default_gdb = aprx_path.parent / f"{aprx_path.stem}.gdb"
+        database_connection_status = add_database_connections(
+            aprx,
+            gdb_abs_paths,
+            default_gdb=local_default_gdb if local_default_gdb.exists() else None,
+        )
+        print(f"Database connections: {database_connection_status}")
+
     datasets = []
     arcpy_warnings: list[str] = []
+    gdb_audit_lines: list[str] | None = None
     if arcpy is not None:
         print("Cataloging GIS datasets with arcpy.da.Walk...")
         datasets, arcpy_warnings = walk_arcpy_datasets(target_dir, arcpy)
+
+        if scan.gdb_paths:
+            print(f"Auditing {len(scan.gdb_paths)} geodatabases for datasets & exact duplicates...")
+            gdb_audit = audit_geodatabases(
+                target_dir,
+                scan.gdb_paths,
+                arcpy,
+                progress_fn=print,
+            )
+            gdb_audit_lines = render_gdb_audit_markdown(gdb_audit)
+            arcpy_warnings.extend(gdb_audit.warnings)
 
     seen_rel = {d.rel_path for d in datasets}
     for gj in inspect_geojson_files(target_dir, scan.files):
@@ -128,6 +155,8 @@ def main() -> int:
         tabular_previews=tabular_previews,
         aprx_path=aprx_path,
         connection_status=connection_status,
+        database_connection_status=database_connection_status,
+        gdb_audit_lines=gdb_audit_lines,
         extra_warnings=arcpy_warnings,
     )
 

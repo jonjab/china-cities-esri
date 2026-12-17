@@ -532,6 +532,61 @@ def add_folder_connection(
     return f"Added and saved (`{new_conn['connectionString']}`)"
 
 
+def add_database_connections(
+    aprx: Any,
+    gdb_paths: list[Path],
+    default_gdb: Path | None = None,
+) -> str:
+    """Add all `.gdb` paths to `aprx.databases` if not already present.
+
+    Returns a short status message.
+    """
+    existing = list(getattr(aprx, "databases", None) or [])
+    seen: set[str] = set()
+    has_default = False
+    for db in existing:
+        db_path = db.get("databasePath", "")
+        if db_path:
+            seen.add(os.path.normcase(os.path.abspath(db_path)))
+        if db.get("isDefaultDatabase"):
+            has_default = True
+
+    default_norm = (
+        os.path.normcase(os.path.abspath(str(default_gdb))) if default_gdb is not None else None
+    )
+
+    added = 0
+    for gdb in gdb_paths:
+        resolved = gdb.resolve()
+        norm = os.path.normcase(os.path.abspath(str(resolved)))
+        if norm in seen:
+            continue
+        seen.add(norm)
+        is_default = bool(not has_default and default_norm and norm == default_norm)
+        if is_default:
+            has_default = True
+        existing.append(
+            {
+                "databasePath": str(resolved),
+                "isDefaultDatabase": is_default,
+            }
+        )
+        added += 1
+
+    if added == 0:
+        return f"All {len(gdb_paths)} geodatabase(s) already connected"
+
+    if getattr(aprx, "isReadOnly", False):
+        return (
+            f"Skipped saving {added} new database connection(s) "
+            "(APRX is read-only—close ArcGIS Pro or run from Pro's Python window)"
+        )
+
+    aprx.updateDatabases(existing, True)
+    aprx.save()
+    return f"Added {added} geodatabase(s); total connected: {len(existing)}"
+
+
 def _md_escape(text: str) -> str:
     return text.replace("|", "\\|").replace("\n", " ")
 
@@ -543,6 +598,8 @@ def render_markdown_report(
     tabular_previews: list[TabularPreview],
     aprx_path: Path | None = None,
     connection_status: str | None = None,
+    database_connection_status: str | None = None,
+    gdb_audit_lines: list[str] | None = None,
     extra_warnings: list[str] | None = None,
     generated_at: datetime | None = None,
 ) -> str:
@@ -565,6 +622,8 @@ def render_markdown_report(
         lines.append(f"- **ArcGIS Pro Project:** `{aprx_path}`")
     if connection_status is not None:
         lines.append(f"- **Folder Connection Status:** {connection_status}")
+    if database_connection_status is not None:
+        lines.append(f"- **Database Connections Status:** {database_connection_status}")
 
     lines.extend(
         [
@@ -605,6 +664,9 @@ def render_markdown_report(
         for gdb in scan.gdb_paths:
             lines.append(f"- `{gdb}`")
         lines.append("")
+
+    if gdb_audit_lines:
+        lines.extend(gdb_audit_lines)
 
     lines.extend(
         [

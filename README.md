@@ -14,6 +14,8 @@ Python scripts and helpers for working with ArcGIS Pro (`.aprx` / `arcpy`) proje
 │   └── inspect_aprx.py        # Starter ArcPy script: lists maps, layers, broken links, layouts
 ├── src/china_cities_esri/
 │   ├── config.py                # Cross-platform JSON config loader
+│   ├── explore.py               # Folder/database connections, filesystem scan & report renderer
+│   ├── gdb_audit.py             # File Geodatabase dataset inventory & exact duplicate checker
 │   └── pro_env.py               # Safe arcpy import wrapper
 ├── tests/                       # Pure-Python unit tests runnable on Linux or Windows
 └── windows/
@@ -51,12 +53,12 @@ Keep scripts compatible with Python 3.9+ and standard-library-only runtime impor
    ```powershell
    .\windows\run_pro.ps1 scripts\inspect_aprx.py
    ```
-4. Connect `urban_form` (`../`) to the `.aprx` and generate `project/urban_form_report.md` (run from `project/`):
+4. Connect `urban_form` (`../`) and all discovered File Geodatabases to the `.aprx`, check for exact duplicate datasets, and generate `project/urban_form_report.md` (run from `project/`):
    ```bat
    cd project
    ..\windows\run_pro.bat ..\scripts\explore_urban_form.py
    ```
-   *(Close ArcGIS Pro first if you want the script to save the new folder connection into the `.aprx`, or pass `--target` / `--output` to customize paths.)*
+   *(Close ArcGIS Pro first if you want the script to save the new folder/database connections into the `.aprx`, or pass `--target` / `--output` to customize paths.)*
 
 ## Daily Loop
 
