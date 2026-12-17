@@ -18,9 +18,22 @@ SKIP_DIR_NAMES = {
     ".ruff_cache",
     ".venv",
     "__pycache__",
+    "GpMessages",
     "ImportLog",
     "Index",
     "node_modules",
+}
+
+NON_GIS_EXTENSIONS = {
+    ".bat",
+    ".gitignore",
+    ".lock",
+    ".md",
+    ".ps1",
+    ".py",
+    ".toml",
+    ".yaml",
+    ".yml",
 }
 
 TABULAR_EXTENSIONS = {".csv", ".tsv"}
@@ -377,6 +390,8 @@ def walk_arcpy_datasets(
 
         for fname in sorted(filenames):
             full_f = Path(dirpath) / fname
+            if full_f.suffix.lower() in NON_GIS_EXTENSIONS:
+                continue
             key = os.path.normcase(str(full_f))
             if key in seen_paths:
                 continue
