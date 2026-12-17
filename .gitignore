@@ -15,7 +15,7 @@ config.local.json
 config.json
 
 # ArcGIS Pro binary / workspace / lock / temp artifacts
-# *.aprx
+*.aprx
 *.aprx.backup*
 *.atbx
 *.gdb/
