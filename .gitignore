@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Local environment / Windows machine paths
+.env
+config.local.json
+config.json
+
+# ArcGIS Pro binary / workspace / lock / temp artifacts
+*.aprx
+*.aprx.backup*
+*.atbx
+*.gdb/
+*.lock
+!uv.lock
+*.lyrx
+*.mapx
+*.pagx
+*.ppkx
+*.sde
+ImportLog/
+Index/
+p20/
+*.log
