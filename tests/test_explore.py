@@ -54,7 +54,30 @@ def test_resolve_target_folder_finds_urban_form_sibling_or_ancestor(tmp_path: Pa
     assert resolved2 == uf2.resolve()
 
 
+def test_resolve_target_folder_finds_deeper_and_variant_names(tmp_path: Path) -> None:
+    # Layout 3: "Urban Form"/repos/china-cities-esri/project/hello_world.aprx
+    uf_space = tmp_path / "Urban Form"
+    proj3 = uf_space / "repos" / "china-cities-esri" / "project"
+    proj3.mkdir(parents=True)
+    aprx3 = proj3 / "hello_world.aprx"
+    aprx3.write_bytes(b"")
+
+    assert resolve_target_folder(None, aprx_path=aprx3, cwd=proj3) == uf_space.resolve()
+
+
+def test_resolve_target_folder_fallback_goes_above_repo(tmp_path: Path) -> None:
+    # Fallback when no folder is named urban_form: goes above the repo folder
+    custom_root = tmp_path / "my_data_root"
+    proj4 = custom_root / "china-cities-esri" / "project"
+    proj4.mkdir(parents=True)
+    aprx4 = proj4 / "hello_world.aprx"
+    aprx4.write_bytes(b"")
+
+    assert resolve_target_folder(None, aprx_path=aprx4, cwd=proj4) == custom_root.resolve()
+
+
 def test_scan_filesystem_skips_gdb_internals_and_git(tmp_path: Path) -> None:
+
     (tmp_path / ".git").mkdir()
     (tmp_path / ".git" / "config").write_text("x", encoding="utf-8")
 

@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import json
 import os
+import re
 from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -81,6 +82,10 @@ def format_bytes(num_bytes: int) -> str:
     return f"{num_bytes} B"
 
 
+def _norm_name(name: str) -> str:
+    return re.sub(r"[\s\-]+", "_", name.strip().lower())
+
+
 def resolve_target_folder(
     target_arg: Path | None,
     aprx_path: Path,
@@ -93,21 +98,28 @@ def resolve_target_folder(
 
     cur = (cwd or Path.cwd()).resolve()
     proj_dir = aprx_path.resolve().parent
-    wanted = target_name.lower()
+    wanted = _norm_name(target_name)
 
-    candidates = [
-        cur.parent,
-        cur.parent / target_name,
-        proj_dir.parent,
-        proj_dir.parent / target_name,
-        proj_dir.parent.parent,
-        proj_dir.parent.parent / target_name,
-    ]
+    ancestors: list[Path] = []
+    for base in (proj_dir, cur):
+        for level in (base, *base.parents[:3]):
+            if level not in ancestors:
+                ancestors.append(level)
 
-    for candidate in candidates:
-        if candidate.is_dir() and candidate.name.lower() == wanted:
-            return candidate.resolve()
+    # 1. Check ancestor directories themselves and their direct child directories
+    for anc in ancestors:
+        if anc != proj_dir and _norm_name(anc.name) == wanted:
+            return anc.resolve()
+        try:
+            for child in sorted(anc.iterdir()):
+                if child.is_dir() and _norm_name(child.name) == wanted:
+                    return child.resolve()
+        except OSError:
+            continue
 
+    # 2. Fallback: go up above the repo folder (project/ -> repo/ -> parent/)
+    if proj_dir.parent.parent != proj_dir.parent:
+        return proj_dir.parent.parent.resolve()
     return proj_dir.parent.resolve()
 
 
