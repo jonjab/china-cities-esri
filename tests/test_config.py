@@ -57,3 +57,20 @@ def test_require_arcpy_raises_helpful_error_on_linux() -> None:
     except ImportError:
         with pytest.raises(RuntimeError, match="ArcGIS Pro's Python"):
             require_arcpy()
+
+
+def test_load_config_anchors_relative_paths_to_config_dir(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.delenv("CHINA_CITIES_CONFIG", raising=False)
+    proj_dir = tmp_path / "project"
+    proj_dir.mkdir()
+    aprx = proj_dir / "hello_world.aprx"
+    aprx.write_bytes(b"fake")
+    (tmp_path / "config.local.json").write_text(
+        json.dumps({"aprx_path": "project/hello_world.aprx"}), encoding="utf-8"
+    )
+
+    monkeypatch.chdir(proj_dir)
+    cfg = load_config(repo_root=tmp_path)
+    assert cfg.aprx_path == aprx.resolve()

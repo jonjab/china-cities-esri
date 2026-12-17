@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import os
 from dataclasses import dataclass
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 from typing import Any
 
 DEFAULT_CONFIG_CANDIDATES = ("config.local.json", "config.json")
@@ -21,7 +21,7 @@ class ProjectConfig:
     extra: dict[str, Any] | None = None
 
     @classmethod
-    def from_dict(cls, data: dict[str, Any]) -> ProjectConfig:
+    def from_dict(cls, data: dict[str, Any], base_dir: Path | None = None) -> ProjectConfig:
         aprx_raw = data.get("aprx_path")
         if not aprx_raw:
             raise ValueError("Config must define a non-empty 'aprx_path'.")
@@ -29,10 +29,19 @@ class ProjectConfig:
         known = {"aprx_path", "default_gdb", "output_dir"}
         extra = {k: v for k, v in data.items() if k not in known}
 
+        def _resolve(raw: str) -> Path:
+            p = Path(raw)
+            if p.is_absolute() or PureWindowsPath(raw).is_absolute() or base_dir is None:
+                return p
+            anchored = (base_dir / p).resolve()
+            if anchored.exists() or not p.exists():
+                return anchored
+            return p.resolve()
+
         return cls(
-            aprx_path=Path(aprx_raw),
-            default_gdb=Path(data["default_gdb"]) if data.get("default_gdb") else None,
-            output_dir=Path(data["output_dir"]) if data.get("output_dir") else None,
+            aprx_path=_resolve(aprx_raw),
+            default_gdb=_resolve(data["default_gdb"]) if data.get("default_gdb") else None,
+            output_dir=_resolve(data["output_dir"]) if data.get("output_dir") else None,
             extra=extra or None,
         )
 
@@ -80,4 +89,4 @@ def load_config(
         data = json.load(fh)
     if not isinstance(data, dict):
         raise TypeError(f"Expected JSON object in {path}, got {type(data).__name__}.")
-    return ProjectConfig.from_dict(data)
+    return ProjectConfig.from_dict(data, base_dir=path.resolve().parent)
