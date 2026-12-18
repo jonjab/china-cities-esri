@@ -50,7 +50,13 @@ class Toolbox:
     def __init__(self) -> None:
         self.label = "Shelley Tools"
         self.alias = "shelley_tools"
-        self.tools = [AskShelley, GitPullRepo, AddGeoreferencedScans, SortRastersByExtent]
+        self.tools = [
+            AskShelley,
+            GitPullRepo,
+            AddGeoreferencedScans,
+            SortRastersByExtent,
+            CreateRasterBoundingBoxes,
+        ]
 
 
 class AskShelley:
@@ -464,6 +470,105 @@ class SortRastersByExtent:
             messages.addWarningMessage(warn)
 
         parameters[2].value = len(res.sorted_layers)
+
+    def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+
+class CreateRasterBoundingBoxes:
+    """Create bounding boxes for all raster layers in default GDB and symbolize 10 pt green."""
+
+    def __init__(self) -> None:
+        self.label = "Create Raster Bounding Boxes"
+        self.description = (
+            "Create a polygon feature class in the default geodatabase with a bounding box "
+            "for each raster layer in the map, add it on top, and symbolize with a 10 pt "
+            "bright green border."
+        )
+        self.canRunInBackground = False
+
+    def getParameterInfo(self) -> list[arcpy.Parameter]:
+        p_map = arcpy.Parameter(
+            displayName="Map Name (optional, defaults to active/first map)",
+            name="map_name",
+            datatype="GPString",
+            parameterType="Optional",
+            direction="Input",
+        )
+
+        p_fc = arcpy.Parameter(
+            displayName="Output Feature Class Name (in Default GDB)",
+            name="fc_name",
+            datatype="GPString",
+            parameterType="Required",
+            direction="Input",
+        )
+        p_fc.value = "agsl_scans_bboxes"
+
+        p_width = arcpy.Parameter(
+            displayName="Border Width (pt)",
+            name="outline_width_pt",
+            datatype="GPDouble",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_width.value = 10.0
+
+        p_save = arcpy.Parameter(
+            displayName="Save Project (.aprx) Afterward",
+            name="save_project",
+            datatype="GPBoolean",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_save.value = True
+
+        p_out = arcpy.Parameter(
+            displayName="Output Feature Class",
+            name="output_fc",
+            datatype="DEFeatureClass",
+            parameterType="Derived",
+            direction="Output",
+        )
+
+        return [p_map, p_fc, p_width, p_save, p_out]
+
+    def isLicensed(self) -> bool:
+        return True
+
+    def updateParameters(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def updateMessages(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def execute(self, parameters: list[arcpy.Parameter], messages) -> None:
+        map_tools = _load_map_tools()
+        map_name = (parameters[0].valueAsText or "").strip() or None
+        fc_name = (parameters[1].valueAsText or "agsl_scans_bboxes").strip()
+        outline_width = float(parameters[2].value if parameters[2].value is not None else 10.0)
+        save_project = bool(parameters[3].value)
+
+        aprx = arcpy.mp.ArcGISProject("CURRENT")
+        res = map_tools.create_raster_bounding_boxes(
+            aprx,
+            map_name=map_name,
+            fc_name=fc_name,
+            outline_width_pt=outline_width,
+            save_if_disk=save_project,
+            arcpy=arcpy,
+        )
+
+        messages.addMessage(
+            f"Created {res.feature_count} bounding box(es) in {res.fc_path} "
+            f"and added '{res.layer_name}' on top of '{res.map_name}'."
+        )
+        for skipped in res.skipped_layers:
+            messages.addMessage(f"  Skipped non-raster/no-extent layer: {skipped}")
+        for warn in res.warnings:
+            messages.addWarningMessage(warn)
+
+        parameters[4].value = res.fc_path
 
     def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
         return

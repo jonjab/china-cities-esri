@@ -101,6 +101,17 @@ class SortResult:
     warnings: list[str] = field(default_factory=list)
 
 
+@dataclass
+class BBoxResult:
+    map_name: str
+    fc_path: str
+    layer_name: str
+    feature_count: int
+    skipped_layers: list[str] = field(default_factory=list)
+    saved: bool = False
+    warnings: list[str] = field(default_factory=list)
+
+
 def _extent_area_deg2(ext: Any, arcpy: Any = None) -> float:
     """Compute a latitude-corrected area metric comparable across CRSs."""
     wgs_ext = ext
@@ -167,6 +178,180 @@ def _layer_extent_area(lyr: Any, arcpy: Any) -> float | None:
     return None
 
 
+def _resolve_target_map(aprx: Any, map_name: str | None = None) -> Any:
+    if map_name:
+        matches = list(aprx.listMaps(map_name) or [])
+        if not matches:
+            raise ValueError(f"Map '{map_name}' not found in project.")
+        return matches[0]
+    active = getattr(aprx, "activeMap", None)
+    if active is not None:
+        return active
+    maps = list(aprx.listMaps() or [])
+    if not maps:
+        raise ValueError("No maps found in project.")
+    return maps[0]
+
+
+def create_raster_bounding_boxes(
+    aprx: Any,
+    *,
+    map_name: str | None = None,
+    fc_name: str = "agsl_scans_bboxes",
+    layer_name: str | None = None,
+    outline_width_pt: float = 10.0,
+    outline_rgb: tuple[int, int, int, int] = (0, 255, 0, 100),
+    save_if_disk: bool = True,
+    arcpy: Any = None,
+) -> BBoxResult:
+    """Create a polygon FC of raster bounding boxes in default GDB and add it to the map."""
+    if arcpy is None:
+        raise RuntimeError("arcpy is required to create bounding box feature classes.")
+
+    arcpy_err = getattr(arcpy, "ExecuteError", RuntimeError)
+    handled = (arcpy_err, AttributeError, RuntimeError, OSError, ValueError, TypeError)
+
+    target_map = _resolve_target_map(aprx, map_name)
+    default_gdb = getattr(aprx, "defaultGeodatabase", None)
+    if not default_gdb:
+        raise ValueError("Project has no default geodatabase configured.")
+
+    fc_path = os.path.join(str(default_gdb), fc_name)
+    if arcpy.Exists(fc_path):
+        arcpy.management.Delete(fc_path)
+
+    sr_4326 = arcpy.SpatialReference(4326)
+    created = arcpy.management.CreateFeatureclass(
+        str(default_gdb),
+        fc_name,
+        "POLYGON",
+        spatial_reference=sr_4326,
+    )
+    fc_out = str(created.getOutput(0)) if hasattr(created, "getOutput") else str(created)
+
+    arcpy.management.AddField(fc_out, "layer_name", "TEXT", field_length=255)
+    arcpy.management.AddField(fc_out, "source_path", "TEXT", field_length=500)
+    arcpy.management.AddField(fc_out, "crs_name", "TEXT", field_length=255)
+    arcpy.management.AddField(fc_out, "epsg", "LONG")
+    arcpy.management.AddField(fc_out, "area_deg2", "DOUBLE")
+
+    skipped: list[str] = []
+    rows_to_insert: list[tuple[Any, str, str, str, int | None, float]] = []
+
+    for lyr in list(target_map.listLayers() or []):
+        if _is_basemap_or_web_layer(lyr) or getattr(lyr, "isGroupLayer", False):
+            continue
+        lyr_name = str(getattr(lyr, "name", "(unnamed)"))
+        if getattr(lyr, "isRasterLayer", None) is False:
+            skipped.append(lyr_name)
+            continue
+
+        ds = None
+        try:
+            if lyr.supports("DATASOURCE"):
+                ds = lyr.dataSource
+        except handled:
+            ds = None
+        if not ds:
+            skipped.append(lyr_name)
+            continue
+
+        try:
+            desc = arcpy.Describe(str(ds))
+            ext = getattr(desc, "extent", None)
+            if ext is None:
+                skipped.append(lyr_name)
+                continue
+            raster_sr = getattr(desc, "spatialReference", None)
+            _, sr_name, epsg = has_defined_spatial_reference(desc)
+            ring = arcpy.Array(
+                [
+                    ext.lowerLeft,
+                    ext.lowerRight,
+                    ext.upperRight,
+                    ext.upperLeft,
+                    ext.lowerLeft,
+                ]
+            )
+            poly = arcpy.Polygon(ring, raster_sr) if raster_sr is not None else arcpy.Polygon(ring)
+            if raster_sr is not None and getattr(raster_sr, "factoryCode", None) != 4326:
+                poly = poly.projectAs(sr_4326)
+            area = _extent_area_deg2(ext, arcpy=arcpy)
+            rows_to_insert.append(
+                (poly, lyr_name[:255], str(ds)[:500], sr_name[:255], epsg, float(area))
+            )
+        except handled:
+            skipped.append(lyr_name)
+
+    with arcpy.da.InsertCursor(
+        fc_out,
+        ["SHAPE@", "layer_name", "source_path", "crs_name", "epsg", "area_deg2"],
+    ) as cursor:
+        for row in rows_to_insert:
+            cursor.insertRow(row)
+
+    # Reuse existing layer pointing to fc_out if present, else add it
+    bbox_layer = None
+    norm_fc = os.path.normcase(os.path.abspath(fc_out))
+    for existing in list(target_map.listLayers() or []):
+        try:
+            if (
+                existing.supports("DATASOURCE")
+                and existing.dataSource
+                and os.path.normcase(os.path.abspath(str(existing.dataSource))) == norm_fc
+            ):
+                bbox_layer = existing
+                break
+        except handled:
+            continue
+
+    if bbox_layer is None:
+        added = target_map.addDataFromPath(fc_out)
+        bbox_layer = added[0] if isinstance(added, list) else added
+
+    if layer_name:
+        bbox_layer.name = layer_name
+
+    # Put bounding boxes on top of all layers in the map
+    current_layers = list(target_map.listLayers() or [])
+    if (
+        current_layers
+        and bbox_layer is not None
+        and _layer_id(current_layers[0]) != _layer_id(bbox_layer)
+    ):
+        target_map.moveLayer(current_layers[0], bbox_layer, "BEFORE")
+
+    warnings: list[str] = []
+    try:
+        sym = bbox_layer.symbology
+        if hasattr(sym, "updateRenderer"):
+            sym.updateRenderer("SimpleRenderer")
+        sym.renderer.symbol.color = {"RGB": [0, 0, 0, 0]}
+        sym.renderer.symbol.outlineColor = {"RGB": list(outline_rgb)}
+        sym.renderer.symbol.outlineWidth = float(outline_width_pt)
+        bbox_layer.symbology = sym
+    except handled as exc:
+        warnings.append(f"Created feature class, but failed to apply symbology: {exc}")
+
+    saved = False
+    if save_if_disk and not getattr(aprx, "isReadOnly", False):
+        try:
+            aprx.save()
+            saved = True
+        except handled as exc:
+            warnings.append(f"Could not auto-save APRX: {exc}")
+
+    return BBoxResult(
+        map_name=target_map.name,
+        fc_path=fc_out,
+        layer_name=str(getattr(bbox_layer, "name", fc_name)),
+        feature_count=len(rows_to_insert),
+        skipped_layers=skipped,
+        saved=saved,
+        warnings=warnings,
+    )
+
+
 def sort_map_rasters_by_extent(
     aprx: Any,
     *,
@@ -178,18 +363,7 @@ def sort_map_rasters_by_extent(
     arcpy_err = getattr(arcpy, "ExecuteError", RuntimeError) if arcpy is not None else RuntimeError
     handled = (arcpy_err, AttributeError, RuntimeError, OSError, ValueError)
 
-    if map_name:
-        matches = list(aprx.listMaps(map_name) or [])
-        if not matches:
-            raise ValueError(f"Map '{map_name}' not found in project.")
-        target_map = matches[0]
-    else:
-        target_map = getattr(aprx, "activeMap", None)
-        if target_map is None:
-            maps = list(aprx.listMaps() or [])
-            if not maps:
-                raise ValueError("No maps found in project.")
-            target_map = maps[0]
+    target_map = _resolve_target_map(aprx, map_name)
 
     all_layers = list(target_map.listLayers() or [])
     result = SortResult(map_name=target_map.name)

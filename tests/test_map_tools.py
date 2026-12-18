@@ -5,6 +5,7 @@ from pathlib import Path
 from china_cities_esri.map_tools import (
     GeorefRaster,
     add_rasters_to_map,
+    create_raster_bounding_boxes,
     find_georeferenced_rasters,
     resolve_agsl_scans_dir,
     sort_map_rasters_by_extent,
@@ -214,3 +215,172 @@ def test_sort_map_rasters_by_extent_puts_smallest_on_top_largest_on_bottom() -> 
         "big",
         "World Topographic Map",
     ]
+
+
+def test_create_raster_bounding_boxes_creates_fc_and_symbolizes_green(tmp_path: Path) -> None:
+    gdb_path = tmp_path / "hello_world.gdb"
+    gdb_path.mkdir()
+
+    class _SR:
+        def __init__(self, code: int, name: str) -> None:
+            self.factoryCode = code
+            self.name = name
+
+    class _Extent:
+        def __init__(self, xmin: float, ymin: float, xmax: float, ymax: float) -> None:
+            self.XMin = xmin
+            self.YMin = ymin
+            self.XMax = xmax
+            self.YMax = ymax
+            self.lowerLeft = (xmin, ymin)
+            self.lowerRight = (xmax, ymin)
+            self.upperRight = (xmax, ymax)
+            self.upperLeft = (xmin, ymax)
+
+    class _Polygon:
+        def __init__(self, ring, sr=None) -> None:
+            self.ring = ring
+            self.sr = sr
+
+        def projectAs(self, target_sr):
+            return _Polygon(self.ring, target_sr)
+
+    class _Symbol:
+        def __init__(self) -> None:
+            self.color = None
+            self.outlineColor = None
+            self.outlineWidth = None
+
+    class _Renderer:
+        def __init__(self) -> None:
+            self.symbol = _Symbol()
+
+    class _Symbology:
+        def __init__(self) -> None:
+            self.renderer = _Renderer()
+
+        def updateRenderer(self, name: str) -> None:
+            assert name == "SimpleRenderer"
+
+    class _Layer:
+        def __init__(self, name: str, ds: str, *, is_raster: bool = True) -> None:
+            self.name = name
+            self.longName = name
+            self.dataSource = ds
+            self.isBasemapLayer = False
+            self.isWebLayer = False
+            self.isGroupLayer = False
+            self.isRasterLayer = is_raster
+            self.symbology = _Symbology()
+
+        def supports(self, prop: str) -> bool:
+            return prop == "DATASOURCE"
+
+    class _Map:
+        def __init__(self, name: str, layers: list[_Layer]) -> None:
+            self.name = name
+            self._layers = layers
+
+        def listLayers(self):
+            return list(self._layers)
+
+        def addDataFromPath(self, path: str) -> _Layer:
+            lyr = _Layer(Path(path).name, path, is_raster=False)
+            self._layers.append(lyr)
+            return lyr
+
+        def moveLayer(self, ref: _Layer, mov: _Layer, pos: str) -> None:
+            self._layers.remove(mov)
+            idx = self._layers.index(ref)
+            self._layers.insert(idx if pos == "BEFORE" else idx + 1, mov)
+
+    class _Aprx:
+        def __init__(self, m: _Map) -> None:
+            self.activeMap = m
+            self.defaultGeodatabase = str(gdb_path)
+            self.isReadOnly = False
+            self.saved = False
+
+        def listMaps(self, wildcard: str = "*"):
+            return [self.activeMap]
+
+        def save(self) -> None:
+            self.saved = True
+
+    inserted_rows: list[tuple] = []
+
+    class _InsertCursor:
+        def __init__(self, fc, fields) -> None:
+            self.fc = fc
+            self.fields = fields
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args) -> None:
+            return None
+
+        def insertRow(self, row) -> None:
+            inserted_rows.append(tuple(row))
+
+    class _Management:
+        @staticmethod
+        def Delete(path: str) -> None:
+            return None
+
+        @staticmethod
+        def CreateFeatureclass(out_gdb, name, geom_type, spatial_reference=None):
+            assert geom_type == "POLYGON"
+            return str(Path(out_gdb) / name)
+
+        @staticmethod
+        def AddField(*args, **kwargs) -> None:
+            return None
+
+    class _FakeArcpy:
+        ExecuteError = RuntimeError
+        management = _Management()
+
+        class da:
+            InsertCursor = _InsertCursor
+
+        @staticmethod
+        def Exists(path: str) -> bool:
+            return False
+
+        @staticmethod
+        def SpatialReference(code: int):
+            return _SR(code, f"EPSG_{code}")
+
+        @staticmethod
+        def Array(items):
+            return list(items)
+
+        @staticmethod
+        def Polygon(ring, sr=None):
+            return _Polygon(ring, sr)
+
+        @staticmethod
+        def Describe(path: str):
+            class _D:
+                extent = _Extent(104.0, 30.6, 104.1, 30.7)
+                spatialReference = _SR(32648, "WGS_1984_UTM_Zone_48N")
+
+            return _D()
+
+    r_layer = _Layer("chengdu_1975.jpg", "C:/scans/chengdu_1975.jpg", is_raster=True)
+    m = _Map("agsl_scans_georeferenced", [r_layer])
+    aprx = _Aprx(m)
+
+    res = create_raster_bounding_boxes(aprx, arcpy=_FakeArcpy())
+    assert res.feature_count == 1
+    assert res.saved is True
+    assert len(inserted_rows) == 1
+    assert inserted_rows[0][1] == "chengdu_1975.jpg"
+    assert inserted_rows[0][4] == 32648
+
+    top_layer = m.listLayers()[0]
+    assert top_layer.name == "agsl_scans_bboxes"
+    assert top_layer.symbology.renderer.symbol.color == {"RGB": [0, 0, 0, 0]}
+    assert top_layer.symbology.renderer.symbol.outlineColor == {"RGB": [0, 255, 0, 100]}
+    assert top_layer.symbology.renderer.symbol.outlineWidth == 10.0
