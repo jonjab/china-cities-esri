@@ -1,16 +1,17 @@
 # Data Inventory Report: `urban_form`
 
-- **Generated:** 2026-12-17 15:35:20
+- **Generated:** 2026-12-17 18:22:25
 - **Target Folder:** `C:\Users\jjablonski\Documents\urban_form`
 - **ArcGIS Pro Project:** `C:\Users\jjablonski\Documents\urban_form\shelley_scripts\china-cities-esri\project\hello_world.aprx`
-- **Folder Connection Status:** Added and saved (`C:\Users\jjablonski\Documents\urban_form`)
+- **Folder Connection Status:** Already connected (`C:\Users\jjablonski\Documents\urban_form`)
+- **Database Connections Status:** Skipped saving 49 new database connection(s) (APRX is read-only—close ArcGIS Pro or run from Pro's Python window)
 
 ## Summary
 
 | Metric | Value |
 | --- | ---: |
-| Subfolders | 312 |
-| Regular Files | 25152 |
+| Subfolders | 313 |
+| Regular Files | 25155 |
 | File Geodatabases (`.gdb`) | 50 |
 | Total Size | 613.6 GB |
 | Feature Classes / GeoJSON | 73 |
@@ -46,10 +47,10 @@
 | `.cpg` | 17 | 124 B |
 | `.prj` | 16 | 3.9 KB |
 | `.json` | 13 | 107.4 KB |
+| `.py` | 12 | 107.8 KB |
 | `.txt` | 11 | 19.2 KB |
 | `.cdi` | 10 | 13.7 KB |
 | `.properties` | 10 | 6.0 KB |
-| `.py` | 10 | 72.1 KB |
 | `.sbn` | 10 | 642.9 KB |
 | `.sbx` | 10 | 30.5 KB |
 | `.lyrx` | 9 | 3.2 MB |
@@ -65,8 +66,9 @@
 | `.nit` | 3 | 2.1 KB |
 | `(no ext)` | 2 | 955 B |
 | `.ipynb` | 2 | 79.4 KB |
-| `.md` | 2 | 5.2 KB |
+| `.md` | 2 | 314.3 KB |
 | `.pdf` | 2 | 5.1 MB |
+| `.tmp` | 2 | 128.5 KB |
 | `.apr` | 1 | 2.5 MB |
 | `.bat` | 1 | 816 B |
 | `.clr` | 1 | 132 B |
@@ -82,7 +84,6 @@
 | `.ps1` | 1 | 1.2 KB |
 | `.qmd` | 1 | 1.6 KB |
 | `.thmx` | 1 | 3.0 KB |
-| `.tmp` | 1 | 115.8 KB |
 | `.toml` | 1 | 596 B |
 | `.yaml` | 1 | 1.8 KB |
 
@@ -138,6 +139,2597 @@
 - `shelley_scripts/china-cities-esri/project/hello_world.gdb`
 - `urban_growth_gemini/urban_growth_gemini.gdb`
 - `WebMaps/WebMaps.gdb`
+
+## Geodatabase Inventory & Exact Duplicate Analysis
+
+| Metric | Value |
+| --- | ---: |
+| Total Geodatabases | 50 |
+| Empty Geodatabases | 32 |
+| Total Datasets in Geodatabases | 1091 |
+| Exact Duplicate Datasets | 914 (across 299 group(s)) |
+
+### All Geodatabases Overview
+
+| # | Geodatabase | Size | Datasets | Duplicates |
+| ---: | --- | ---: | ---: | ---: |
+| 1 | `basemap/basemap.gdb` | 176.4 KB | 0 | 0 |
+| 2 | `cities/baicheng/Baicheng.gdb` | 35.0 MB | 6 | 0 |
+| 3 | `cities/baoding/Baoding.gdb` | 176.4 KB | 0 | 0 |
+| 4 | `cities/binzhou/binzhou.gdb` | 176.4 KB | 0 | 0 |
+| 5 | `cities/chengdu/chengdu.gdb` | 1.7 GB | 10 | 0 |
+| 6 | `cities/dongying/MyProject.gdb` | 176.4 KB | 0 | 0 |
+| 7 | `cities/fuxin/Fuxin.gdb` | 176.4 KB | 0 | 0 |
+| 8 | `cities/guilin/Guilin.gdb` | 176.4 KB | 0 | 0 |
+| 9 | `cities/haikou/haikou.gdb` | 176.4 KB | 0 | 0 |
+| 10 | `cities/harbin/WebMaps/WebMaps.gdb` | 16.3 MB | 3 | 0 |
+| 11 | `cities/heyuan/heyuan.gdb` | 176.4 KB | 0 | 0 |
+| 12 | `cities/hohhot/Hohhot/Hohhot.gdb` | 225.2 MB | 11 | 0 |
+| 13 | `cities/hotan/hotan.gdb` | 176.4 KB | 0 | 0 |
+| 14 | `cities/hunchun/hunchun.gdb` | 176.4 KB | 0 | 0 |
+| 15 | `cities/JinanCorridor/JinanCorridor.gdb` | 416.4 MB | 7 | 2 |
+| 16 | `cities/kashgar/kashgar.gdb` | 714.7 KB | 6 | 0 |
+| 17 | `cities/kashgar/kashgar_2.gdb` | 739.8 MB | 7 | 0 |
+| 18 | `cities/kashgar/scratch.gdb` | 292.2 KB | 0 | 0 |
+| 19 | `cities/korla/korla.gdb` | 176.4 KB | 0 | 0 |
+| 20 | `cities/kunming/Kunming.gdb` | 176.4 KB | 0 | 0 |
+| 21 | `cities/lanzhou/lanzhou.gdb` | 176.4 KB | 0 | 0 |
+| 22 | `cities/lianyungang/lianyungang.gdb` | 176.4 KB | 0 | 0 |
+| 23 | `cities/liaoyuan/liaoyuan.gdb` | 176.4 KB | 0 | 0 |
+| 24 | `cities/nanchang/NanchangTraining/NanchangTraining.gdb` | 927.1 MB | 32 | 4 |
+| 25 | `cities/shenyang/shenyang.gdb` | 176.4 KB | 0 | 0 |
+| 26 | `cities/shenzhen/shenzhen_etc/shenzhen_etc.gdb` | 176.4 KB | 0 | 0 |
+| 27 | `cities/shijiazhuang/shijiazhuang.gdb` | 176.4 KB | 0 | 0 |
+| 28 | `cities/urumqi/urumqi.gdb` | 176.4 KB | 0 | 0 |
+| 29 | `cities/weihai/cart-and-crow/Wuhan_thursday/Wuhan_thursday.gdb` | 176.4 KB | 0 | 0 |
+| 30 | `cities/wuhan/Wuhan/Wuhan.gdb` | 176.4 KB | 0 | 0 |
+| 31 | `cities/wuhan/wuhan_1938/wuhan_1938.gdb` | 176.4 KB | 0 | 0 |
+| 32 | `cities/wuhan/wuhan_fresh.gdb` | 796.6 MB | 28 | 3 |
+| 33 | `cities/wuhan/Wuhan_seamless_1938/Wuhan_seamless_1938.gdb` | 176.4 KB | 0 | 0 |
+| 34 | `cities/xiamen/xiamen.gdb` | 434.3 MB | 4 | 1 |
+| 35 | `cities/xian/xian.gdb` | 1.3 GB | 11 | 0 |
+| 36 | `cities/yangzhou/yangzhou/yangzhou.gdb` | 176.4 KB | 0 | 0 |
+| 37 | `cities/zhengzhou/zhengzhou.gdb` | 176.4 KB | 0 | 0 |
+| 38 | `export_topo_db.gdb` | 7.0 GB | 0 | 0 |
+| 39 | `geodatabases/city_groups.gdb` | 1.1 GB | 16 | 1 |
+| 40 | `geodatabases/city_series.gdb` | 176.4 KB | 0 | 0 |
+| 41 | `geodatabases/PlanetComposites.gdb` | 2.3 GB | 39 | 2 |
+| 42 | `organize_flatbed_scans/organize_flatbed_scans.gdb` | 176.4 KB | 0 | 0 |
+| 43 | `ru_topo_model_1977/ru_topo_model.gdb` | 13.1 GB | 301 | 300 |
+| 44 | `ru_topo_model_1977/ru_topo_mosaic_gdb.gdb` | 6.4 GB | 4 | 0 |
+| 45 | `ru_topo_model_1977/TopoMosaicOnly/TopoMosaicOnly.gdb` | 176.4 KB | 0 | 0 |
+| 46 | `russian_topo_mosaic/russian_topo_mosaic.gdb` | 38.1 GB | 600 | 599 |
+| 47 | `russian_topo_mosaic_3/russian_topo_mosaic_3.gdb` | 280.3 MB | 5 | 2 |
+| 48 | `shelley_scripts/china-cities-esri/project/hello_world.gdb` | 176.4 KB | 0 | 0 |
+| 49 | `urban_growth_gemini/urban_growth_gemini.gdb` | 176.4 KB | 0 | 0 |
+| 50 | `WebMaps/WebMaps.gdb` | 359.4 KB | 1 | 0 |
+
+### Exact Duplicate Groups
+
+- **Group 1** (`RasterDataset (1-band U8)`, 33553x21998px, 1 band(s), U8, cell=3x3, 2 copies across same geodatabase, sha256=`74793c4df9aa`):
+  - `cities/JinanCorridor/JinanCorridor.gdb/Segmented_Classed_ISO`
+  - `cities/JinanCorridor/JinanCorridor.gdb/Segmented_Classed_ISO_12040921`
+- **Group 2** (`RasterDataset (1-band U8)`, 11549x8777px, 1 band(s), U8, cell=9.64x9.64, 2 copies across same geodatabase, sha256=`19cc4d20eb95`):
+  - `cities/nanchang/NanchangTraining/NanchangTraining.gdb/Classified_202602131526422238442`
+  - `cities/nanchang/NanchangTraining/NanchangTraining.gdb/Classified_47_15_4_5_25`
+- **Group 3** (`RasterDataset (3-band U8)`, 5758x4351px, 3 band(s), U8, cell=9.668x9.74, 5 copies across 3 geodatabases, sha256=`735ead903707`):
+  - `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112`
+  - `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112_1`
+  - `ru_topo_model_1977/ru_topo_model.gdb/h50112`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h50112`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50112`
+- **Group 4** (`RasterDataset (3-band U8)`, 5622x4337px, 3 band(s), U8, cell=9.9x9.97, 4 copies across 3 geodatabases, sha256=`3bbe899cb360`):
+  - `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5038m_Clip`
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5038`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5038`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5038`
+- **Group 5** (`RasterDataset (3-band U8)`, 5519x4375px, 3 band(s), U8, cell=10.09x9.882, 4 copies across 3 geodatabases, sha256=`f4158962cdbf`):
+  - `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5039n_Clip`
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5039`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5039`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5039`
+- **Group 6** (`RasterDataset (3-band U8)`, 5646x4357px, 3 band(s), U8, cell=9.859x9.885, 4 copies across 3 geodatabases, sha256=`39c63159950b`):
+  - `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5050n_Clip`
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5050`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5050`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5050`
+- **Group 7** (`RasterDataset (3-band U8)`, 8996x4306px, 3 band(s), U8, cell=9.281x9.472, 4 copies across 3 geodatabases, sha256=`a08cce288e75`):
+  - `cities/xiamen/xiamen.gdb/g_50_129_130`
+  - `ru_topo_model_1977/ru_topo_model.gdb/g50129130`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g50129130`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50129130`
+- **Group 8** (`RasterDataset (3-band U8)`, 5662x4359px, 3 band(s), U8, cell=9.833x9.845, 4 copies across 3 geodatabases, sha256=`5ca96c1a7dc0`):
+  - `geodatabases/city_groups.gdb/i5063`
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5063`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5063`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5063`
+- **Group 9** (`RasterDataset (1-band U8)`, 19748x8761px, 1 band(s), U8, cell=3x3, 2 copies across same geodatabase, sha256=`fbdd55d7fbbb`):
+  - `geodatabases/PlanetComposites.gdb/Classified_202608191320347407920`
+  - `geodatabases/PlanetComposites.gdb/Classified_202608191536307099113`
+- **Group 10** (`RasterDataset (3-band U8)`, 6180x4342px, 3 band(s), U8, cell=9.008x9.087, 2 copies across 2 geodatabases, sha256=`ae7156758a04`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_e496m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_e496m_Clip`
+- **Group 11** (`RasterDataset (3-band U8)`, 5723x4361px, 3 band(s), U8, cell=9.726x9.777, 3 copies across 2 geodatabases, sha256=`176c4805a591`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_h4889_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_h4889_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_h4889_Clip`
+- **Group 12** (`RasterDataset (3-band U8)`, 5601x4353px, 3 band(s), U8, cell=9.937x9.93, 3 copies across 2 geodatabases, sha256=`93a79f35632a`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_h4948m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_h4948m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_h4948m_Clip`
+- **Group 13** (`RasterDataset (3-band U8)`, 5668x4380px, 3 band(s), U8, cell=9.82x9.795, 3 copies across 2 geodatabases, sha256=`f3e1f39225dd`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_h4972m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_h4972m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_h4972m_Clip`
+- **Group 14** (`RasterDataset (3-band U8)`, 3697x2915px, 3 band(s), U8, cell=15.05x15.09, 3 copies across 2 geodatabases, sha256=`fab4dfdc7501`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_i51121m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_i51121m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_i51121m_Clip`
+- **Group 15** (`RasterDataset (3-band U8)`, 3713x2900px, 3 band(s), U8, cell=14.99x15.11, 3 copies across 2 geodatabases, sha256=`0003fde79c4c`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_i51133m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_i51133m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_i51133m_Clip`
+- **Group 16** (`RasterDataset (3-band U8)`, 4984x4324px, 3 band(s), U8, cell=11.17x11.18, 3 copies across 2 geodatabases, sha256=`d7f0a5dfba17`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4310_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4310_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4310_Clip`
+- **Group 17** (`RasterDataset (3-band U8)`, 5045x4362px, 3 band(s), U8, cell=11.03x11.03, 3 copies across 2 geodatabases, sha256=`bbd59b586cf1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4319_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4319_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4319_Clip`
+- **Group 18** (`RasterDataset (3-band U8)`, 5053x4375px, 3 band(s), U8, cell=11.01x10.99, 3 copies across 2 geodatabases, sha256=`4798a2bb946a`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4322_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4322_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4322_Clip`
+- **Group 19** (`RasterDataset (3-band U8)`, 5055x4349px, 3 band(s), U8, cell=11.01x11, 3 copies across 2 geodatabases, sha256=`eab6ae276231`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4331_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4331_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4331_Clip`
+- **Group 20** (`RasterDataset (3-band U8)`, 5078x4384px, 3 band(s), U8, cell=10.96x10.91, 3 copies across 2 geodatabases, sha256=`9849f0389992`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4333_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4333_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4333_Clip`
+- **Group 21** (`RasterDataset (3-band U8)`, 5057x4357px, 3 band(s), U8, cell=11.01x10.98, 3 copies across 2 geodatabases, sha256=`49816055908e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4334_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4334_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4334_Clip`
+- **Group 22** (`RasterDataset (3-band U8)`, 5077x4346px, 3 band(s), U8, cell=10.96x10.97, 3 copies across 2 geodatabases, sha256=`2474f47bf326`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4343_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4343_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4343_Clip`
+- **Group 23** (`RasterDataset (3-band U8)`, 5074x4356px, 3 band(s), U8, cell=10.97x10.94, 3 copies across 2 geodatabases, sha256=`fcbce79949b0`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4344_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4344_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4344_Clip`
+- **Group 24** (`RasterDataset (3-band U8)`, 5075x4355px, 3 band(s), U8, cell=10.97x10.94, 3 copies across 2 geodatabases, sha256=`f06b5606ca1b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4345_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4345_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4345_Clip`
+- **Group 25** (`RasterDataset (3-band U8)`, 5041x4313px, 3 band(s), U8, cell=11.04x11.05, 3 copies across 2 geodatabases, sha256=`02ea981e6f22`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4346_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4346_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4346_Clip`
+- **Group 26** (`RasterDataset (3-band U8)`, 4971x4311px, 3 band(s), U8, cell=11.2x11.21, 3 copies across 2 geodatabases, sha256=`90b51ba8571f`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4347_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4347_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4347_Clip`
+- **Group 27** (`RasterDataset (3-band U8)`, 5016x4353px, 3 band(s), U8, cell=11.1x11.1, 3 copies across 2 geodatabases, sha256=`272aa6641bd8`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j438_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j438_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j438_Clip`
+- **Group 28** (`RasterDataset (3-band U8)`, 5009x4355px, 3 band(s), U8, cell=11.11x11.1, 3 copies across 2 geodatabases, sha256=`2bcb5d70fd80`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j439_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j439_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j439_Clip`
+- **Group 29** (`RasterDataset (3-band U8)`, 5209x4367px, 3 band(s), U8, cell=10.69x10.66, 3 copies across 2 geodatabases, sha256=`82a23c1a82f7`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44101_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44101_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44101_Clip`
+- **Group 30** (`RasterDataset (3-band U8)`, 5228x4344px, 3 band(s), U8, cell=10.65x10.71, 3 copies across 2 geodatabases, sha256=`b4cb90646030`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44102_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44102_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44102_Clip`
+- **Group 31** (`RasterDataset (3-band U8)`, 5233x4373px, 3 band(s), U8, cell=10.64x10.64, 3 copies across 2 geodatabases, sha256=`031f7837c112`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44103_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44103_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44103_Clip`
+- **Group 32** (`RasterDataset (3-band U8)`, 5238x4379px, 3 band(s), U8, cell=10.63x10.59, 3 copies across 2 geodatabases, sha256=`60d868db78b6`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44111_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44111_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44111_Clip`
+- **Group 33** (`RasterDataset (3-band U8)`, 5226x4363px, 3 band(s), U8, cell=10.65x10.63, 3 copies across 2 geodatabases, sha256=`7720a81d1e7b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44112_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44112_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44112_Clip`
+- **Group 34** (`RasterDataset (3-band U8)`, 5224x4358px, 3 band(s), U8, cell=10.66x10.64, 3 copies across 2 geodatabases, sha256=`8995d3327f77`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44113_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44113_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44113_Clip`
+- **Group 35** (`RasterDataset (3-band U8)`, 5194x4372px, 3 band(s), U8, cell=10.72x10.7, 3 copies across 2 geodatabases, sha256=`e384c992f6b5`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4487_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4487_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4487_Clip`
+- **Group 36** (`RasterDataset (3-band U8)`, 5714x4381px, 3 band(s), U8, cell=9.742x9.734, 3 copies across 2 geodatabases, sha256=`fbd0dc099d60`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4488_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4488_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4488_Clip`
+- **Group 37** (`RasterDataset (3-band U8)`, 5189x4369px, 3 band(s), U8, cell=10.73x10.71, 3 copies across 2 geodatabases, sha256=`9bbfb11572a6`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4488aa_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4488aa_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4488aa_Clip`
+- **Group 38** (`RasterDataset (3-band U8)`, 5183x4367px, 3 band(s), U8, cell=10.74x10.71, 3 copies across 2 geodatabases, sha256=`136ce492d43b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4489_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4489_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4489_Clip`
+- **Group 39** (`RasterDataset (3-band U8)`, 5201x4355px, 3 band(s), U8, cell=10.7x10.69, 3 copies across 2 geodatabases, sha256=`5f25e16e3e17`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4499_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4499_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4499_Clip`
+- **Group 40** (`RasterDataset (3-band U8)`, 5279x4369px, 3 band(s), U8, cell=10.55x10.52, 3 copies across 2 geodatabases, sha256=`c8b8f4643f69`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j48137m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j48137m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j48137m_Clip`
+- **Group 41** (`RasterDataset (3-band U8)`, 5230x4342px, 3 band(s), U8, cell=10.64x10.72, 3 copies across 2 geodatabases, sha256=`4ab5a8b66e6e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50104_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50104_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50104_Clip`
+- **Group 42** (`RasterDataset (3-band U8)`, 5224x4386px, 3 band(s), U8, cell=10.66x10.61, 3 copies across 2 geodatabases, sha256=`8b2a38a24004`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50105_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50105_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50105_Clip`
+- **Group 43** (`RasterDataset (3-band U8)`, 5245x4364px, 3 band(s), U8, cell=10.61x10.67, 3 copies across 2 geodatabases, sha256=`8ba58fd3d5c2`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50106_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50106_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50106_Clip`
+- **Group 44** (`RasterDataset (3-band U8)`, 5238x4375px, 3 band(s), U8, cell=10.63x10.64, 3 copies across 2 geodatabases, sha256=`a4657dd8ce32`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50107_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50107_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50107_Clip`
+- **Group 45** (`RasterDataset (3-band U8)`, 5313x4365px, 3 band(s), U8, cell=10.48x10.53, 3 copies across 2 geodatabases, sha256=`5053c2ea8435`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50136_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50136_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50136_Clip`
+- **Group 46** (`RasterDataset (3-band U8)`, 5219x4375px, 3 band(s), U8, cell=10.67x10.69, 3 copies across 2 geodatabases, sha256=`0a23296e7d73`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j5092_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j5092_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j5092_Clip`
+- **Group 47** (`RasterDataset (3-band U8)`, 5209x4353px, 3 band(s), U8, cell=10.68x10.75, 3 copies across 2 geodatabases, sha256=`48fd0825af1b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j5095_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j5095_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j5095_Clip`
+- **Group 48** (`RasterDataset (3-band U8)`, 5245x4364px, 3 band(s), U8, cell=10.61x10.67, 3 copies across 2 geodatabases, sha256=`d01e93978e57`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j51_100_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j51_100_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j51_100_Clip`
+- **Group 49** (`RasterDataset (3-band U8)`, 5236x4358px, 3 band(s), U8, cell=10.63x10.68, 3 copies across 2 geodatabases, sha256=`b286e9b9d9ce`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j51_101_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j51_101_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j51_101_Clip`
+- **Group 50** (`RasterDataset (3-band U8)`, 390x4344px, 3 band(s), U8, cell=11.29x11.34, 3 copies across 2 geodatabases, sha256=`f9a8b3d6fd62`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51100m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51100m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51100m_Clip`
+- **Group 51** (`RasterDataset (3-band U8)`, 4937x4378px, 3 band(s), U8, cell=11.27x11.26, 6 copies across 2 geodatabases, sha256=`a72043f69275`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51101m_Clip`
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_101_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51101m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_101_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51101m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_101_Clip`
+- **Group 52** (`RasterDataset (3-band U8)`, 4981x4361px, 3 band(s), U8, cell=11.17x11.25, 3 copies across 2 geodatabases, sha256=`3bfa34307e6b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51112m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51112m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51112m_Clip`
+- **Group 53** (`RasterDataset (3-band U8)`, 4970x4354px, 3 band(s), U8, cell=11.2x11.27, 3 copies across 2 geodatabases, sha256=`88cbd2fe95ab`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51113m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51113m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51113m_Clip`
+- **Group 54** (`RasterDataset (3-band U8)`, 5001x4364px, 3 band(s), U8, cell=11.13x11.18, 3 copies across 2 geodatabases, sha256=`e412598f7ed9`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51129m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51129m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51129m_Clip`
+- **Group 55** (`RasterDataset (3-band U8)`, 4986x4350px, 3 band(s), U8, cell=11.16x11.22, 3 copies across 2 geodatabases, sha256=`4f5e3195707e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51130m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51130m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51130m_Clip`
+- **Group 56** (`RasterDataset (3-band U8)`, 5002x4381px, 3 band(s), U8, cell=11.13x11.08, 3 copies across 2 geodatabases, sha256=`76bc8968cb14`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51142m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51142m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51142m_Clip`
+- **Group 57** (`RasterDataset (3-band U8)`, 4825x4370px, 3 band(s), U8, cell=11.54x11.58, 3 copies across 2 geodatabases, sha256=`2b3a1f8960f6`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5146m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5146m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5146m_Clip`
+- **Group 58** (`RasterDataset (3-band U8)`, 4838x4394px, 3 band(s), U8, cell=11.51x11.46, 6 copies across 2 geodatabases, sha256=`b6fba8218b3c`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5155m_Clip`
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_55_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5155m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_55_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5155m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_55_Clip`
+- **Group 59** (`RasterDataset (3-band U8)`, 4839x4362px, 3 band(s), U8, cell=11.5x11.54, 6 copies across 2 geodatabases, sha256=`33f02ff21a20`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5157m_Clip`
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_57_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5157m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_57_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5157m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_57_Clip`
+- **Group 60** (`RasterDataset (3-band U8)`, 4862x4360px, 3 band(s), U8, cell=11.45x11.48, 3 copies across 2 geodatabases, sha256=`b6c6262c433b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5163_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5163_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5163_m_Clip`
+- **Group 61** (`RasterDataset (3-band U8)`, 4868x4371px, 3 band(s), U8, cell=11.43x11.45, 3 copies across 2 geodatabases, sha256=`49233e27487c`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5165_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5165_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5165_m_Clip`
+- **Group 62** (`RasterDataset (3-band U8)`, 4864x4353px, 3 band(s), U8, cell=11.44x11.5, 3 copies across 2 geodatabases, sha256=`bd10e7ecf766`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5167_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5167_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5167_m_Clip`
+- **Group 63** (`RasterDataset (3-band U8)`, 4851x4378px, 3 band(s), U8, cell=11.48x11.43, 3 copies across 2 geodatabases, sha256=`a1740a98d188`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5169_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5169_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5169_m_Clip`
+- **Group 64** (`RasterDataset (3-band U8)`, 4894x4348px, 3 band(s), U8, cell=11.37x11.46, 3 copies across 2 geodatabases, sha256=`1928ef4355e8`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5175_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5175_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5175_m_Clip`
+- **Group 65** (`RasterDataset (3-band U8)`, 4886x4378px, 3 band(s), U8, cell=11.39x11.38, 3 copies across 2 geodatabases, sha256=`89b10e43c7b3`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5177_b_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5177_b_m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5177_b_m_Clip`
+- **Group 66** (`RasterDataset (3-band U8)`, 4898x4373px, 3 band(s), U8, cell=11.36x11.39, 3 copies across 2 geodatabases, sha256=`52d301510a82`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5179m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5179m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5179m_Clip`
+- **Group 67** (`RasterDataset (3-band U8)`, 4898x4380px, 3 band(s), U8, cell=11.36x11.37, 3 copies across 2 geodatabases, sha256=`3b1181ac57a4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5180m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5180m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5180m_Clip`
+- **Group 68** (`RasterDataset (3-band U8)`, 4896x4387px, 3 band(s), U8, cell=11.37x11.36, 3 copies across 2 geodatabases, sha256=`484e6aa596f6`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5181m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5181m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5181m_Clip`
+- **Group 69** (`RasterDataset (3-band U8)`, 4743x4368px, 3 band(s), U8, cell=11.74x11.71, 3 copies across 2 geodatabases, sha256=`fbf8d040dcbf`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_19_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_19_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_19_Clip`
+- **Group 70** (`RasterDataset (3-band U8)`, 4743x4379px, 3 band(s), U8, cell=11.74x11.68, 3 copies across 2 geodatabases, sha256=`03804e17de44`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_20_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_20_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_20_Clip`
+- **Group 71** (`RasterDataset (3-band U8)`, 4896x4386px, 3 band(s), U8, cell=11.37x11.36, 3 copies across 2 geodatabases, sha256=`bb41609ed9cf`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_76_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_76_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_76_Clip`
+- **Group 72** (`RasterDataset (3-band U8)`, 4920x4385px, 3 band(s), U8, cell=11.32x11.3, 3 copies across 2 geodatabases, sha256=`a895c24c7342`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_88_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_88_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_88_Clip`
+- **Group 73** (`RasterDataset (3-band U8)`, 4935x4338px, 3 band(s), U8, cell=11.28x11.36, 3 copies across 2 geodatabases, sha256=`e75793a842b8`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_106_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_106_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_106_Clip`
+- **Group 74** (`RasterDataset (3-band U8)`, 4915x4319px, 3 band(s), U8, cell=11.32x11.41, 3 copies across 2 geodatabases, sha256=`990cfecd67c7`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_108_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_108_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_108_Clip`
+- **Group 75** (`RasterDataset (3-band U8)`, 4980x4363px, 3 band(s), U8, cell=11.18x11.25, 3 copies across 2 geodatabases, sha256=`c838334bb6d0`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_118_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_118_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_118_Clip`
+- **Group 76** (`RasterDataset (3-band U8)`, 4964x4380px, 3 band(s), U8, cell=11.21x11.2, 3 copies across 2 geodatabases, sha256=`80a5ffb1e539`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_120_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_120_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_120_Clip`
+- **Group 77** (`RasterDataset (3-band U8)`, 4992x4351px, 3 band(s), U8, cell=11.15x11.22, 3 copies across 2 geodatabases, sha256=`9d15a4bbd613`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_127_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_127_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_127_Clip`
+- **Group 78** (`RasterDataset (3-band U8)`, 5008x4370px, 3 band(s), U8, cell=11.11x11.11, 3 copies across 2 geodatabases, sha256=`49209b2f915f`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_142_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_142_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_142_Clip`
+- **Group 79** (`RasterDataset (3-band U8)`, 4932x4344px, 3 band(s), U8, cell=11.29x11.34, 3 copies across 2 geodatabases, sha256=`55a83200ccb2`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_100_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_100_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_100_Clip`
+- **Group 80** (`RasterDataset (3-band U8)`, 4623x4335px, 3 band(s), U8, cell=12.04x12, 3 copies across 2 geodatabases, sha256=`f9852dbe991c`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l45127m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l45127m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l45127m_Clip`
+- **Group 81** (`RasterDataset (3-band U8)`, 4653x4366px, 3 band(s), U8, cell=11.96x11.92, 3 copies across 2 geodatabases, sha256=`e80e36a33689`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l45128m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l45128m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l45128m_Clip`
+- **Group 82** (`RasterDataset (3-band U8)`, 4613x4381px, 3 band(s), U8, cell=12.07x12.09, 3 copies across 2 geodatabases, sha256=`94629ba306c4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5190m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5190m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5190m_Clip`
+- **Group 83** (`RasterDataset (3-band U8)`, 4558x4357px, 3 band(s), U8, cell=12.21x12.29, 3 copies across 2 geodatabases, sha256=`604836d986e1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5261m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5261m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5261m_Clip`
+- **Group 84** (`RasterDataset (3-band U8)`, 4556x4365px, 3 band(s), U8, cell=12.22x12.27, 3 copies across 2 geodatabases, sha256=`822cd782fb20`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5262m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5262m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5262m_Clip`
+- **Group 85** (`RasterDataset (3-band U8)`, 4529x4334px, 3 band(s), U8, cell=12.29x12.36, 3 copies across 2 geodatabases, sha256=`9d3039438660`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5263m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5263m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5263m_Clip`
+- **Group 86** (`RasterDataset (3-band U8)`, 4566x4394px, 3 band(s), U8, cell=12.19x12.13, 6 copies across 2 geodatabases, sha256=`2678531e5abc`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5273m_Clip`
+  - `ru_topo_model_1977/ru_topo_model.gdb/l5273`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5273m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l5273`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5273m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5273`
+- **Group 87** (`RasterDataset (3-band U8)`, 4573x4377px, 3 band(s), U8, cell=12.17x12.17, 6 copies across 2 geodatabases, sha256=`19467b910b9f`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5274m_Clip`
+  - `ru_topo_model_1977/ru_topo_model.gdb/l5274`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5274m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l5274`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5274m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5274`
+- **Group 88** (`RasterDataset (3-band U8)`, 4578x4367px, 3 band(s), U8, cell=12.16x12.2, 3 copies across 2 geodatabases, sha256=`99fdc633ce07`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5275m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5275m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5275m_Clip`
+- **Group 89** (`RasterDataset (3-band U8)`, 4609x4371px, 3 band(s), U8, cell=12.08x12.11, 3 copies across 2 geodatabases, sha256=`588c2943235b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5285m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5285m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5285m_Clip`
+- **Group 90** (`RasterDataset (3-band U8)`, 4605x4381px, 3 band(s), U8, cell=12.09x12.08, 3 copies across 2 geodatabases, sha256=`b177f0a04f70`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5286m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5286m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5286m_Clip`
+- **Group 91** (`RasterDataset (3-band U8)`, 4605x4362px, 3 band(s), U8, cell=12.09x12.14, 3 copies across 2 geodatabases, sha256=`0b461b454d4d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5287m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5287m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5287m_Clip`
+- **Group 92** (`RasterDataset (3-band U8)`, 4642x4362px, 3 band(s), U8, cell=11.99x12.06, 3 copies across 2 geodatabases, sha256=`39e5e3238ece`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5297m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5297m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5297m_Clip`
+- **Group 93** (`RasterDataset (3-band U8)`, 4634x4380px, 3 band(s), U8, cell=12.01x12.01, 3 copies across 2 geodatabases, sha256=`154efbd1fdcf`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5298m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5298m_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5298m_Clip`
+- **Group 94** (`RasterDataset (3-band U8)`, 6110x4317px, 3 band(s), U8, cell=9.112x9.201, 3 copies across 2 geodatabases, sha256=`382695ec1e40`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/e4912`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/e4912`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_e4912`
+- **Group 95** (`RasterDataset (3-band U8)`, 6168x4367px, 3 band(s), U8, cell=9.025x9.037, 3 copies across 2 geodatabases, sha256=`5da227b2f051`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/e495`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/e495`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_e495`
+- **Group 96** (`RasterDataset (3-band U8)`, 6126x4376px, 3 band(s), U8, cell=9.088x9.077, 3 copies across 2 geodatabases, sha256=`8529067597fd`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f49113`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f49113`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49113`
+- **Group 97** (`RasterDataset (3-band U8)`, 6141x4365px, 3 band(s), U8, cell=9.066x9.101, 3 copies across 2 geodatabases, sha256=`35861f6fde97`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f49114`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f49114`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49114`
+- **Group 98** (`RasterDataset (3-band U8)`, 6136x4366px, 3 band(s), U8, cell=9.071x9.075, 3 copies across 2 geodatabases, sha256=`5ae11c98a2cb`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f49125`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f49125`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49125`
+- **Group 99** (`RasterDataset (3-band U8)`, 6141x4370px, 3 band(s), U8, cell=9.065x9.067, 3 copies across 2 geodatabases, sha256=`a10260343cc4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f49126`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f49126`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49126`
+- **Group 100** (`RasterDataset (3-band U8)`, 6132x4342px, 3 band(s), U8, cell=9.078x9.102, 3 copies across 2 geodatabases, sha256=`a58eaaa1c48a`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f49136`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f49136`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49136`
+- **Group 101** (`RasterDataset (3-band U8)`, 6129x4340px, 3 band(s), U8, cell=9.084x9.105, 3 copies across 2 geodatabases, sha256=`b50fd88625d0`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f49137`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f49137`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49137`
+- **Group 102** (`RasterDataset (3-band U8)`, 6138x4352px, 3 band(s), U8, cell=9.069x9.081, 3 copies across 2 geodatabases, sha256=`b2a999ee8584`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f49138`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f49138`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49138`
+- **Group 103** (`RasterDataset (3-band U8)`, 6028x4370px, 3 band(s), U8, cell=9.234x9.231, 3 copies across 2 geodatabases, sha256=`fce6602ab7a9`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f4935_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f4935_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4935_Clip`
+- **Group 104** (`RasterDataset (3-band U8)`, 6016x4363px, 3 band(s), U8, cell=9.253x9.248, 3 copies across 2 geodatabases, sha256=`7bc093cf67ce`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f4936_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f4936_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4936_Clip`
+- **Group 105** (`RasterDataset (3-band U8)`, 6027x4351px, 3 band(s), U8, cell=9.235x9.258, 3 copies across 2 geodatabases, sha256=`644f30f92ecf`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f4947_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f4947_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4947_Clip`
+- **Group 106** (`RasterDataset (3-band U8)`, 6053x4379px, 3 band(s), U8, cell=9.197x9.199, 3 copies across 2 geodatabases, sha256=`2ffc617349ed`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f4948_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f4948_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4948_Clip`
+- **Group 107** (`RasterDataset (3-band U8)`, 6076x4362px, 3 band(s), U8, cell=9.162x9.21, 3 copies across 2 geodatabases, sha256=`b7009dec9490`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f4958_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f4958_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4958_Clip`
+- **Group 108** (`RasterDataset (3-band U8)`, 6077x4368px, 3 band(s), U8, cell=9.16x9.171, 3 copies across 2 geodatabases, sha256=`ff6a599f4517`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f4970`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f4970`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4970`
+- **Group 109** (`RasterDataset (3-band U8)`, 6067x4368px, 3 band(s), U8, cell=9.175x9.172, 3 copies across 2 geodatabases, sha256=`4787eedd2f28`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f4971m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f4971m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4971m`
+- **Group 110** (`RasterDataset (3-band U8)`, 6071x4335px, 3 band(s), U8, cell=9.17x9.242, 3 copies across 2 geodatabases, sha256=`295d9a72429d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f4972m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f4972m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4972m`
+- **Group 111** (`RasterDataset (3-band U8)`, 6049x4361px, 3 band(s), U8, cell=9.202x9.253, 3 copies across 2 geodatabases, sha256=`30c61b269be0`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f5025_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f5025_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5025_Clip`
+- **Group 112** (`RasterDataset (3-band U8)`, 6017x4363px, 3 band(s), U8, cell=9.251x9.247, 3 copies across 2 geodatabases, sha256=`1d1a10d1a5bf`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f5026_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f5026_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5026_Clip`
+- **Group 113** (`RasterDataset (3-band U8)`, 6039x4347px, 3 band(s), U8, cell=9.218x9.281, 3 copies across 2 geodatabases, sha256=`2c82b71ff6f4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f5027_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f5027_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5027_Clip`
+- **Group 114** (`RasterDataset (3-band U8)`, 6045x4375px, 3 band(s), U8, cell=9.208x9.206, 3 copies across 2 geodatabases, sha256=`a0c5a796be78`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f5037_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f5037_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5037_Clip`
+- **Group 115** (`RasterDataset (3-band U8)`, 6040x4368px, 3 band(s), U8, cell=9.215x9.222, 3 copies across 2 geodatabases, sha256=`ad9c67747dbe`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f5038_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f5038_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5038_Clip`
+- **Group 116** (`RasterDataset (3-band U8)`, 6060x4349px, 3 band(s), U8, cell=9.184x9.261, 3 copies across 2 geodatabases, sha256=`880d3631fd0d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f5039_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f5039_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5039_Clip`
+- **Group 117** (`RasterDataset (3-band U8)`, 6084x4375px, 3 band(s), U8, cell=9.149x9.157, 3 copies across 2 geodatabases, sha256=`457130d7b1f3`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f5051_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f5051_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5051_Clip`
+- **Group 118** (`RasterDataset (3-band U8)`, 5204x4383px, 3 band(s), U8, cell=10.7x10.67, 3 copies across 2 geodatabases, sha256=`fdcb2195831b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f5094`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f5094`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5094`
+- **Group 119** (`RasterDataset (3-band U8)`, 6072x4366px, 3 band(s), U8, cell=9.167x9.199, 3 copies across 2 geodatabases, sha256=`8d7ea975faf4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f_4959_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f_4959_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_4959_Clip`
+- **Group 120** (`RasterDataset (3-band U8)`, 6062x4377px, 3 band(s), U8, cell=9.182x9.177, 3 copies across 2 geodatabases, sha256=`9d1cc64753eb`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f_4960_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f_4960_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_4960_Clip`
+- **Group 121** (`RasterDataset (3-band U8)`, 6031x4360px, 3 band(s), U8, cell=9.23x9.282, 3 copies across 2 geodatabases, sha256=`aecc69873e15`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f_5013_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5013_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5013_Clip`
+- **Group 122** (`RasterDataset (3-band U8)`, 6007x4367px, 3 band(s), U8, cell=9.266x9.294, 3 copies across 2 geodatabases, sha256=`07f66ee4c688`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f_501_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f_501_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_501_Clip`
+- **Group 123** (`RasterDataset (3-band U8)`, 6076x4350px, 3 band(s), U8, cell=9.161x9.236, 3 copies across 2 geodatabases, sha256=`b3f65553dcbe`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f_5049_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5049_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5049_Clip`
+- **Group 124** (`RasterDataset (3-band U8)`, 6052x4364px, 3 band(s), U8, cell=9.197x9.204, 3 copies across 2 geodatabases, sha256=`db817ffa88cd`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f_5050_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5050_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5050_Clip`
+- **Group 125** (`RasterDataset (3-band U8)`, 6044x4363px, 3 band(s), U8, cell=9.209x9.207, 3 copies across 2 geodatabases, sha256=`fcc095f7727e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/f_5051_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5051_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5051_Clip`
+- **Group 126** (`RasterDataset (3-band U8)`, 11549x8777px, 3 band(s), U8, cell=9.64x9.64, 3 copies across 2 geodatabases, sha256=`1ebf183d4969`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/Fri_3_10_25`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_3_10_25`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_3_10_25`
+- **Group 127** (`RasterDataset (3-band U8)`, 11549x8777px, 3 band(s), U8, cell=9.64x9.64, 3 copies across 2 geodatabases, sha256=`9538256c9373`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/Fri_3_10_30`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_3_10_30`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_3_10_30`
+- **Group 128** (`RasterDataset (3-band U8)`, 11549x8777px, 3 band(s), U8, cell=9.64x9.64, 3 copies across 2 geodatabases, sha256=`e2f546a5e830`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/Fri_3_8_25`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_3_8_25`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_3_8_25`
+- **Group 129** (`RasterDataset (3-band U8)`, 11549x8777px, 3 band(s), U8, cell=9.64x9.64, 3 copies across 2 geodatabases, sha256=`09cc3f88e738`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/Fri_5_13_25`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_5_13_25`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_5_13_25`
+- **Group 130** (`RasterDataset (3-band U8)`, 5952x4379px, 3 band(s), U8, cell=9.353x9.34, 3 copies across 2 geodatabases, sha256=`ae7aad91b7ac`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g48111_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g48111_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g48111_Clip`
+- **Group 131** (`RasterDataset (3-band U8)`, 5958x4365px, 3 band(s), U8, cell=9.342x9.345, 3 copies across 2 geodatabases, sha256=`d9ad65e9ac56`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g48123_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g48123_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g48123_Clip`
+- **Group 132** (`RasterDataset (3-band U8)`, 5952x4367px, 3 band(s), U8, cell=9.353x9.386, 3 copies across 2 geodatabases, sha256=`6b9e21964f17`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g4898`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g4898`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g4898`
+- **Group 133** (`RasterDataset (3-band U8)`, 5959x4367px, 3 band(s), U8, cell=9.341x9.385, 3 copies across 2 geodatabases, sha256=`df13a6e6d403`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g4899`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g4899`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g4899`
+- **Group 134** (`RasterDataset (3-band U8)`, 5943x4380px, 3 band(s), U8, cell=9.367x9.357, 3 copies across 2 geodatabases, sha256=`ec0ffbad7ac7`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g49101`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g49101`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g49101`
+- **Group 135** (`RasterDataset (3-band U8)`, 5908x4347px, 3 band(s), U8, cell=9.424x9.43, 3 copies across 2 geodatabases, sha256=`5ff577366cfc`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g49102`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g49102`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g49102`
+- **Group 136** (`RasterDataset (3-band U8)`, 5937x4346px, 3 band(s), U8, cell=9.378x9.411, 3 copies across 2 geodatabases, sha256=`d18278b970bb`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g50117`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g50117`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50117`
+- **Group 137** (`RasterDataset (3-band U8)`, 5948x4331px, 3 band(s), U8, cell=9.358x9.418, 3 copies across 2 geodatabases, sha256=`6d50d1278b6e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g50128`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g50128`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50128`
+- **Group 138** (`RasterDataset (3-band U8)`, 6020x4370px, 3 band(s), U8, cell=9.247x9.263, 3 copies across 2 geodatabases, sha256=`e9091602c173`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g5014`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g5014`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g5014`
+- **Group 139** (`RasterDataset (3-band U8)`, 8964x4356px, 3 band(s), U8, cell=9.314x9.333, 3 copies across 2 geodatabases, sha256=`336f5219b651`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g50140141_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g50140141_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50140141_Clip`
+- **Group 140** (`RasterDataset (3-band U8)`, 5996x4369px, 3 band(s), U8, cell=9.284x9.289, 3 copies across 2 geodatabases, sha256=`0baff254d8bc`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g502`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g502`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g502`
+- **Group 141** (`RasterDataset (3-band U8)`, 5965x4370px, 3 band(s), U8, cell=9.332x9.36, 3 copies across 2 geodatabases, sha256=`322b549806f6`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g_49113_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g_49113_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g_49113_Clip`
+- **Group 142** (`RasterDataset (3-band U8)`, 5909x4313px, 3 band(s), U8, cell=9.421x9.485, 3 copies across 2 geodatabases, sha256=`702d0cd83c88`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g_49116_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g_49116_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g_49116_Clip`
+- **Group 143** (`RasterDataset (3-band U8)`, 5950x4359px, 3 band(s), U8, cell=9.355x9.384, 3 copies across 2 geodatabases, sha256=`ab5c5f8fd471`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/g_50118_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/g_50118_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g_50118_Clip`
+- **Group 144** (`RasterDataset (3-band U8)`, 5204x4345px, 3 band(s), U8, cell=10.7x10.71, 3 copies across 2 geodatabases, sha256=`0105a1517b99`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h44100`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h44100`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h44100`
+- **Group 145** (`RasterDataset (3-band U8)`, 5704x4366px, 3 band(s), U8, cell=9.76x9.801, 3 copies across 2 geodatabases, sha256=`babcd9e9f8a4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4674m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4674m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4674m`
+- **Group 146** (`RasterDataset (3-band U8)`, 5647x4295px, 3 band(s), U8, cell=9.858x9.965, 3 copies across 2 geodatabases, sha256=`382fda1e1ab5`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4675m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4675m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4675m`
+- **Group 147** (`RasterDataset (3-band U8)`, 5690x4335px, 3 band(s), U8, cell=9.783x9.839, 3 copies across 2 geodatabases, sha256=`990db2d7ac30`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4686m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4686m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4686m`
+- **Group 148** (`RasterDataset (3-band U8)`, 5720x4369px, 3 band(s), U8, cell=9.731x9.762, 3 copies across 2 geodatabases, sha256=`c2fb910b7b96`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4687m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4687m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4687m`
+- **Group 149** (`RasterDataset (3-band U8)`, 5754x4357px, 3 band(s), U8, cell=9.675x9.728, 3 copies across 2 geodatabases, sha256=`8f7bb7a0c7d2`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h48115m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h48115m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h48115m`
+- **Group 150** (`RasterDataset (3-band U8)`, 5717x4347px, 3 band(s), U8, cell=9.737x9.751, 3 copies across 2 geodatabases, sha256=`2808035a4fcc`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h48116m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h48116m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h48116m`
+- **Group 151** (`RasterDataset (3-band U8)`, 5633x4387px, 3 band(s), U8, cell=9.882x9.855, 3 copies across 2 geodatabases, sha256=`5272f201f5e8`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4839`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4839`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4839`
+- **Group 152** (`RasterDataset (3-band U8)`, 5601x4337px, 3 band(s), U8, cell=9.94x9.968, 3 copies across 2 geodatabases, sha256=`6ccfd0e1d133`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4840`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4840`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4840`
+- **Group 153** (`RasterDataset (3-band U8)`, 5593x4346px, 3 band(s), U8, cell=9.952x9.947, 3 copies across 2 geodatabases, sha256=`060921d89565`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4841`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4841`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4841`
+- **Group 154** (`RasterDataset (3-band U8)`, 5620x4311px, 3 band(s), U8, cell=9.905x9.993, 3 copies across 2 geodatabases, sha256=`1ad56d44e7b3`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4851`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4851`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4851`
+- **Group 155** (`RasterDataset (3-band U8)`, 5628x4360px, 3 band(s), U8, cell=9.893x9.882, 3 copies across 2 geodatabases, sha256=`e2162e3bb363`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4852`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4852`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4852`
+- **Group 156** (`RasterDataset (3-band U8)`, 5628x4374px, 3 band(s), U8, cell=9.892x9.85, 3 copies across 2 geodatabases, sha256=`3ccae715f7b1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4853`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4853`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4853`
+- **Group 157** (`RasterDataset (3-band U8)`, 5683x4355px, 3 band(s), U8, cell=9.795x9.853, 3 copies across 2 geodatabases, sha256=`a6ff35fbee5d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4863`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4863`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4863`
+- **Group 158** (`RasterDataset (3-band U8)`, 5645x4339px, 3 band(s), U8, cell=9.861x9.889, 3 copies across 2 geodatabases, sha256=`df2f42b9533a`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4864`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4864`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4864`
+- **Group 159** (`RasterDataset (3-band U8)`, 5652x4353px, 3 band(s), U8, cell=9.851x9.857, 3 copies across 2 geodatabases, sha256=`341f9591e4cb`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4865`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4865`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4865`
+- **Group 160** (`RasterDataset (3-band U8)`, 5730x4362px, 3 band(s), U8, cell=9.714x9.74, 3 copies across 2 geodatabases, sha256=`7dccf2d1cf32`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h49101`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h49101`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h49101`
+- **Group 161** (`RasterDataset (3-band U8)`, 5718x4386px, 3 band(s), U8, cell=9.735x9.687, 3 copies across 2 geodatabases, sha256=`decc00269c03`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h49102`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h49102`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h49102`
+- **Group 162** (`RasterDataset (3-band U8)`, 5665x4377px, 3 band(s), U8, cell=9.827x9.842, 3 copies across 2 geodatabases, sha256=`86d60449b31d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4955m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4955m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4955m`
+- **Group 163** (`RasterDataset (3-band U8)`, 5921x4352px, 3 band(s), U8, cell=9.402x9.448, 3 copies across 2 geodatabases, sha256=`5fdbf6cbf701`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h4989`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h4989`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4989`
+- **Group 164** (`RasterDataset (3-band U8)`, 5750x4383px, 3 band(s), U8, cell=9.682x9.692, 3 copies across 2 geodatabases, sha256=`9f1dc681d862`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h50104`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h50104`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50104`
+- **Group 165** (`RasterDataset (3-band U8)`, 5733x4367px, 3 band(s), U8, cell=9.711x9.729, 3 copies across 2 geodatabases, sha256=`37dcb09ccf14`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h50105`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h50105`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50105`
+- **Group 166** (`RasterDataset (3-band U8)`, 5587x4352px, 3 band(s), U8, cell=9.963x10.04, 3 copies across 2 geodatabases, sha256=`f68257a95a6d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5010m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5010m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5010m`
+- **Group 167** (`RasterDataset (3-band U8)`, 5775x4374px, 3 band(s), U8, cell=9.64x9.688, 3 copies across 2 geodatabases, sha256=`0df0f3657319`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h50113`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h50113`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50113`
+- **Group 168** (`RasterDataset (3-band U8)`, 5770x4382px, 3 band(s), U8, cell=9.647x9.638, 3 copies across 2 geodatabases, sha256=`f24990675e1e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h50124m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h50124m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50124m`
+- **Group 169** (`RasterDataset (3-band U8)`, 5765x4387px, 3 band(s), U8, cell=9.655x9.628, 3 copies across 2 geodatabases, sha256=`0eb6bb5c874e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h50125m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h50125m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50125m`
+- **Group 170** (`RasterDataset (3-band U8)`, 5604x4368px, 3 band(s), U8, cell=9.934x9.966, 3 copies across 2 geodatabases, sha256=`7f55fd462bfd`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5021m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5021m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5021m`
+- **Group 171** (`RasterDataset (3-band U8)`, 5416x4348px, 3 band(s), U8, cell=10.28x10.01, 3 copies across 2 geodatabases, sha256=`81e5e21e33ca`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5022m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5022m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5022m`
+- **Group 172** (`RasterDataset (3-band U8)`, 5624x4357px, 3 band(s), U8, cell=9.897x9.952, 3 copies across 2 geodatabases, sha256=`ee4b7c069880`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5033m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5033m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5033m`
+- **Group 173** (`RasterDataset (3-band U8)`, 5621x4340px, 3 band(s), U8, cell=9.904x9.963, 3 copies across 2 geodatabases, sha256=`b2b934533e8c`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5037`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5037`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5037`
+- **Group 174** (`RasterDataset (3-band U8)`, 5632x4359px, 3 band(s), U8, cell=9.884x9.883, 3 copies across 2 geodatabases, sha256=`638f78073fcb`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5049`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5049`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5049`
+- **Group 175** (`RasterDataset (3-band U8)`, 5699x4371px, 3 band(s), U8, cell=9.768x9.79, 3 copies across 2 geodatabases, sha256=`dc657a2397a4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5081`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5081`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5081`
+- **Group 176** (`RasterDataset (3-band U8)`, 5736x4393px, 3 band(s), U8, cell=9.704x9.707, 3 copies across 2 geodatabases, sha256=`8869bbc986f0`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5092`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5092`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5092`
+- **Group 177** (`RasterDataset (3-band U8)`, 5702x4375px, 3 band(s), U8, cell=9.763x9.749, 3 copies across 2 geodatabases, sha256=`9b8281144c1b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h5093`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h5093`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5093`
+- **Group 178** (`RasterDataset (3-band U8)`, 5552x4360px, 3 band(s), U8, cell=10.03x10.02, 3 copies across 2 geodatabases, sha256=`50e7f6851da9`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h509m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h509m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h509m`
+- **Group 179** (`RasterDataset (3-band U8)`, 5764x4386px, 3 band(s), U8, cell=9.659x9.663, 3 copies across 2 geodatabases, sha256=`fada3309465b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h51111`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h51111`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h51111`
+- **Group 180** (`RasterDataset (3-band U8)`, 5741x4368px, 3 band(s), U8, cell=9.694x9.727, 3 copies across 2 geodatabases, sha256=`58c5abd7ba14`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_103_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_103_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_103_Clip`
+- **Group 181** (`RasterDataset (3-band U8)`, 5698x4317px, 3 band(s), U8, cell=9.769x9.841, 3 copies across 2 geodatabases, sha256=`b1b59bbe0098`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_104_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_104_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_104_Clip`
+- **Group 182** (`RasterDataset (3-band U8)`, 5576x4340px, 3 band(s), U8, cell=9.982x9.988, 3 copies across 2 geodatabases, sha256=`2fea2df73d19`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_27_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_27_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_27_Clip`
+- **Group 183** (`RasterDataset (3-band U8)`, 5588x4353px, 3 band(s), U8, cell=9.962x9.959, 3 copies across 2 geodatabases, sha256=`77e9fd22d817`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_28_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_28_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_28_Clip`
+- **Group 184** (`RasterDataset (3-band U8)`, 5562x4331px, 3 band(s), U8, cell=10.01x10.01, 3 copies across 2 geodatabases, sha256=`9ce8a931ff0f`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_29_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_29_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_29_Clip`
+- **Group 185** (`RasterDataset (3-band U8)`, 5581x4342px, 3 band(s), U8, cell=9.973x9.982, 3 copies across 2 geodatabases, sha256=`d4687c322686`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_30_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_30_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_30_Clip`
+- **Group 186** (`RasterDataset (3-band U8)`, 5635x4363px, 3 band(s), U8, cell=9.878x9.872, 3 copies across 2 geodatabases, sha256=`c7517507f6e3`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_54_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_54_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_54_Clip`
+- **Group 187** (`RasterDataset (3-band U8)`, 5648x4356px, 3 band(s), U8, cell=9.854x9.85, 3 copies across 2 geodatabases, sha256=`28b766e907b3`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_66_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_66_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_66_Clip`
+- **Group 188** (`RasterDataset (3-band U8)`, 5695x4392px, 3 band(s), U8, cell=9.775x9.743, 3 copies across 2 geodatabases, sha256=`0a087ee908bd`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_75_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_75_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_75_Clip`
+- **Group 189** (`RasterDataset (3-band U8)`, 5711x4384px, 3 band(s), U8, cell=9.746x9.761, 3 copies across 2 geodatabases, sha256=`f4a124b37ea7`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_76_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_76_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_76_Clip`
+- **Group 190** (`RasterDataset (3-band U8)`, 5691x4378px, 3 band(s), U8, cell=9.781x9.774, 3 copies across 2 geodatabases, sha256=`c7e1735dfcd5`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_77_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_77_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_77_Clip`
+- **Group 191** (`RasterDataset (3-band U8)`, 5699x4375px, 3 band(s), U8, cell=9.768x9.78, 3 copies across 2 geodatabases, sha256=`fa11c6b7fd08`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_78_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_78_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_78_Clip`
+- **Group 192** (`RasterDataset (3-band U8)`, 5721x4374px, 3 band(s), U8, cell=9.729x9.75, 3 copies across 2 geodatabases, sha256=`c5f630e5bb1f`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_87_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_87_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_87_Clip`
+- **Group 193** (`RasterDataset (3-band U8)`, 5717x4383px, 3 band(s), U8, cell=9.737x9.73, 3 copies across 2 geodatabases, sha256=`7b4447ba5f90`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_48_90_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_90_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_90_Clip`
+- **Group 194** (`RasterDataset (3-band U8)`, 5426x4372px, 3 band(s), U8, cell=10.26x10.3, 3 copies across 2 geodatabases, sha256=`862838b3988b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_49_50_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_49_50_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_49_50_Clip`
+- **Group 195** (`RasterDataset (3-band U8)`, 5445x4361px, 3 band(s), U8, cell=10.22x10.28, 3 copies across 2 geodatabases, sha256=`49e2f425b43f`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_49_61_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_49_61_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_49_61_Clip`
+- **Group 196** (`RasterDataset (3-band U8)`, 5459x4367px, 3 band(s), U8, cell=10.2x10.23, 3 copies across 2 geodatabases, sha256=`f9d8b343ff5f`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_49_73_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_49_73_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_49_73_Clip`
+- **Group 197** (`RasterDataset (3-band U8)`, 5791x4369px, 3 band(s), U8, cell=9.611x9.631, 3 copies across 2 geodatabases, sha256=`e96a80ab1fba`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_50_136_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_136_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_136_Clip`
+- **Group 198** (`RasterDataset (3-band U8)`, 5787x4375px, 3 band(s), U8, cell=9.619x9.617, 3 copies across 2 geodatabases, sha256=`0bf32519a7f6`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_50_137_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_137_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_137_Clip`
+- **Group 199** (`RasterDataset (3-band U8)`, 5608x4335px, 3 band(s), U8, cell=9.926x10, 3 copies across 2 geodatabases, sha256=`cb89d866166e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_50_34_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_34_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_34_Clip`
+- **Group 200** (`RasterDataset (3-band U8)`, 5690x4361px, 3 band(s), U8, cell=9.783x9.838, 3 copies across 2 geodatabases, sha256=`6588d386b8e1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_50_69_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_69_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_69_Clip`
+- **Group 201** (`RasterDataset (3-band U8)`, 5695x4373px, 3 band(s), U8, cell=9.774x9.785, 3 copies across 2 geodatabases, sha256=`da9070294bac`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_50_82_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_82_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_82_Clip`
+- **Group 202** (`RasterDataset (3-band U8)`, 5690x4323px, 3 band(s), U8, cell=9.782x9.863, 3 copies across 2 geodatabases, sha256=`52910ee3448c`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/h_50_94_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_94_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_94_Clip`
+- **Group 203** (`RasterDataset (3-band U8)`, 5384x4386px, 3 band(s), U8, cell=10.34x10.31, 3 copies across 2 geodatabases, sha256=`d005cac2974c`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i4947m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i4947m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4947m`
+- **Group 204** (`RasterDataset (3-band U8)`, 5387x4357px, 3 band(s), U8, cell=10.33x10.38, 3 copies across 2 geodatabases, sha256=`863812c65c10`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i4948m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i4948m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4948m`
+- **Group 205** (`RasterDataset (3-band U8)`, 5435x4369px, 3 band(s), U8, cell=10.24x10.31, 3 copies across 2 geodatabases, sha256=`148963f16b82`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i4951`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i4951`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4951`
+- **Group 206** (`RasterDataset (3-band U8)`, 5418x4363px, 3 band(s), U8, cell=10.27x10.32, 3 copies across 2 geodatabases, sha256=`c6302218e077`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i4959m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i4959m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4959m`
+- **Group 207** (`RasterDataset (3-band U8)`, 5408x4380px, 3 band(s), U8, cell=10.29x10.28, 3 copies across 2 geodatabases, sha256=`b965f945af8a`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i4960m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i4960m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4960m`
+- **Group 208** (`RasterDataset (3-band U8)`, 5395x4344px, 3 band(s), U8, cell=10.32x10.32, 3 copies across 2 geodatabases, sha256=`dcf0e6f6134a`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i4962`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i4962`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4962`
+- **Group 209** (`RasterDataset (3-band U8)`, 5451x4366px, 3 band(s), U8, cell=10.21x10.27, 3 copies across 2 geodatabases, sha256=`12ede2741739`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i4963`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i4963`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4963`
+- **Group 210** (`RasterDataset (3-band U8)`, 5429x4388px, 3 band(s), U8, cell=10.26x10.22, 3 copies across 2 geodatabases, sha256=`4c6ebb249323`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i4971`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i4971`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4971`
+- **Group 211** (`RasterDataset (3-band U8)`, 5451x4360px, 3 band(s), U8, cell=10.21x10.25, 3 copies across 2 geodatabases, sha256=`47d027b4961d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i4975`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i4975`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4975`
+- **Group 212** (`RasterDataset (3-band U8)`, 5541x4373px, 3 band(s), U8, cell=10.05x10.06, 3 copies across 2 geodatabases, sha256=`359d4eac9891`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i50131`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i50131`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50131`
+- **Group 213** (`RasterDataset (3-band U8)`, 5543x4379px, 3 band(s), U8, cell=10.04x10.05, 3 copies across 2 geodatabases, sha256=`13e8e8d0ac7a`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i50132`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i50132`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50132`
+- **Group 214** (`RasterDataset (3-band U8)`, 5556x4383px, 3 band(s), U8, cell=10.02x9.998, 3 copies across 2 geodatabases, sha256=`48f5e920f73d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i50143`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i50143`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50143`
+- **Group 215** (`RasterDataset (3-band U8)`, 5555x4371px, 3 band(s), U8, cell=10.02x10.03, 3 copies across 2 geodatabases, sha256=`aa96673139c8`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i50144`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i50144`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50144`
+- **Group 216** (`RasterDataset (3-band U8)`, 3565x2917px, 3 band(s), U8, cell=15.62x15.63, 3 copies across 2 geodatabases, sha256=`860cc813a3ea`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5017`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5017`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5017`
+- **Group 217** (`RasterDataset (3-band U8)`, 3567x2893px, 3 band(s), U8, cell=15.61x15.76, 3 copies across 2 geodatabases, sha256=`e0a3294aa9c1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5018`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5018`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5018`
+- **Group 218** (`RasterDataset (3-band U8)`, 3582x2917px, 3 band(s), U8, cell=15.54x15.56, 3 copies across 2 geodatabases, sha256=`494b5c39eb31`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5029`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5029`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5029`
+- **Group 219** (`RasterDataset (3-band U8)`, 3570x2889px, 3 band(s), U8, cell=15.6x15.71, 3 copies across 2 geodatabases, sha256=`c77d081167d7`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5030`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5030`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5030`
+- **Group 220** (`RasterDataset (3-band U8)`, 5399x4360px, 3 band(s), U8, cell=10.31x10.37, 3 copies across 2 geodatabases, sha256=`ede4f9c6fc50`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5037m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5037m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5037m`
+- **Group 221** (`RasterDataset (3-band U8)`, 5370x4358px, 3 band(s), U8, cell=10.37x10.38, 3 copies across 2 geodatabases, sha256=`54020c0453fd`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5047`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5047`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5047`
+- **Group 222** (`RasterDataset (3-band U8)`, 5417x4392px, 3 band(s), U8, cell=10.28x10.26, 3 copies across 2 geodatabases, sha256=`62baa6727a53`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5049m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5049m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5049m`
+- **Group 223** (`RasterDataset (3-band U8)`, 5653x4379px, 3 band(s), U8, cell=9.848x9.839, 3 copies across 2 geodatabases, sha256=`311bfeaf9bb1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5051`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5051`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5051`
+- **Group 224** (`RasterDataset (3-band U8)`, 5423x4372px, 3 band(s), U8, cell=10.27x10.3, 3 copies across 2 geodatabases, sha256=`dd275f6e01cd`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5059`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5059`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5059`
+- **Group 225** (`RasterDataset (3-band U8)`, 5691x4367px, 3 band(s), U8, cell=9.78x9.827, 3 copies across 2 geodatabases, sha256=`13ba59d697f4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5061`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5061`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5061`
+- **Group 226** (`RasterDataset (3-band U8)`, 5681x4352px, 3 band(s), U8, cell=9.799x9.859, 3 copies across 2 geodatabases, sha256=`ebf25abecf54`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5062`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5062`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5062`
+- **Group 227** (`RasterDataset (3-band U8)`, 5430x4384px, 3 band(s), U8, cell=10.25x10.23, 3 copies across 2 geodatabases, sha256=`1fcf40a29598`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i5067`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i5067`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5067`
+- **Group 228** (`RasterDataset (3-band U8)`, 5385x4382px, 3 band(s), U8, cell=10.34x10.32, 3 copies across 2 geodatabases, sha256=`3f5a783acb90`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_49_39_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_49_39_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_49_39_Clip`
+- **Group 229** (`RasterDataset (3-band U8)`, 5395x4348px, 3 band(s), U8, cell=10.32x10.36, 3 copies across 2 geodatabases, sha256=`d436d8b2ee2b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_49_49_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_49_49_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_49_49_Clip`
+- **Group 230** (`RasterDataset (3-band U8)`, 5421x4352px, 3 band(s), U8, cell=10.27x10.27, 3 copies across 2 geodatabases, sha256=`722a34fa3c2d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_49_74_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_49_74_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_49_74_Clip`
+- **Group 231** (`RasterDataset (3-band U8)`, 5374x4361px, 3 band(s), U8, cell=10.36x10.41, 3 copies across 2 geodatabases, sha256=`162d0bd765f6`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_50_35_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_35_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_35_Clip`
+- **Group 232** (`RasterDataset (3-band U8)`, 5396x4380px, 3 band(s), U8, cell=10.32x10.33, 3 copies across 2 geodatabases, sha256=`bcb7ced50ac7`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_50_46_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_46_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_46_Clip`
+- **Group 233** (`RasterDataset (3-band U8)`, 5421x4367px, 3 band(s), U8, cell=10.27x10.31, 3 copies across 2 geodatabases, sha256=`759ad5c7a4a4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_50_58_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_58_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_58_Clip`
+- **Group 234** (`RasterDataset (3-band U8)`, 5426x4368px, 3 band(s), U8, cell=10.26x10.31, 3 copies across 2 geodatabases, sha256=`288e69d14847`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_50_60_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_60_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_60_Clip`
+- **Group 235** (`RasterDataset (3-band U8)`, 5443x4356px, 3 band(s), U8, cell=10.23x10.29, 3 copies across 2 geodatabases, sha256=`3ccc2b1ae40e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_50_70_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_70_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_70_Clip`
+- **Group 236** (`RasterDataset (3-band U8)`, 5431x4385px, 3 band(s), U8, cell=10.25x10.22, 3 copies across 2 geodatabases, sha256=`e386e21d224d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_50_71_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_71_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_71_Clip`
+- **Group 237** (`RasterDataset (3-band U8)`, 5433x4390px, 3 band(s), U8, cell=10.24x10.21, 3 copies across 2 geodatabases, sha256=`239cdb75750e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/i_50_72_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_72_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_72_Clip`
+- **Group 238** (`RasterDataset (3-band U8)`, 5010x4342px, 3 band(s), U8, cell=11.11x11.08, 3 copies across 2 geodatabases, sha256=`9f5aa969deac`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j4320`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j4320`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4320`
+- **Group 239** (`RasterDataset (3-band U8)`, 5034x4362px, 3 band(s), U8, cell=11.06x11.03, 3 copies across 2 geodatabases, sha256=`184cea7be9a4`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j4321`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j4321`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4321`
+- **Group 240** (`RasterDataset (3-band U8)`, 5063x4354px, 3 band(s), U8, cell=10.99x10.99, 3 copies across 2 geodatabases, sha256=`4e3ce392bfc1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j4332`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j4332`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4332`
+- **Group 241** (`RasterDataset (3-band U8)`, 5214x4311px, 3 band(s), U8, cell=10.68x10.71, 3 copies across 2 geodatabases, sha256=`8def31f35678`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j48124`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j48124`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j48124`
+- **Group 242** (`RasterDataset (3-band U8)`, 5272x4379px, 3 band(s), U8, cell=10.56x10.55, 3 copies across 2 geodatabases, sha256=`7ca65901cdb5`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j48125`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j48125`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j48125`
+- **Group 243** (`RasterDataset (3-band U8)`, 5258x4339px, 3 band(s), U8, cell=10.59x10.59, 3 copies across 2 geodatabases, sha256=`cb90f511d623`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j48136`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j48136`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j48136`
+- **Group 244** (`RasterDataset (3-band U8)`, 5141x4353px, 3 band(s), U8, cell=10.83x10.84, 3 copies across 2 geodatabases, sha256=`a85ec715142b`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j4862m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j4862m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4862m`
+- **Group 245** (`RasterDataset (3-band U8)`, 5266x4395px, 3 band(s), U8, cell=10.57x10.55, 3 copies across 2 geodatabases, sha256=`1e5f0f1af323`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50114`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50114`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50114`
+- **Group 246** (`RasterDataset (3-band U8)`, 5247x4343px, 3 band(s), U8, cell=10.61x10.68, 3 copies across 2 geodatabases, sha256=`ad9d8d1531ca`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50115`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50115`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50115`
+- **Group 247** (`RasterDataset (3-band U8)`, 5257x4383px, 3 band(s), U8, cell=10.59x10.58, 3 copies across 2 geodatabases, sha256=`9e8b32307709`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50116`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50116`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50116`
+- **Group 248** (`RasterDataset (3-band U8)`, 5268x4342px, 3 band(s), U8, cell=10.57x10.68, 3 copies across 2 geodatabases, sha256=`61cda7008954`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50117`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50117`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50117`
+- **Group 249** (`RasterDataset (3-band U8)`, 5276x4356px, 3 band(s), U8, cell=10.55x10.6, 3 copies across 2 geodatabases, sha256=`2dd7b43b9798`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50124`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50124`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50124`
+- **Group 250** (`RasterDataset (3-band U8)`, 5276x4350px, 3 band(s), U8, cell=10.55x10.62, 3 copies across 2 geodatabases, sha256=`75d36a0706f6`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50125`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50125`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50125`
+- **Group 251** (`RasterDataset (3-band U8)`, 5265x4376px, 3 band(s), U8, cell=10.57x10.55, 3 copies across 2 geodatabases, sha256=`0499c5a240c5`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50126`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50126`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50126`
+- **Group 252** (`RasterDataset (3-band U8)`, 5280x4369px, 3 band(s), U8, cell=10.54x10.57, 3 copies across 2 geodatabases, sha256=`6b43889258eb`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50127`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50127`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50127`
+- **Group 253** (`RasterDataset (3-band U8)`, 5282x4366px, 3 band(s), U8, cell=10.54x10.58, 3 copies across 2 geodatabases, sha256=`a83d5bd06af8`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50128m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50128m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50128m`
+- **Group 254** (`RasterDataset (3-band U8)`, 5278x4347px, 3 band(s), U8, cell=10.55x10.62, 3 copies across 2 geodatabases, sha256=`f9b34e3e0da7`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j50129m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j50129m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50129m`
+- **Group 255** (`RasterDataset (3-band U8)`, 5123x4365px, 3 band(s), U8, cell=10.87x10.92, 3 copies across 2 geodatabases, sha256=`34aad5a67092`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5039`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5039`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5039`
+- **Group 256** (`RasterDataset (3-band U8)`, 5112x4386px, 3 band(s), U8, cell=10.89x10.87, 3 copies across 2 geodatabases, sha256=`d82a088b28db`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5040`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5040`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5040`
+- **Group 257** (`RasterDataset (3-band U8)`, 5153x4382px, 3 band(s), U8, cell=10.8x10.77, 3 copies across 2 geodatabases, sha256=`eccd0dadf8a7`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5061`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5061`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5061`
+- **Group 258** (`RasterDataset (3-band U8)`, 5178x4361px, 3 band(s), U8, cell=10.75x10.82, 3 copies across 2 geodatabases, sha256=`db67c3ea4e6d`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5062`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5062`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5062`
+- **Group 259** (`RasterDataset (3-band U8)`, 5183x4387px, 3 band(s), U8, cell=10.74x10.71, 3 copies across 2 geodatabases, sha256=`ce33893e0ac1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5073`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5073`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5073`
+- **Group 260** (`RasterDataset (3-band U8)`, 5194x4368px, 3 band(s), U8, cell=10.72x10.76, 3 copies across 2 geodatabases, sha256=`3a2186328086`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5074`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5074`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5074`
+- **Group 261** (`RasterDataset (3-band U8)`, 5214x4368px, 3 band(s), U8, cell=10.68x10.71, 3 copies across 2 geodatabases, sha256=`eb9542e7cc90`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5093`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5093`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5093`
+- **Group 262** (`RasterDataset (3-band U8)`, 5221x4382px, 3 band(s), U8, cell=10.66x10.68, 3 copies across 2 geodatabases, sha256=`255be504ae66`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5188_1983`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5188_1983`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5188_1983`
+- **Group 263** (`RasterDataset (3-band U8)`, 5214x4388px, 3 band(s), U8, cell=10.68x10.66, 3 copies across 2 geodatabases, sha256=`8b06b806f443`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5189`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5189`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5189`
+- **Group 264** (`RasterDataset (3-band U8)`, 5224x4381px, 3 band(s), U8, cell=10.66x10.68, 3 copies across 2 geodatabases, sha256=`92bdc2394d7e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j5189_1983`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j5189_1983`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5189_1983`
+- **Group 265** (`RasterDataset (3-band U8)`, 5016x4332px, 3 band(s), U8, cell=11.1x11.16, 3 copies across 2 geodatabases, sha256=`f6ed4ff2cb29`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/j519`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/j519`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j519`
+- **Group 266** (`RasterDataset (3-band U8)`, 4725x4367px, 3 band(s), U8, cell=11.78x11.78, 3 copies across 2 geodatabases, sha256=`93458f5db4bc`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k447`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k447`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k447`
+- **Group 267** (`RasterDataset (3-band U8)`, 4752x4367px, 3 band(s), U8, cell=11.71x11.72, 3 copies across 2 geodatabases, sha256=`2957128f2275`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k4521`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k4521`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4521`
+- **Group 268** (`RasterDataset (3-band U8)`, 4848x4356px, 3 band(s), U8, cell=11.48x11.49, 3 copies across 2 geodatabases, sha256=`d29da390ec04`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k4566`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k4566`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4566`
+- **Group 269** (`RasterDataset (3-band U8)`, 4746x4385px, 3 band(s), U8, cell=11.73x11.74, 3 copies across 2 geodatabases, sha256=`bc8974072d57`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k457`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k457`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k457`
+- **Group 270** (`RasterDataset (3-band U8)`, 4864x4372px, 3 band(s), U8, cell=11.45x11.4, 3 copies across 2 geodatabases, sha256=`fccbb4385a0a`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k4577`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k4577`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4577`
+- **Group 271** (`RasterDataset (3-band U8)`, 4722x4387px, 3 band(s), U8, cell=11.79x11.73, 3 copies across 2 geodatabases, sha256=`6eeb3d5c7d6f`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k458`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k458`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k458`
+- **Group 272** (`RasterDataset (3-band U8)`, 4920x4385px, 3 band(s), U8, cell=11.31x11.3, 3 copies across 2 geodatabases, sha256=`f487e80e40e8`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k4589`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k4589`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4589`
+- **Group 273** (`RasterDataset (3-band U8)`, 4954x4354px, 3 band(s), U8, cell=11.24x11.32, 3 copies across 2 geodatabases, sha256=`8f592f6dbc41`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k49107`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k49107`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49107`
+- **Group 274** (`RasterDataset (3-band U8)`, 4967x4353px, 3 band(s), U8, cell=11.21x11.27, 3 copies across 2 geodatabases, sha256=`e87ca9db4202`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k49115`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k49115`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49115`
+- **Group 275** (`RasterDataset (3-band U8)`, 4977x4356px, 3 band(s), U8, cell=11.19x11.26, 3 copies across 2 geodatabases, sha256=`86986dd3bf8e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k49116`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k49116`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49116`
+- **Group 276** (`RasterDataset (3-band U8)`, 4977x4369px, 3 band(s), U8, cell=11.18x11.23, 3 copies across 2 geodatabases, sha256=`151d7d0d41ae`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k49119`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k49119`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49119`
+- **Group 277** (`RasterDataset (3-band U8)`, 4999x4357px, 3 band(s), U8, cell=11.14x11.2, 3 copies across 2 geodatabases, sha256=`3751e06c8684`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k49128`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k49128`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49128`
+- **Group 278** (`RasterDataset (3-band U8)`, 5040x4396px, 3 band(s), U8, cell=11.04x11.04, 3 copies across 2 geodatabases, sha256=`8d497714ff17`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k49143`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k49143`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49143`
+- **Group 279** (`RasterDataset (3-band U8)`, 5017x4374px, 3 band(s), U8, cell=11.1x11.1, 3 copies across 2 geodatabases, sha256=`2eb4d79542b8`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k49144`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k49144`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49144`
+- **Group 280** (`RasterDataset (3-band U8)`, 5007x4374px, 3 band(s), U8, cell=11.12x11.1, 3 copies across 2 geodatabases, sha256=`9f34573f5678`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k51141`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k51141`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k51141`
+- **Group 281** (`RasterDataset (3-band U8)`, 4819x4377px, 3 band(s), U8, cell=11.55x11.57, 3 copies across 2 geodatabases, sha256=`6bd63108babb`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k5147`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k5147`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5147`
+- **Group 282** (`RasterDataset (3-band U8)`, 5266x5325px, 3 band(s), U8, cell=11.55x11.57, 3 copies across 2 geodatabases, sha256=`de288bc0b2bf`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k5147m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k5147m`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5147m`
+- **Group 283** (`RasterDataset (3-band U8)`, 4847x4378px, 3 band(s), U8, cell=11.48x11.5, 3 copies across 2 geodatabases, sha256=`3cffced131cf`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k5156`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k5156`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5156`
+- **Group 284** (`RasterDataset (3-band U8)`, 4870x4365px, 3 band(s), U8, cell=11.43x11.47, 3 copies across 2 geodatabases, sha256=`9d50cac0c329`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k5164`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k5164`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5164`
+- **Group 285** (`RasterDataset (3-band U8)`, 4867x4362px, 3 band(s), U8, cell=11.44x11.47, 3 copies across 2 geodatabases, sha256=`c5befb6daa89`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k5168`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k5168`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5168`
+- **Group 286** (`RasterDataset (3-band U8)`, 4900x4376px, 3 band(s), U8, cell=11.36x11.39, 3 copies across 2 geodatabases, sha256=`f29cb97fc83e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k5176`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k5176`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5176`
+- **Group 287** (`RasterDataset (3-band U8)`, 4821x4361px, 3 band(s), U8, cell=11.55x11.61, 3 copies across 2 geodatabases, sha256=`aeb72d6513c9`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/k5245_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/k5245_Clip`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5245_Clip`
+- **Group 288** (`RasterDataset (3-band U8)`, 4605x4285px, 3 band(s), U8, cell=12.09x12.07, 3 copies across 2 geodatabases, sha256=`bc44e55b028c`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l44139`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l44139`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l44139`
+- **Group 289** (`RasterDataset (3-band U8)`, 4713x4377px, 3 band(s), U8, cell=11.81x11.82, 3 copies across 2 geodatabases, sha256=`a3e83ccced3e`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l45139`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l45139`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l45139`
+- **Group 290** (`RasterDataset (3-band U8)`, 4713x4380px, 3 band(s), U8, cell=11.81x11.81, 3 copies across 2 geodatabases, sha256=`b1bf12203289`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l45140`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l45140`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l45140`
+- **Group 291** (`RasterDataset (3-band U8)`, 4683x4388px, 3 band(s), U8, cell=11.89x11.86, 3 copies across 2 geodatabases, sha256=`b5895b5437c9`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l50131`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l50131`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50131`
+- **Group 292** (`RasterDataset (3-band U8)`, 4699x4382px, 3 band(s), U8, cell=11.85x11.88, 3 copies across 2 geodatabases, sha256=`f9208dade244`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l50132`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l50132`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50132`
+- **Group 293** (`RasterDataset (3-band U8)`, 4720x4370px, 3 band(s), U8, cell=11.79x11.84, 3 copies across 2 geodatabases, sha256=`406f1fe42d3c`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l50143`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l50143`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50143`
+- **Group 294** (`RasterDataset (3-band U8)`, 4707x4385px, 3 band(s), U8, cell=11.83x11.8, 3 copies across 2 geodatabases, sha256=`27a8ab0fb6d1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l50144`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l50144`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50144`
+- **Group 295** (`RasterDataset (3-band U8)`, 4635x4386px, 3 band(s), U8, cell=12.01x12, 3 copies across 2 geodatabases, sha256=`9f3c886e4618`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l51106`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l51106`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l51106`
+- **Group 296** (`RasterDataset (3-band U8)`, 4586x4378px, 3 band(s), U8, cell=12.14x12.17, 3 copies across 2 geodatabases, sha256=`1e4f08d6fed1`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l5178`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l5178`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5178`
+- **Group 297** (`RasterDataset (3-band U8)`, 4616x4381px, 3 band(s), U8, cell=12.06x12.09, 3 copies across 2 geodatabases, sha256=`0a980fcad1ef`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l5190`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l5190`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5190`
+- **Group 298** (`RasterDataset (3-band U8)`, 5424x5280px, 3 band(s), U8, cell=11.55x11.61, 3 copies across 2 geodatabases, sha256=`4655462c4b8f`):
+  - `ru_topo_model_1977/ru_topo_model.gdb/l5245`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/l5245`
+  - `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5245`
+- **Group 299** (`RasterDataset (1-band U8)`, 51776x30819px, 1 band(s), U8, cell=9.025x9.025, 2 copies across same geodatabase, sha256=`d1157e9c1994`):
+  - `russian_topo_mosaic_3/russian_topo_mosaic_3.gdb/Classified_202612162034299702479`
+  - `russian_topo_mosaic_3/russian_topo_mosaic_3.gdb/Classified_202612171456397111060_max`
+
+### Datasets by Geodatabase
+
+#### `basemap/basemap.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/baicheng/Baicheng.gdb` (35.0 MB, 6 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `Classified_35_35` | RasterDataset (1-band U8) | 4658x8811px, 1 band(s), U8, cell=12.1x12.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `PlanetClassified_30_5` | RasterDataset (1-band U8) | 7951x5749px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `PlanetSeg_16_5_400` | RasterDataset (3-band U8) | 7951x5749px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `PlanetSeg_16_5_400_interIndex` | RasterDataset (1-band S32) | 7951x5749px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Segmented_16_3_400` | RasterDataset (3-band U8) | 4658x8811px, 3 band(s), U8, cell=12.1x12.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_16_3_400_interIndex` | RasterDataset (1-band S32) | 4658x8811px, 1 band(s), S32, cell=12.1x12.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `cities/baoding/Baoding.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/binzhou/binzhou.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/chengdu/chengdu.gdb` (1.7 GB, 10 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `Classified_40_30_compact` | RasterDataset (1-band U8) | 66592x57075px, 1 band(s), U8, cell=8.473x8.473 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_40_50` | RasterDataset (1-band U8) | 66592x57075px, 1 band(s), U8, cell=8.473x8.473 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_random_treed_1` | RasterDataset (1-band U8) | 66592x57075px, 1 band(s), U8, cell=8.473x8.473 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_random_treed_2` | RasterDataset (1-band U8) | 66592x57075px, 1 band(s), U8, cell=8.473x8.473 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_random_treed_3` | RasterDataset (1-band U8) | 66592x57075px, 1 band(s), U8, cell=8.473x8.473 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `ru_trainer` | FeatureClass (Polygon) | 346 features | WGS_1984_UTM_Zone_48N (EPSG:32648) | No (unique) |
+| `Segmented_15_2_600` | RasterDataset (3-band U8) | 66592x57075px, 3 band(s), U8, cell=8.473x8.473 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_15_2_600_interIndex` | RasterDataset (1-band S32) | 66592x57075px, 1 band(s), S32, cell=8.473x8.473 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_202610101952105664470` | RasterDataset (3-band U8) | 66592x57075px, 3 band(s), U8, cell=8.473x8.473 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_202610101952105664470_interIndex` | RasterDataset (1-band S32) | 66592x57075px, 1 band(s), S32, cell=8.473x8.473 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `cities/dongying/MyProject.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/fuxin/Fuxin.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/guilin/Guilin.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/haikou/haikou.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/harbin/WebMaps/WebMaps.gdb` (16.3 MB, 3 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `Classified_202611021453436128713` | RasterDataset (1-band U8) | 9985x9341px, 1 band(s), U8, cell=2.301x2.301 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_15_240` | RasterDataset (3-band U8) | 9985x9341px, 3 band(s), U8, cell=2.301x2.301 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_15_240_interIndex` | RasterDataset (1-band S32) | 9985x9341px, 1 band(s), S32, cell=2.301x2.301 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `cities/heyuan/heyuan.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/hohhot/Hohhot/Hohhot.gdb` (225.2 MB, 11 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `Classified_20` | RasterDataset (1-band U8) | 10349x9341px, 1 band(s), U8, cell=11.14x11.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202610131017356294080` | RasterDataset (1-band U8) | 20075x12495px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Classified_202610151106538325784` | RasterDataset (1-band U8) | 10349x9341px, 1 band(s), U8, cell=11.14x11.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_30_40` | RasterDataset (1-band U8) | 20075x12495px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Classified_std_dev` | RasterDataset (1-band U8) | 10349x9341px, 1 band(s), U8, cell=11.14x11.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_18_4_300` | RasterDataset (3-band U8) | 20075x12495px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_18_4_300_interIndex` | RasterDataset (1-band S32) | 20075x12495px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_202610142124506813806` | RasterDataset (3-band U8) | 10349x9341px, 3 band(s), U8, cell=11.14x11.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_202610142124506813806_interIndex` | RasterDataset (1-band S32) | 10349x9341px, 1 band(s), S32, cell=11.14x11.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_7_1_1000` | RasterDataset (3-band U8) | 10349x9341px, 3 band(s), U8, cell=11.14x11.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_7_1_1000_interIndex` | RasterDataset (1-band S32) | 10349x9341px, 1 band(s), S32, cell=11.14x11.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `cities/hotan/hotan.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/hunchun/hunchun.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/JinanCorridor/JinanCorridor.gdb` (416.4 MB, 7 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `Classified_202612041020281831952` | RasterDataset (1-band U8) | 33623x21999px, 1 band(s), U8, cell=3.017x3.017 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Jinan_13_15_2000` | RasterDataset (3-band U8) | 33553x21998px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Jinan_13_15_2000_interIndex` | RasterDataset (1-band S32) | 33553x21998px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_202612040954429149462` | RasterDataset (3-band U8) | 33623x21999px, 3 band(s), U8, cell=3.017x3.017 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_202612040954429149462_interIndex` | RasterDataset (1-band S32) | 33623x21999px, 1 band(s), S32, cell=3.017x3.017 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_Classed_ISO` | RasterDataset (1-band U8) | 33553x21998px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_50N (EPSG:32650) | **YES — same GDB**: `cities/JinanCorridor/JinanCorridor.gdb/Segmented_Classed_ISO_12040921` |
+| `Segmented_Classed_ISO_12040921` | RasterDataset (1-band U8) | 33553x21998px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_50N (EPSG:32650) | **YES — same GDB**: `cities/JinanCorridor/JinanCorridor.gdb/Segmented_Classed_ISO` |
+
+#### `cities/kashgar/kashgar.gdb` (714.7 KB, 6 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `kashgar_terrain_FindLocalPeaksValleys` | FeatureClass (Point) | 100 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `kashgar_terrain_FindLocalPeaksValleys1` | FeatureClass (Point) | 50 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `kashgarplacenames` | Table | 0 rows | — | No (unique) |
+| `kashgarpoints` | FeatureClass (Point) | 817 features | GCS_WGS_1984 (EPSG:4326) | No (unique) |
+| `planet_citiesAnno` | FeatureClass (Polygon) | 1 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `terrain_150m_FindLocalPeaksValleys` | FeatureClass (Point) | 50 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `cities/kashgar/kashgar_2.gdb` (739.8 MB, 7 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `Classified_max` | RasterDataset (1-band U8) | 42116x32827px, 1 band(s), U8, cell=3.043x3.043 | WGS_1984_UTM_Zone_43N (EPSG:32643) | No (unique) |
+| `Classified_SVM_202612100955382497620` | RasterDataset (1-band U8) | 42116x32827px, 1 band(s), U8, cell=3.043x3.043 | WGS_1984_UTM_Zone_43N (EPSG:32643) | No (unique) |
+| `Classified_trees` | RasterDataset (1-band U8) | 42116x32827px, 1 band(s), U8, cell=3.043x3.043 | WGS_1984_UTM_Zone_43N (EPSG:32643) | No (unique) |
+| `kashgar_seg_10_10_200` | RasterDataset (3-band U8) | 42116x32827px, 3 band(s), U8, cell=3.043x3.043 | WGS_1984_UTM_Zone_43N (EPSG:32643) | No (unique) |
+| `kashgar_seg_10_10_200_interIndex` | RasterDataset (1-band S32) | 42116x32827px, 1 band(s), S32, cell=3.043x3.043 | WGS_1984_UTM_Zone_43N (EPSG:32643) | No (unique) |
+| `Segmented_202612091549540002508` | RasterDataset (3-band U8) | 42116x32827px, 3 band(s), U8, cell=3.043x3.043 | WGS_1984_UTM_Zone_43N (EPSG:32643) | No (unique) |
+| `Segmented_202612091549540002508_interIndex` | RasterDataset (1-band S32) | 42116x32827px, 1 band(s), S32, cell=3.043x3.043 | WGS_1984_UTM_Zone_43N (EPSG:32643) | No (unique) |
+
+#### `cities/kashgar/scratch.gdb` (292.2 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/korla/korla.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/kunming/Kunming.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/lanzhou/lanzhou.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/lianyungang/lianyungang.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/liaoyuan/liaoyuan.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/nanchang/NanchangTraining/NanchangTraining.gdb` (927.1 MB, 32 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `chineseAreas` | FeatureDataset | 1 feature classes | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_12` | RasterDataset (1-band U8) | 11566x8789px, 1 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202602131526422238442` | RasterDataset (1-band U8) | 11549x8777px, 1 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same GDB**: `cities/nanchang/NanchangTraining/NanchangTraining.gdb/Classified_47_15_4_5_25` |
+| `Classified_202602131652060059047` | RasterDataset (1-band U8) | 11566x8789px, 1 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202603021342110591728` | RasterDataset (1-band U8) | 4015x2252px, 1 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202603021344164125380` | RasterDataset (1-band U8) | 4015x2252px, 1 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_25_1` | RasterDataset (1-band U8) | 11566x8789px, 1 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_47_15_4_5_25` | RasterDataset (1-band U8) | 11549x8777px, 1 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same GDB**: `cities/nanchang/NanchangTraining/NanchangTraining.gdb/Classified_202602131526422238442` |
+| `Classified_7` | RasterDataset (1-band U8) | 11566x8789px, 1 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `ext_ft_1_segment_anything_model__sam_` | FeatureClass (Polygon) | 8,052 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `h50112` | RasterDataset (3-band U8) | 5758x4351px, 3 band(s), U8, cell=9.668x9.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112_1`, `ru_topo_model_1977/ru_topo_model.gdb/h50112`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50112`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50112` |
+| `h50112_1` | RasterDataset (3-band U8) | 5758x4351px, 3 band(s), U8, cell=9.668x9.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112`, `ru_topo_model_1977/ru_topo_model.gdb/h50112`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50112`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50112` |
+| `nanchangrutopo` | RasterDataset (3-band U8) | 11549x8733px, 3 band(s), U8, cell=9.64x9.688 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_10_15_27` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_10_15_27_interIndex` | RasterDataset (1-band S32) | 11549x8777px, 1 band(s), S32, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_14_15_27` | RasterDataset (3-band U8) | 11566x8789px, 3 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_14_15_27_interIndex` | RasterDataset (1-band S32) | 11566x8789px, 1 band(s), S32, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_155_15_20` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_155_15_20_interIndex` | RasterDataset (1-band S32) | 11549x8777px, 1 band(s), S32, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_3_18_22` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_3_18_22_interIndex` | RasterDataset (1-band S32) | 11549x8777px, 1 band(s), S32, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_15_27` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_15_27_interIndex` | RasterDataset (1-band S32) | 11549x8777px, 1 band(s), S32, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_6_500` | RasterDataset (3-band U8) | 11566x8789px, 3 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_6_500_interIndex` | RasterDataset (1-band S32) | 11566x8789px, 1 band(s), S32, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_9_18_25` | RasterDataset (3-band U8) | 11566x8789px, 3 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_9_18_25_interIndex` | RasterDataset (1-band S32) | 11566x8789px, 1 band(s), S32, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_look_for_water` | RasterDataset (3-band U8) | 4015x2252px, 3 band(s), U8, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_look_for_water_interIndex` | RasterDataset (1-band S32) | 4015x2252px, 1 band(s), S32, cell=9.628x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `water` | FeatureClass (Polygon) | 12,641 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `water_polys` | FeatureClass (Polygon) | 1,705 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `chineseAreas/areas` | FeatureClass (Polygon) | 1,557 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `cities/shenyang/shenyang.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/shenzhen/shenzhen_etc/shenzhen_etc.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/shijiazhuang/shijiazhuang.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/urumqi/urumqi.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/weihai/cart-and-crow/Wuhan_thursday/Wuhan_thursday.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/wuhan/Wuhan/Wuhan.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/wuhan/wuhan_1938/wuhan_1938.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/wuhan/wuhan_fresh.gdb` (796.6 MB, 28 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `c6840s_100_r8_h5037m_Clip` | RasterDataset (3-band U8) | 5594x4332px, 3 band(s), U8, cell=9.951x9.979 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `c6840s_100_r8_h5038m_Clip` | RasterDataset (3-band U8) | 5622x4337px, 3 band(s), U8, cell=9.9x9.97 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5038`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5038`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5038` |
+| `c6840s_100_r8_h5039m_Clip` | RasterDataset (3-band U8) | 5631x4358px, 3 band(s), U8, cell=9.884x9.883 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `c6840s_100_r8_h5039n_Clip` | RasterDataset (3-band U8) | 5519x4375px, 3 band(s), U8, cell=10.09x9.882 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5039`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5039`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5039` |
+| `c6840s_100_r8_h5050n_Clip` | RasterDataset (3-band U8) | 5646x4357px, 3 band(s), U8, cell=9.859x9.885 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5050`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5050`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5050` |
+| `c6840s_100_r8_h5051n_Clip` | RasterDataset (3-band U8) | 5653x4378px, 3 band(s), U8, cell=9.848x9.839 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `c6840s_100_r8_h5061n_Clip` | RasterDataset (3-band U8) | 5691x4366px, 3 band(s), U8, cell=9.78x9.827 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `c6840s_100_r8_h5062n_Clip` | RasterDataset (3-band U8) | 5680x4351px, 3 band(s), U8, cell=9.799x9.859 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202611031420238523648` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202611161400471944834` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202611161408` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202611161410434415618` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202611161928375406489` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_k_1` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_rect_compact` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_rectangular_confirm` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_rectangularity` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_svm2` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `RasterT_Segment1` | FeatureClass (Polygon) | 209,786 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Reclass_33` | RasterDataset (1-band S8) | 17075x13212px, 1 band(s), S8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_33800` | RasterDataset (3-band U8) | 17075x13212px, 3 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_33800_interIndex` | RasterDataset (1-band S32) | 17075x13212px, 1 band(s), S32, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_1_600` | RasterDataset (3-band U8) | 17075x13212px, 3 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_1_600_interIndex` | RasterDataset (1-band S32) | 17075x13212px, 1 band(s), S32, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_7_1_600` | RasterDataset (3-band U8) | 17075x13212px, 3 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_7_1_600_interIndex` | RasterDataset (1-band S32) | 17075x13212px, 1 band(s), S32, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `wuhan_training` | FeatureClass (Polygon) | 260 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `wuhan_training_2` | FeatureClass (Polygon) | 313 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `cities/wuhan/Wuhan_seamless_1938/Wuhan_seamless_1938.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/xiamen/xiamen.gdb` (434.3 MB, 4 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `Classified_202610151656134932155` | RasterDataset (1-band U8) | 39670x27340px, 1 band(s), U8, cell=3.033x3.033 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `g_50_129_130` | RasterDataset (3-band U8) | 8996x4306px, 3 band(s), U8, cell=9.281x9.472 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g50129130`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50129130`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g50129130` |
+| `PlanetSegmented_19_2_300` | RasterDataset (3-band U8) | 39670x27340px, 3 band(s), U8, cell=3.033x3.033 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `PlanetSegmented_19_2_300_interIndex` | RasterDataset (1-band S32) | 39670x27340px, 1 band(s), S32, cell=3.033x3.033 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+
+#### `cities/xian/xian.gdb` (1.3 GB, 11 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `Classified_202610151107596428990` | RasterDataset (1-band U8) | 28327x25391px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Classified_202610151519` | RasterDataset (1-band U8) | 28327x25391px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Classified_202610151709285491290` | RasterDataset (1-band U8) | 28327x25391px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Classified_600` | RasterDataset (1-band U8) | 28327x25391px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Classified_864_600` | RasterDataset (1-band U8) | 28327x25391px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_202610142114409199887` | RasterDataset (3-band U8) | 28327x25391px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_202610142114409199887_interIndex` | RasterDataset (1-band S32) | 28327x25391px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_864_18_1_600` | RasterDataset (3-band U8) | 28327x25391px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_864_18_1_600_interIndex` | RasterDataset (1-band S32) | 28327x25391px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_9_1_600` | RasterDataset (3-band U8) | 28327x25391px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_9_1_600_interIndex` | RasterDataset (1-band S32) | 28327x25391px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+
+#### `cities/yangzhou/yangzhou/yangzhou.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `cities/zhengzhou/zhengzhou.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `export_topo_db.gdb` (7.0 GB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `geodatabases/city_groups.gdb` (1.1 GB, 16 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `ChengduClassified_202602200920262704219` | RasterDataset (1-band U8) | 17050x13193px, 1 band(s), U8, cell=9.795x9.795 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `ChengduClassified_202602200933` | RasterDataset (1-band U8) | 17050x13193px, 1 band(s), U8, cell=9.795x9.795 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `ChengduSegmented_15_15_400_a` | RasterDataset (3-band U8) | 17050x13193px, 3 band(s), U8, cell=9.795x9.795 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `ChengduSegmented_15_15_400_a_interIndex` | RasterDataset (1-band S32) | 17050x13193px, 1 band(s), S32, cell=9.795x9.795 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202610120852588176370` | RasterDataset (1-band U8) | 24238x26286px, 1 band(s), U8, cell=3.089x3.089 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `i5063` | RasterDataset (3-band U8) | 5662x4359px, 3 band(s), U8, cell=9.833x9.845 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5063`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5063`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5063` |
+| `Segmented_18_9_250` | RasterDataset (3-band U8) | 24238x26286px, 3 band(s), U8, cell=3.089x3.089 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Segmented_18_9_250_interIndex` | RasterDataset (1-band S32) | 24238x26286px, 1 band(s), S32, cell=3.089x3.089 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Segmented_202610121650084787154` | RasterDataset (3-band U8) | 24238x26286px, 3 band(s), U8, cell=3.089x3.089 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Segmented_202610121650084787154_interIndex` | RasterDataset (1-band S32) | 24238x26286px, 1 band(s), S32, cell=3.089x3.089 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `WuhanClassified_202602201042005971575` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `WuhanClassified_202602201049_25max` | RasterDataset (1-band U8) | 17075x13212px, 1 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `WuhanSegmented_15_15_400` | RasterDataset (3-band U8) | 17075x13212px, 3 band(s), U8, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `WuhanSegmented_15_15_400_interIndex` | RasterDataset (1-band S32) | 17075x13212px, 1 band(s), S32, cell=9.78x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `ZhengzhouSegmented` | RasterDataset (3-band U8) | 16344x13222px, 3 band(s), U8, cell=10.22x10.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `ZhengzhouSegmented_interIndex` | RasterDataset (1-band S32) | 16344x13222px, 1 band(s), S32, cell=10.22x10.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `geodatabases/city_series.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `geodatabases/PlanetComposites.gdb` (2.3 GB, 39 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `binzhou_sam` | FeatureClass (Polygon) | 29 features | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `binzhou_sam2` | FeatureClass (Polygon) | 29 features | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Classified_202608191320347407920` | RasterDataset (1-band U8) | 19748x8761px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | **YES — same GDB**: `geodatabases/PlanetComposites.gdb/Classified_202608191536307099113` |
+| `Classified_202608191536307099113` | RasterDataset (1-band U8) | 19748x8761px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | **YES — same GDB**: `geodatabases/PlanetComposites.gdb/Classified_202608191320347407920` |
+| `Classified_202608191608021768914` | RasterDataset (1-band U8) | 19748x8761px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Classified_202608201533103410927` | RasterDataset (1-band U8) | 7951x5749px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Classified_202608201549277403280` | RasterDataset (1-band U8) | 7951x5749px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Classified_202609181144211944678` | RasterDataset (1-band U8) | 7951x5749px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Classified_202609181200241773932` | RasterDataset (1-band U8) | 14014x17316px, 1 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Classified_SVM_1` | RasterDataset (1-band U8) | 11593x11090px, 1 band(s), U8, cell=3.025x3.025 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Classified_trees_default` | RasterDataset (1-band U8) | 11593x11090px, 1 band(s), U8, cell=3.025x3.025 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Classified_trees_degault` | RasterDataset (1-band U8) | 11593x11090px, 1 band(s), U8, cell=3.025x3.025 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `ext_ft_1_buildingfootprintextraction_china` | FeatureClass (Polygon) | 1,040 features | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `ext_ft_1_segment_anything_model__sam_` | FeatureClass (Polygon) | 19,221 features | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `intersecting_topos` | FeatureClass (Polygon) | 274 features | GCS_WGS_1984 (EPSG:4326) | No (unique) |
+| `panjin_2025062_ClassifyPixel` | RasterDataset (1-band S32) | 9564x12881px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `panjin_2025062_ClassifyPixel2` | RasterDataset (1-band S32) | 9564x12881px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `panjin_2025_3b_DetectObjects` | FeatureClass (Polygon) | 26 features | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `panjin_2025_3b_DetectObjects_7` | FeatureClass (Polygon) | 74 features | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `panjin_hf_1` | RasterDataset (1-band S32) | 9564x12881px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `planet_8` | MosaicDataset | 37 items | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `railways_lines_Statistics` | Table | 3,293 rows | — | No (unique) |
+| `Seg_17_11_400_Classified_k` | RasterDataset (1-band U8) | 11593x11090px, 1 band(s), U8, cell=3.025x3.025 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_15_15_200` | RasterDataset (3-band U8) | 11593x11090px, 3 band(s), U8, cell=3.025x3.025 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_15_15_200_interIndex` | RasterDataset (1-band S32) | 11593x11090px, 1 band(s), S32, cell=3.025x3.025 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_17_11_400` | RasterDataset (3-band U8) | 11593x11090px, 3 band(s), U8, cell=3.025x3.025 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_17_11_400_interIndex` | RasterDataset (1-band S32) | 11593x11090px, 1 band(s), S32, cell=3.025x3.025 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_202608191541262135830` | RasterDataset (3-band U8) | 19748x8761px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_202608191541262135830_interIndex` | RasterDataset (1-band S32) | 19748x8761px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_49N (EPSG:32649) | No (unique) |
+| `Segmented_202608201453323318805` | RasterDataset (3-band U8) | 7951x5749px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Segmented_202608201453323318805_interIndex` | RasterDataset (1-band S32) | 7951x5749px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Segmented_202608311258183301989` | RasterDataset (3-band U8) | 678768x393007px, 3 band(s), U8, cell=9.025x9.025 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_202609181140580512363` | RasterDataset (3-band U8) | 7951x5749px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Segmented_202609181140580512363_interIndex` | RasterDataset (1-band S32) | 7951x5749px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_51N (EPSG:32651) | No (unique) |
+| `Segmented_202609181155271384213` | RasterDataset (3-band U8) | 14014x17316px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_202609181155271384213_interIndex` | RasterDataset (1-band S32) | 14014x17316px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_202609181610372086531` | RasterDataset (3-band U8) | 14014x17316px, 3 band(s), U8, cell=3x3 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `Segmented_202609181610372086531_interIndex` | RasterDataset (1-band S32) | 14014x17316px, 1 band(s), S32, cell=3x3 | WGS_1984_UTM_Zone_50N (EPSG:32650) | No (unique) |
+| `urban` | FeatureClass (Polygon) | 2 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `organize_flatbed_scans/organize_flatbed_scans.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `ru_topo_model_1977/ru_topo_model.gdb` (13.1 GB, 301 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `c6840s_100_r8_e496m_Clip` | RasterDataset (3-band U8) | 6180x4342px, 3 band(s), U8, cell=9.008x9.087 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_e496m_Clip` |
+| `c6840s_100_r8_h4889_Clip` | RasterDataset (3-band U8) | 5723x4361px, 3 band(s), U8, cell=9.726x9.777 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_h4889_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_h4889_Clip` |
+| `c6840s_100_r8_h4948m_Clip` | RasterDataset (3-band U8) | 5601x4353px, 3 band(s), U8, cell=9.937x9.93 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_h4948m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_h4948m_Clip` |
+| `c6840s_100_r8_h4972m_Clip` | RasterDataset (3-band U8) | 5668x4380px, 3 band(s), U8, cell=9.82x9.795 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_h4972m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_h4972m_Clip` |
+| `c6840s_100_r8_i51121m_Clip` | RasterDataset (3-band U8) | 3697x2915px, 3 band(s), U8, cell=15.05x15.09 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_i51121m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_i51121m_Clip` |
+| `c6840s_100_r8_i51133m_Clip` | RasterDataset (3-band U8) | 3713x2900px, 3 band(s), U8, cell=14.99x15.11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_i51133m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_i51133m_Clip` |
+| `c6840s_100_r8_j4310_Clip` | RasterDataset (3-band U8) | 4984x4324px, 3 band(s), U8, cell=11.17x11.18 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4310_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4310_Clip` |
+| `c6840s_100_r8_j4319_Clip` | RasterDataset (3-band U8) | 5045x4362px, 3 band(s), U8, cell=11.03x11.03 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4319_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4319_Clip` |
+| `c6840s_100_r8_j4322_Clip` | RasterDataset (3-band U8) | 5053x4375px, 3 band(s), U8, cell=11.01x10.99 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4322_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4322_Clip` |
+| `c6840s_100_r8_j4331_Clip` | RasterDataset (3-band U8) | 5055x4349px, 3 band(s), U8, cell=11.01x11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4331_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4331_Clip` |
+| `c6840s_100_r8_j4333_Clip` | RasterDataset (3-band U8) | 5078x4384px, 3 band(s), U8, cell=10.96x10.91 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4333_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4333_Clip` |
+| `c6840s_100_r8_j4334_Clip` | RasterDataset (3-band U8) | 5057x4357px, 3 band(s), U8, cell=11.01x10.98 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4334_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4334_Clip` |
+| `c6840s_100_r8_j4343_Clip` | RasterDataset (3-band U8) | 5077x4346px, 3 band(s), U8, cell=10.96x10.97 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4343_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4343_Clip` |
+| `c6840s_100_r8_j4344_Clip` | RasterDataset (3-band U8) | 5074x4356px, 3 band(s), U8, cell=10.97x10.94 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4344_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4344_Clip` |
+| `c6840s_100_r8_j4345_Clip` | RasterDataset (3-band U8) | 5075x4355px, 3 band(s), U8, cell=10.97x10.94 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4345_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4345_Clip` |
+| `c6840s_100_r8_j4346_Clip` | RasterDataset (3-band U8) | 5041x4313px, 3 band(s), U8, cell=11.04x11.05 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4346_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4346_Clip` |
+| `c6840s_100_r8_j4347_Clip` | RasterDataset (3-band U8) | 4971x4311px, 3 band(s), U8, cell=11.2x11.21 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4347_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4347_Clip` |
+| `c6840s_100_r8_j438_Clip` | RasterDataset (3-band U8) | 5016x4353px, 3 band(s), U8, cell=11.1x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j438_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j438_Clip` |
+| `c6840s_100_r8_j439_Clip` | RasterDataset (3-band U8) | 5009x4355px, 3 band(s), U8, cell=11.11x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j439_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j439_Clip` |
+| `c6840s_100_r8_j44101_Clip` | RasterDataset (3-band U8) | 5209x4367px, 3 band(s), U8, cell=10.69x10.66 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44101_Clip` |
+| `c6840s_100_r8_j44102_Clip` | RasterDataset (3-band U8) | 5228x4344px, 3 band(s), U8, cell=10.65x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44102_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44102_Clip` |
+| `c6840s_100_r8_j44103_Clip` | RasterDataset (3-band U8) | 5233x4373px, 3 band(s), U8, cell=10.64x10.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44103_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44103_Clip` |
+| `c6840s_100_r8_j44111_Clip` | RasterDataset (3-band U8) | 5238x4379px, 3 band(s), U8, cell=10.63x10.59 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44111_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44111_Clip` |
+| `c6840s_100_r8_j44112_Clip` | RasterDataset (3-band U8) | 5226x4363px, 3 band(s), U8, cell=10.65x10.63 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44112_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44112_Clip` |
+| `c6840s_100_r8_j44113_Clip` | RasterDataset (3-band U8) | 5224x4358px, 3 band(s), U8, cell=10.66x10.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44113_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44113_Clip` |
+| `c6840s_100_r8_j4487_Clip` | RasterDataset (3-band U8) | 5194x4372px, 3 band(s), U8, cell=10.72x10.7 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4487_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4487_Clip` |
+| `c6840s_100_r8_j4488_Clip` | RasterDataset (3-band U8) | 5714x4381px, 3 band(s), U8, cell=9.742x9.734 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4488_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4488_Clip` |
+| `c6840s_100_r8_j4488aa_Clip` | RasterDataset (3-band U8) | 5189x4369px, 3 band(s), U8, cell=10.73x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4488aa_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4488aa_Clip` |
+| `c6840s_100_r8_j4489_Clip` | RasterDataset (3-band U8) | 5183x4367px, 3 band(s), U8, cell=10.74x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4489_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4489_Clip` |
+| `c6840s_100_r8_j4499_Clip` | RasterDataset (3-band U8) | 5201x4355px, 3 band(s), U8, cell=10.7x10.69 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4499_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4499_Clip` |
+| `c6840s_100_r8_j48137m_Clip` | RasterDataset (3-band U8) | 5279x4369px, 3 band(s), U8, cell=10.55x10.52 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j48137m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j48137m_Clip` |
+| `c6840s_100_r8_j50104_Clip` | RasterDataset (3-band U8) | 5230x4342px, 3 band(s), U8, cell=10.64x10.72 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50104_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50104_Clip` |
+| `c6840s_100_r8_j50105_Clip` | RasterDataset (3-band U8) | 5224x4386px, 3 band(s), U8, cell=10.66x10.61 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50105_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50105_Clip` |
+| `c6840s_100_r8_j50106_Clip` | RasterDataset (3-band U8) | 5245x4364px, 3 band(s), U8, cell=10.61x10.67 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50106_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50106_Clip` |
+| `c6840s_100_r8_j50107_Clip` | RasterDataset (3-band U8) | 5238x4375px, 3 band(s), U8, cell=10.63x10.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50107_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50107_Clip` |
+| `c6840s_100_r8_j50136_Clip` | RasterDataset (3-band U8) | 5313x4365px, 3 band(s), U8, cell=10.48x10.53 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50136_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50136_Clip` |
+| `c6840s_100_r8_j5092_Clip` | RasterDataset (3-band U8) | 5219x4375px, 3 band(s), U8, cell=10.67x10.69 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j5092_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j5092_Clip` |
+| `c6840s_100_r8_j5095_Clip` | RasterDataset (3-band U8) | 5209x4353px, 3 band(s), U8, cell=10.68x10.75 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j5095_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j5095_Clip` |
+| `c6840s_100_r8_j51_100_Clip` | RasterDataset (3-band U8) | 5245x4364px, 3 band(s), U8, cell=10.61x10.67 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j51_100_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j51_100_Clip` |
+| `c6840s_100_r8_j51_101_Clip` | RasterDataset (3-band U8) | 5236x4358px, 3 band(s), U8, cell=10.63x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j51_101_Clip` |
+| `c6840s_100_r8_k51100m_Clip` | RasterDataset (3-band U8) | 390x4344px, 3 band(s), U8, cell=11.29x11.34 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51100m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51100m_Clip` |
+| `c6840s_100_r8_k51101m_Clip` | RasterDataset (3-band U8) | 4937x4378px, 3 band(s), U8, cell=11.27x11.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_101_Clip` |
+| `c6840s_100_r8_k51112m_Clip` | RasterDataset (3-band U8) | 4981x4361px, 3 band(s), U8, cell=11.17x11.25 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51112m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51112m_Clip` |
+| `c6840s_100_r8_k51113m_Clip` | RasterDataset (3-band U8) | 4970x4354px, 3 band(s), U8, cell=11.2x11.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51113m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51113m_Clip` |
+| `c6840s_100_r8_k51129m_Clip` | RasterDataset (3-band U8) | 5001x4364px, 3 band(s), U8, cell=11.13x11.18 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51129m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51129m_Clip` |
+| `c6840s_100_r8_k51130m_Clip` | RasterDataset (3-band U8) | 4986x4350px, 3 band(s), U8, cell=11.16x11.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51130m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51130m_Clip` |
+| `c6840s_100_r8_k51142m_Clip` | RasterDataset (3-band U8) | 5002x4381px, 3 band(s), U8, cell=11.13x11.08 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51142m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51142m_Clip` |
+| `c6840s_100_r8_k5146m_Clip` | RasterDataset (3-band U8) | 4825x4370px, 3 band(s), U8, cell=11.54x11.58 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5146m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5146m_Clip` |
+| `c6840s_100_r8_k5155m_Clip` | RasterDataset (3-band U8) | 4838x4394px, 3 band(s), U8, cell=11.51x11.46 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_55_Clip` |
+| `c6840s_100_r8_k5157m_Clip` | RasterDataset (3-band U8) | 4839x4362px, 3 band(s), U8, cell=11.5x11.54 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_57_Clip` |
+| `c6840s_100_r8_k5163_m_Clip` | RasterDataset (3-band U8) | 4862x4360px, 3 band(s), U8, cell=11.45x11.48 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5163_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5163_m_Clip` |
+| `c6840s_100_r8_k5165_m_Clip` | RasterDataset (3-band U8) | 4868x4371px, 3 band(s), U8, cell=11.43x11.45 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5165_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5165_m_Clip` |
+| `c6840s_100_r8_k5167_m_Clip` | RasterDataset (3-band U8) | 4864x4353px, 3 band(s), U8, cell=11.44x11.5 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5167_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5167_m_Clip` |
+| `c6840s_100_r8_k5169_m_Clip` | RasterDataset (3-band U8) | 4851x4378px, 3 band(s), U8, cell=11.48x11.43 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5169_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5169_m_Clip` |
+| `c6840s_100_r8_k5175_m_Clip` | RasterDataset (3-band U8) | 4894x4348px, 3 band(s), U8, cell=11.37x11.46 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5175_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5175_m_Clip` |
+| `c6840s_100_r8_k5177_b_m_Clip` | RasterDataset (3-band U8) | 4886x4378px, 3 band(s), U8, cell=11.39x11.38 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5177_b_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5177_b_m_Clip` |
+| `c6840s_100_r8_k5179m_Clip` | RasterDataset (3-band U8) | 4898x4373px, 3 band(s), U8, cell=11.36x11.39 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5179m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5179m_Clip` |
+| `c6840s_100_r8_k5180m_Clip` | RasterDataset (3-band U8) | 4898x4380px, 3 band(s), U8, cell=11.36x11.37 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5180m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5180m_Clip` |
+| `c6840s_100_r8_k5181m_Clip` | RasterDataset (3-band U8) | 4896x4387px, 3 band(s), U8, cell=11.37x11.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5181m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5181m_Clip` |
+| `c6840s_100_r8_k_45_19_Clip` | RasterDataset (3-band U8) | 4743x4368px, 3 band(s), U8, cell=11.74x11.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_19_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_19_Clip` |
+| `c6840s_100_r8_k_45_20_Clip` | RasterDataset (3-band U8) | 4743x4379px, 3 band(s), U8, cell=11.74x11.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_20_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_20_Clip` |
+| `c6840s_100_r8_k_45_76_Clip` | RasterDataset (3-band U8) | 4896x4386px, 3 band(s), U8, cell=11.37x11.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_76_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_76_Clip` |
+| `c6840s_100_r8_k_45_88_Clip` | RasterDataset (3-band U8) | 4920x4385px, 3 band(s), U8, cell=11.32x11.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_88_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_88_Clip` |
+| `c6840s_100_r8_k_49_106_Clip` | RasterDataset (3-band U8) | 4935x4338px, 3 band(s), U8, cell=11.28x11.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_106_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_106_Clip` |
+| `c6840s_100_r8_k_49_108_Clip` | RasterDataset (3-band U8) | 4915x4319px, 3 band(s), U8, cell=11.32x11.41 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_108_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_108_Clip` |
+| `c6840s_100_r8_k_49_118_Clip` | RasterDataset (3-band U8) | 4980x4363px, 3 band(s), U8, cell=11.18x11.25 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_118_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_118_Clip` |
+| `c6840s_100_r8_k_49_120_Clip` | RasterDataset (3-band U8) | 4964x4380px, 3 band(s), U8, cell=11.21x11.2 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_120_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_120_Clip` |
+| `c6840s_100_r8_k_49_127_Clip` | RasterDataset (3-band U8) | 4992x4351px, 3 band(s), U8, cell=11.15x11.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_127_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_127_Clip` |
+| `c6840s_100_r8_k_49_142_Clip` | RasterDataset (3-band U8) | 5008x4370px, 3 band(s), U8, cell=11.11x11.11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_142_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_142_Clip` |
+| `c6840s_100_r8_k_51_100_Clip` | RasterDataset (3-band U8) | 4932x4344px, 3 band(s), U8, cell=11.29x11.34 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_100_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_100_Clip` |
+| `c6840s_100_r8_k_51_101_Clip` | RasterDataset (3-band U8) | 4937x4378px, 3 band(s), U8, cell=11.27x11.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_101_Clip` |
+| `c6840s_100_r8_k_51_55_Clip` | RasterDataset (3-band U8) | 4838x4394px, 3 band(s), U8, cell=11.51x11.46 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_55_Clip` |
+| `c6840s_100_r8_k_51_57_Clip` | RasterDataset (3-band U8) | 4839x4362px, 3 band(s), U8, cell=11.5x11.54 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_57_Clip` |
+| `c6840s_100_r8_l45127m_Clip` | RasterDataset (3-band U8) | 4623x4335px, 3 band(s), U8, cell=12.04x12 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l45127m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l45127m_Clip` |
+| `c6840s_100_r8_l45128m_Clip` | RasterDataset (3-band U8) | 4653x4366px, 3 band(s), U8, cell=11.96x11.92 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l45128m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l45128m_Clip` |
+| `c6840s_100_r8_l5190m_Clip` | RasterDataset (3-band U8) | 4613x4381px, 3 band(s), U8, cell=12.07x12.09 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5190m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5190m_Clip` |
+| `c6840s_100_r8_l5261m_Clip` | RasterDataset (3-band U8) | 4558x4357px, 3 band(s), U8, cell=12.21x12.29 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5261m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5261m_Clip` |
+| `c6840s_100_r8_l5262m_Clip` | RasterDataset (3-band U8) | 4556x4365px, 3 band(s), U8, cell=12.22x12.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5262m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5262m_Clip` |
+| `c6840s_100_r8_l5263m_Clip` | RasterDataset (3-band U8) | 4529x4334px, 3 band(s), U8, cell=12.29x12.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5263m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5263m_Clip` |
+| `c6840s_100_r8_l5273m_Clip` | RasterDataset (3-band U8) | 4566x4394px, 3 band(s), U8, cell=12.19x12.13 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5273` |
+| `c6840s_100_r8_l5274m_Clip` | RasterDataset (3-band U8) | 4573x4377px, 3 band(s), U8, cell=12.17x12.17 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5274` |
+| `c6840s_100_r8_l5275m_Clip` | RasterDataset (3-band U8) | 4578x4367px, 3 band(s), U8, cell=12.16x12.2 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5275m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5275m_Clip` |
+| `c6840s_100_r8_l5285m_Clip` | RasterDataset (3-band U8) | 4609x4371px, 3 band(s), U8, cell=12.08x12.11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5285m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5285m_Clip` |
+| `c6840s_100_r8_l5286m_Clip` | RasterDataset (3-band U8) | 4605x4381px, 3 band(s), U8, cell=12.09x12.08 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5286m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5286m_Clip` |
+| `c6840s_100_r8_l5287m_Clip` | RasterDataset (3-band U8) | 4605x4362px, 3 band(s), U8, cell=12.09x12.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5287m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5287m_Clip` |
+| `c6840s_100_r8_l5297m_Clip` | RasterDataset (3-band U8) | 4642x4362px, 3 band(s), U8, cell=11.99x12.06 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5297m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5297m_Clip` |
+| `c6840s_100_r8_l5298m_Clip` | RasterDataset (3-band U8) | 4634x4380px, 3 band(s), U8, cell=12.01x12.01 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5298m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5298m_Clip` |
+| `Classified_max_1` | RasterDataset (1-band U8) | 686219x399689px, 1 band(s), U8, cell=9.008x9.008 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `e4912` | RasterDataset (3-band U8) | 6110x4317px, 3 band(s), U8, cell=9.112x9.201 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_e4912`, `russian_topo_mosaic/russian_topo_mosaic.gdb/e4912` |
+| `e495` | RasterDataset (3-band U8) | 6168x4367px, 3 band(s), U8, cell=9.025x9.037 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_e495`, `russian_topo_mosaic/russian_topo_mosaic.gdb/e495` |
+| `f49113` | RasterDataset (3-band U8) | 6126x4376px, 3 band(s), U8, cell=9.088x9.077 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49113`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49113` |
+| `f49114` | RasterDataset (3-band U8) | 6141x4365px, 3 band(s), U8, cell=9.066x9.101 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49114`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49114` |
+| `f49125` | RasterDataset (3-band U8) | 6136x4366px, 3 band(s), U8, cell=9.071x9.075 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49125`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49125` |
+| `f49126` | RasterDataset (3-band U8) | 6141x4370px, 3 band(s), U8, cell=9.065x9.067 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49126`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49126` |
+| `f49136` | RasterDataset (3-band U8) | 6132x4342px, 3 band(s), U8, cell=9.078x9.102 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49136`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49136` |
+| `f49137` | RasterDataset (3-band U8) | 6129x4340px, 3 band(s), U8, cell=9.084x9.105 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49137`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49137` |
+| `f49138` | RasterDataset (3-band U8) | 6138x4352px, 3 band(s), U8, cell=9.069x9.081 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49138`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49138` |
+| `f4935_Clip` | RasterDataset (3-band U8) | 6028x4370px, 3 band(s), U8, cell=9.234x9.231 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4935_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4935_Clip` |
+| `f4936_Clip` | RasterDataset (3-band U8) | 6016x4363px, 3 band(s), U8, cell=9.253x9.248 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4936_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4936_Clip` |
+| `f4947_Clip` | RasterDataset (3-band U8) | 6027x4351px, 3 band(s), U8, cell=9.235x9.258 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4947_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4947_Clip` |
+| `f4948_Clip` | RasterDataset (3-band U8) | 6053x4379px, 3 band(s), U8, cell=9.197x9.199 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4948_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4948_Clip` |
+| `f4958_Clip` | RasterDataset (3-band U8) | 6076x4362px, 3 band(s), U8, cell=9.162x9.21 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4958_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4958_Clip` |
+| `f4970` | RasterDataset (3-band U8) | 6077x4368px, 3 band(s), U8, cell=9.16x9.171 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4970`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4970` |
+| `f4971m` | RasterDataset (3-band U8) | 6067x4368px, 3 band(s), U8, cell=9.175x9.172 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4971m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4971m` |
+| `f4972m` | RasterDataset (3-band U8) | 6071x4335px, 3 band(s), U8, cell=9.17x9.242 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4972m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4972m` |
+| `f5025_Clip` | RasterDataset (3-band U8) | 6049x4361px, 3 band(s), U8, cell=9.202x9.253 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5025_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5025_Clip` |
+| `f5026_Clip` | RasterDataset (3-band U8) | 6017x4363px, 3 band(s), U8, cell=9.251x9.247 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5026_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5026_Clip` |
+| `f5027_Clip` | RasterDataset (3-band U8) | 6039x4347px, 3 band(s), U8, cell=9.218x9.281 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5027_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5027_Clip` |
+| `f5037_Clip` | RasterDataset (3-band U8) | 6045x4375px, 3 band(s), U8, cell=9.208x9.206 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5037_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5037_Clip` |
+| `f5038_Clip` | RasterDataset (3-band U8) | 6040x4368px, 3 band(s), U8, cell=9.215x9.222 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5038_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5038_Clip` |
+| `f5039_Clip` | RasterDataset (3-band U8) | 6060x4349px, 3 band(s), U8, cell=9.184x9.261 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5039_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5039_Clip` |
+| `f5051_Clip` | RasterDataset (3-band U8) | 6084x4375px, 3 band(s), U8, cell=9.149x9.157 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5051_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5051_Clip` |
+| `f5094` | RasterDataset (3-band U8) | 5204x4383px, 3 band(s), U8, cell=10.7x10.67 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5094`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5094` |
+| `f_4959_Clip` | RasterDataset (3-band U8) | 6072x4366px, 3 band(s), U8, cell=9.167x9.199 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_4959_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_4959_Clip` |
+| `f_4960_Clip` | RasterDataset (3-band U8) | 6062x4377px, 3 band(s), U8, cell=9.182x9.177 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_4960_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_4960_Clip` |
+| `f_5013_Clip` | RasterDataset (3-band U8) | 6031x4360px, 3 band(s), U8, cell=9.23x9.282 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5013_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5013_Clip` |
+| `f_501_Clip` | RasterDataset (3-band U8) | 6007x4367px, 3 band(s), U8, cell=9.266x9.294 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_501_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_501_Clip` |
+| `f_5049_Clip` | RasterDataset (3-band U8) | 6076x4350px, 3 band(s), U8, cell=9.161x9.236 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5049_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5049_Clip` |
+| `f_5050_Clip` | RasterDataset (3-band U8) | 6052x4364px, 3 band(s), U8, cell=9.197x9.204 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5050_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5050_Clip` |
+| `f_5051_Clip` | RasterDataset (3-band U8) | 6044x4363px, 3 band(s), U8, cell=9.209x9.207 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5051_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5051_Clip` |
+| `Fri_3_10_25` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_3_10_25`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_3_10_25` |
+| `Fri_3_10_30` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_3_10_30`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_3_10_30` |
+| `Fri_3_8_25` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_3_8_25`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_3_8_25` |
+| `Fri_5_13_25` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_5_13_25`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_5_13_25` |
+| `g48111_Clip` | RasterDataset (3-band U8) | 5952x4379px, 3 band(s), U8, cell=9.353x9.34 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g48111_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g48111_Clip` |
+| `g48123_Clip` | RasterDataset (3-band U8) | 5958x4365px, 3 band(s), U8, cell=9.342x9.345 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g48123_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g48123_Clip` |
+| `g4898` | RasterDataset (3-band U8) | 5952x4367px, 3 band(s), U8, cell=9.353x9.386 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g4898`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g4898` |
+| `g4899` | RasterDataset (3-band U8) | 5959x4367px, 3 band(s), U8, cell=9.341x9.385 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g4899`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g4899` |
+| `g49101` | RasterDataset (3-band U8) | 5943x4380px, 3 band(s), U8, cell=9.367x9.357 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g49101`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g49101` |
+| `g49102` | RasterDataset (3-band U8) | 5908x4347px, 3 band(s), U8, cell=9.424x9.43 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g49102`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g49102` |
+| `g50117` | RasterDataset (3-band U8) | 5937x4346px, 3 band(s), U8, cell=9.378x9.411 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50117`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g50117` |
+| `g50128` | RasterDataset (3-band U8) | 5948x4331px, 3 band(s), U8, cell=9.358x9.418 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50128`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g50128` |
+| `g50129130` | RasterDataset (3-band U8) | 8996x4306px, 3 band(s), U8, cell=9.281x9.472 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `cities/xiamen/xiamen.gdb/g_50_129_130`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50129130`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g50129130` |
+| `g5014` | RasterDataset (3-band U8) | 6020x4370px, 3 band(s), U8, cell=9.247x9.263 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g5014`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g5014` |
+| `g50140141_Clip` | RasterDataset (3-band U8) | 8964x4356px, 3 band(s), U8, cell=9.314x9.333 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50140141_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g50140141_Clip` |
+| `g502` | RasterDataset (3-band U8) | 5996x4369px, 3 band(s), U8, cell=9.284x9.289 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g502`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g502` |
+| `g_49113_Clip` | RasterDataset (3-band U8) | 5965x4370px, 3 band(s), U8, cell=9.332x9.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g_49113_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g_49113_Clip` |
+| `g_49116_Clip` | RasterDataset (3-band U8) | 5909x4313px, 3 band(s), U8, cell=9.421x9.485 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g_49116_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g_49116_Clip` |
+| `g_50118_Clip` | RasterDataset (3-band U8) | 5950x4359px, 3 band(s), U8, cell=9.355x9.384 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g_50118_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g_50118_Clip` |
+| `h44100` | RasterDataset (3-band U8) | 5204x4345px, 3 band(s), U8, cell=10.7x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h44100`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h44100` |
+| `h4674m` | RasterDataset (3-band U8) | 5704x4366px, 3 band(s), U8, cell=9.76x9.801 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4674m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4674m` |
+| `h4675m` | RasterDataset (3-band U8) | 5647x4295px, 3 band(s), U8, cell=9.858x9.965 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4675m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4675m` |
+| `h4686m` | RasterDataset (3-band U8) | 5690x4335px, 3 band(s), U8, cell=9.783x9.839 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4686m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4686m` |
+| `h4687m` | RasterDataset (3-band U8) | 5720x4369px, 3 band(s), U8, cell=9.731x9.762 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4687m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4687m` |
+| `h48115m` | RasterDataset (3-band U8) | 5754x4357px, 3 band(s), U8, cell=9.675x9.728 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h48115m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h48115m` |
+| `h48116m` | RasterDataset (3-band U8) | 5717x4347px, 3 band(s), U8, cell=9.737x9.751 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h48116m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h48116m` |
+| `h4839` | RasterDataset (3-band U8) | 5633x4387px, 3 band(s), U8, cell=9.882x9.855 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4839`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4839` |
+| `h4840` | RasterDataset (3-band U8) | 5601x4337px, 3 band(s), U8, cell=9.94x9.968 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4840`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4840` |
+| `h4841` | RasterDataset (3-band U8) | 5593x4346px, 3 band(s), U8, cell=9.952x9.947 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4841`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4841` |
+| `h4851` | RasterDataset (3-band U8) | 5620x4311px, 3 band(s), U8, cell=9.905x9.993 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4851`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4851` |
+| `h4852` | RasterDataset (3-band U8) | 5628x4360px, 3 band(s), U8, cell=9.893x9.882 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4852`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4852` |
+| `h4853` | RasterDataset (3-band U8) | 5628x4374px, 3 band(s), U8, cell=9.892x9.85 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4853`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4853` |
+| `h4863` | RasterDataset (3-band U8) | 5683x4355px, 3 band(s), U8, cell=9.795x9.853 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4863`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4863` |
+| `h4864` | RasterDataset (3-band U8) | 5645x4339px, 3 band(s), U8, cell=9.861x9.889 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4864`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4864` |
+| `h4865` | RasterDataset (3-band U8) | 5652x4353px, 3 band(s), U8, cell=9.851x9.857 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4865`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4865` |
+| `h49101` | RasterDataset (3-band U8) | 5730x4362px, 3 band(s), U8, cell=9.714x9.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h49101`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h49101` |
+| `h49102` | RasterDataset (3-band U8) | 5718x4386px, 3 band(s), U8, cell=9.735x9.687 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h49102`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h49102` |
+| `h4955m` | RasterDataset (3-band U8) | 5665x4377px, 3 band(s), U8, cell=9.827x9.842 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4955m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4955m` |
+| `h4989` | RasterDataset (3-band U8) | 5921x4352px, 3 band(s), U8, cell=9.402x9.448 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4989`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4989` |
+| `h50104` | RasterDataset (3-band U8) | 5750x4383px, 3 band(s), U8, cell=9.682x9.692 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50104`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50104` |
+| `h50105` | RasterDataset (3-band U8) | 5733x4367px, 3 band(s), U8, cell=9.711x9.729 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50105`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50105` |
+| `h5010m` | RasterDataset (3-band U8) | 5587x4352px, 3 band(s), U8, cell=9.963x10.04 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5010m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5010m` |
+| `h50112` | RasterDataset (3-band U8) | 5758x4351px, 3 band(s), U8, cell=9.668x9.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112`, `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112_1`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50112`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50112` |
+| `h50113` | RasterDataset (3-band U8) | 5775x4374px, 3 band(s), U8, cell=9.64x9.688 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50113`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50113` |
+| `h50124m` | RasterDataset (3-band U8) | 5770x4382px, 3 band(s), U8, cell=9.647x9.638 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50124m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50124m` |
+| `h50125m` | RasterDataset (3-band U8) | 5765x4387px, 3 band(s), U8, cell=9.655x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50125m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50125m` |
+| `h5021m` | RasterDataset (3-band U8) | 5604x4368px, 3 band(s), U8, cell=9.934x9.966 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5021m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5021m` |
+| `h5022m` | RasterDataset (3-band U8) | 5416x4348px, 3 band(s), U8, cell=10.28x10.01 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5022m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5022m` |
+| `h5033m` | RasterDataset (3-band U8) | 5624x4357px, 3 band(s), U8, cell=9.897x9.952 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5033m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5033m` |
+| `h5037` | RasterDataset (3-band U8) | 5621x4340px, 3 band(s), U8, cell=9.904x9.963 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5037`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5037` |
+| `h5038` | RasterDataset (3-band U8) | 5622x4337px, 3 band(s), U8, cell=9.9x9.97 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5038m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5038`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5038` |
+| `h5039` | RasterDataset (3-band U8) | 5519x4375px, 3 band(s), U8, cell=10.09x9.882 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5039n_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5039`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5039` |
+| `h5049` | RasterDataset (3-band U8) | 5632x4359px, 3 band(s), U8, cell=9.884x9.883 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5049`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5049` |
+| `h5081` | RasterDataset (3-band U8) | 5699x4371px, 3 band(s), U8, cell=9.768x9.79 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5081`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5081` |
+| `h5092` | RasterDataset (3-band U8) | 5736x4393px, 3 band(s), U8, cell=9.704x9.707 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5092`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5092` |
+| `h5093` | RasterDataset (3-band U8) | 5702x4375px, 3 band(s), U8, cell=9.763x9.749 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5093`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5093` |
+| `h509m` | RasterDataset (3-band U8) | 5552x4360px, 3 band(s), U8, cell=10.03x10.02 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h509m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h509m` |
+| `h51111` | RasterDataset (3-band U8) | 5764x4386px, 3 band(s), U8, cell=9.659x9.663 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h51111`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h51111` |
+| `h_48_103_Clip` | RasterDataset (3-band U8) | 5741x4368px, 3 band(s), U8, cell=9.694x9.727 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_103_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_103_Clip` |
+| `h_48_104_Clip` | RasterDataset (3-band U8) | 5698x4317px, 3 band(s), U8, cell=9.769x9.841 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_104_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_104_Clip` |
+| `h_48_27_Clip` | RasterDataset (3-band U8) | 5576x4340px, 3 band(s), U8, cell=9.982x9.988 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_27_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_27_Clip` |
+| `h_48_28_Clip` | RasterDataset (3-band U8) | 5588x4353px, 3 band(s), U8, cell=9.962x9.959 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_28_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_28_Clip` |
+| `h_48_29_Clip` | RasterDataset (3-band U8) | 5562x4331px, 3 band(s), U8, cell=10.01x10.01 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_29_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_29_Clip` |
+| `h_48_30_Clip` | RasterDataset (3-band U8) | 5581x4342px, 3 band(s), U8, cell=9.973x9.982 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_30_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_30_Clip` |
+| `h_48_54_Clip` | RasterDataset (3-band U8) | 5635x4363px, 3 band(s), U8, cell=9.878x9.872 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_54_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_54_Clip` |
+| `h_48_66_Clip` | RasterDataset (3-band U8) | 5648x4356px, 3 band(s), U8, cell=9.854x9.85 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_66_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_66_Clip` |
+| `h_48_75_Clip` | RasterDataset (3-band U8) | 5695x4392px, 3 band(s), U8, cell=9.775x9.743 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_75_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_75_Clip` |
+| `h_48_76_Clip` | RasterDataset (3-band U8) | 5711x4384px, 3 band(s), U8, cell=9.746x9.761 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_76_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_76_Clip` |
+| `h_48_77_Clip` | RasterDataset (3-band U8) | 5691x4378px, 3 band(s), U8, cell=9.781x9.774 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_77_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_77_Clip` |
+| `h_48_78_Clip` | RasterDataset (3-band U8) | 5699x4375px, 3 band(s), U8, cell=9.768x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_78_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_78_Clip` |
+| `h_48_87_Clip` | RasterDataset (3-band U8) | 5721x4374px, 3 band(s), U8, cell=9.729x9.75 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_87_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_87_Clip` |
+| `h_48_90_Clip` | RasterDataset (3-band U8) | 5717x4383px, 3 band(s), U8, cell=9.737x9.73 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_90_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_90_Clip` |
+| `h_49_50_Clip` | RasterDataset (3-band U8) | 5426x4372px, 3 band(s), U8, cell=10.26x10.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_49_50_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_49_50_Clip` |
+| `h_49_61_Clip` | RasterDataset (3-band U8) | 5445x4361px, 3 band(s), U8, cell=10.22x10.28 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_49_61_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_49_61_Clip` |
+| `h_49_73_Clip` | RasterDataset (3-band U8) | 5459x4367px, 3 band(s), U8, cell=10.2x10.23 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_49_73_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_49_73_Clip` |
+| `h_50_136_Clip` | RasterDataset (3-band U8) | 5791x4369px, 3 band(s), U8, cell=9.611x9.631 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_136_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_136_Clip` |
+| `h_50_137_Clip` | RasterDataset (3-band U8) | 5787x4375px, 3 band(s), U8, cell=9.619x9.617 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_137_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_137_Clip` |
+| `h_50_34_Clip` | RasterDataset (3-band U8) | 5608x4335px, 3 band(s), U8, cell=9.926x10 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_34_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_34_Clip` |
+| `h_50_69_Clip` | RasterDataset (3-band U8) | 5690x4361px, 3 band(s), U8, cell=9.783x9.838 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_69_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_69_Clip` |
+| `h_50_82_Clip` | RasterDataset (3-band U8) | 5695x4373px, 3 band(s), U8, cell=9.774x9.785 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_82_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_82_Clip` |
+| `h_50_94_Clip` | RasterDataset (3-band U8) | 5690x4323px, 3 band(s), U8, cell=9.782x9.863 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_94_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_94_Clip` |
+| `i4947m` | RasterDataset (3-band U8) | 5384x4386px, 3 band(s), U8, cell=10.34x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4947m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4947m` |
+| `i4948m` | RasterDataset (3-band U8) | 5387x4357px, 3 band(s), U8, cell=10.33x10.38 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4948m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4948m` |
+| `i4951` | RasterDataset (3-band U8) | 5435x4369px, 3 band(s), U8, cell=10.24x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4951`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4951` |
+| `i4959m` | RasterDataset (3-band U8) | 5418x4363px, 3 band(s), U8, cell=10.27x10.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4959m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4959m` |
+| `i4960m` | RasterDataset (3-band U8) | 5408x4380px, 3 band(s), U8, cell=10.29x10.28 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4960m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4960m` |
+| `i4962` | RasterDataset (3-band U8) | 5395x4344px, 3 band(s), U8, cell=10.32x10.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4962`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4962` |
+| `i4963` | RasterDataset (3-band U8) | 5451x4366px, 3 band(s), U8, cell=10.21x10.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4963`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4963` |
+| `i4971` | RasterDataset (3-band U8) | 5429x4388px, 3 band(s), U8, cell=10.26x10.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4971`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4971` |
+| `i4975` | RasterDataset (3-band U8) | 5451x4360px, 3 band(s), U8, cell=10.21x10.25 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4975`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4975` |
+| `i50131` | RasterDataset (3-band U8) | 5541x4373px, 3 band(s), U8, cell=10.05x10.06 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50131`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i50131` |
+| `i50132` | RasterDataset (3-band U8) | 5543x4379px, 3 band(s), U8, cell=10.04x10.05 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50132`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i50132` |
+| `i50143` | RasterDataset (3-band U8) | 5556x4383px, 3 band(s), U8, cell=10.02x9.998 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50143`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i50143` |
+| `i50144` | RasterDataset (3-band U8) | 5555x4371px, 3 band(s), U8, cell=10.02x10.03 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50144`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i50144` |
+| `i5017` | RasterDataset (3-band U8) | 3565x2917px, 3 band(s), U8, cell=15.62x15.63 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5017`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5017` |
+| `i5018` | RasterDataset (3-band U8) | 3567x2893px, 3 band(s), U8, cell=15.61x15.76 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5018`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5018` |
+| `i5029` | RasterDataset (3-band U8) | 3582x2917px, 3 band(s), U8, cell=15.54x15.56 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5029`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5029` |
+| `i5030` | RasterDataset (3-band U8) | 3570x2889px, 3 band(s), U8, cell=15.6x15.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5030`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5030` |
+| `i5037m` | RasterDataset (3-band U8) | 5399x4360px, 3 band(s), U8, cell=10.31x10.37 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5037m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5037m` |
+| `i5047` | RasterDataset (3-band U8) | 5370x4358px, 3 band(s), U8, cell=10.37x10.38 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5047`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5047` |
+| `i5049m` | RasterDataset (3-band U8) | 5417x4392px, 3 band(s), U8, cell=10.28x10.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5049m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5049m` |
+| `i5050` | RasterDataset (3-band U8) | 5646x4357px, 3 band(s), U8, cell=9.859x9.885 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5050n_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5050`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5050` |
+| `i5051` | RasterDataset (3-band U8) | 5653x4379px, 3 band(s), U8, cell=9.848x9.839 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5051`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5051` |
+| `i5059` | RasterDataset (3-band U8) | 5423x4372px, 3 band(s), U8, cell=10.27x10.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5059`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5059` |
+| `i5061` | RasterDataset (3-band U8) | 5691x4367px, 3 band(s), U8, cell=9.78x9.827 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5061`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5061` |
+| `i5062` | RasterDataset (3-band U8) | 5681x4352px, 3 band(s), U8, cell=9.799x9.859 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5062`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5062` |
+| `i5063` | RasterDataset (3-band U8) | 5662x4359px, 3 band(s), U8, cell=9.833x9.845 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `geodatabases/city_groups.gdb/i5063`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5063`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5063` |
+| `i5067` | RasterDataset (3-band U8) | 5430x4384px, 3 band(s), U8, cell=10.25x10.23 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5067`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5067` |
+| `i_49_39_Clip` | RasterDataset (3-band U8) | 5385x4382px, 3 band(s), U8, cell=10.34x10.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_49_39_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_49_39_Clip` |
+| `i_49_49_Clip` | RasterDataset (3-band U8) | 5395x4348px, 3 band(s), U8, cell=10.32x10.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_49_49_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_49_49_Clip` |
+| `i_49_74_Clip` | RasterDataset (3-band U8) | 5421x4352px, 3 band(s), U8, cell=10.27x10.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_49_74_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_49_74_Clip` |
+| `i_50_35_Clip` | RasterDataset (3-band U8) | 5374x4361px, 3 band(s), U8, cell=10.36x10.41 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_35_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_35_Clip` |
+| `i_50_46_Clip` | RasterDataset (3-band U8) | 5396x4380px, 3 band(s), U8, cell=10.32x10.33 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_46_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_46_Clip` |
+| `i_50_58_Clip` | RasterDataset (3-band U8) | 5421x4367px, 3 band(s), U8, cell=10.27x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_58_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_58_Clip` |
+| `i_50_60_Clip` | RasterDataset (3-band U8) | 5426x4368px, 3 band(s), U8, cell=10.26x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_60_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_60_Clip` |
+| `i_50_70_Clip` | RasterDataset (3-band U8) | 5443x4356px, 3 band(s), U8, cell=10.23x10.29 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_70_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_70_Clip` |
+| `i_50_71_Clip` | RasterDataset (3-band U8) | 5431x4385px, 3 band(s), U8, cell=10.25x10.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_71_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_71_Clip` |
+| `i_50_72_Clip` | RasterDataset (3-band U8) | 5433x4390px, 3 band(s), U8, cell=10.24x10.21 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_72_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_72_Clip` |
+| `j4320` | RasterDataset (3-band U8) | 5010x4342px, 3 band(s), U8, cell=11.11x11.08 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4320`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j4320` |
+| `j4321` | RasterDataset (3-band U8) | 5034x4362px, 3 band(s), U8, cell=11.06x11.03 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4321`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j4321` |
+| `j4332` | RasterDataset (3-band U8) | 5063x4354px, 3 band(s), U8, cell=10.99x10.99 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4332`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j4332` |
+| `j48124` | RasterDataset (3-band U8) | 5214x4311px, 3 band(s), U8, cell=10.68x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j48124`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j48124` |
+| `j48125` | RasterDataset (3-band U8) | 5272x4379px, 3 band(s), U8, cell=10.56x10.55 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j48125`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j48125` |
+| `j48136` | RasterDataset (3-band U8) | 5258x4339px, 3 band(s), U8, cell=10.59x10.59 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j48136`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j48136` |
+| `j4862m` | RasterDataset (3-band U8) | 5141x4353px, 3 band(s), U8, cell=10.83x10.84 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4862m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j4862m` |
+| `j50114` | RasterDataset (3-band U8) | 5266x4395px, 3 band(s), U8, cell=10.57x10.55 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50114`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50114` |
+| `j50115` | RasterDataset (3-band U8) | 5247x4343px, 3 band(s), U8, cell=10.61x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50115`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50115` |
+| `j50116` | RasterDataset (3-band U8) | 5257x4383px, 3 band(s), U8, cell=10.59x10.58 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50116`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50116` |
+| `j50117` | RasterDataset (3-band U8) | 5268x4342px, 3 band(s), U8, cell=10.57x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50117`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50117` |
+| `j50124` | RasterDataset (3-band U8) | 5276x4356px, 3 band(s), U8, cell=10.55x10.6 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50124`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50124` |
+| `j50125` | RasterDataset (3-band U8) | 5276x4350px, 3 band(s), U8, cell=10.55x10.62 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50125`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50125` |
+| `j50126` | RasterDataset (3-band U8) | 5265x4376px, 3 band(s), U8, cell=10.57x10.55 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50126`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50126` |
+| `j50127` | RasterDataset (3-band U8) | 5280x4369px, 3 band(s), U8, cell=10.54x10.57 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50127`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50127` |
+| `j50128m` | RasterDataset (3-band U8) | 5282x4366px, 3 band(s), U8, cell=10.54x10.58 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50128m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50128m` |
+| `j50129m` | RasterDataset (3-band U8) | 5278x4347px, 3 band(s), U8, cell=10.55x10.62 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50129m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50129m` |
+| `j5039` | RasterDataset (3-band U8) | 5123x4365px, 3 band(s), U8, cell=10.87x10.92 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5039`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5039` |
+| `j5040` | RasterDataset (3-band U8) | 5112x4386px, 3 band(s), U8, cell=10.89x10.87 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5040`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5040` |
+| `j5061` | RasterDataset (3-band U8) | 5153x4382px, 3 band(s), U8, cell=10.8x10.77 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5061`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5061` |
+| `j5062` | RasterDataset (3-band U8) | 5178x4361px, 3 band(s), U8, cell=10.75x10.82 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5062`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5062` |
+| `j5073` | RasterDataset (3-band U8) | 5183x4387px, 3 band(s), U8, cell=10.74x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5073`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5073` |
+| `j5074` | RasterDataset (3-band U8) | 5194x4368px, 3 band(s), U8, cell=10.72x10.76 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5074`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5074` |
+| `j5093` | RasterDataset (3-band U8) | 5214x4368px, 3 band(s), U8, cell=10.68x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5093`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5093` |
+| `j5188_1983` | RasterDataset (3-band U8) | 5221x4382px, 3 band(s), U8, cell=10.66x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5188_1983`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5188_1983` |
+| `j5189` | RasterDataset (3-band U8) | 5214x4388px, 3 band(s), U8, cell=10.68x10.66 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5189`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5189` |
+| `j5189_1983` | RasterDataset (3-band U8) | 5224x4381px, 3 band(s), U8, cell=10.66x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5189_1983`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5189_1983` |
+| `j519` | RasterDataset (3-band U8) | 5016x4332px, 3 band(s), U8, cell=11.1x11.16 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j519`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j519` |
+| `k447` | RasterDataset (3-band U8) | 4725x4367px, 3 band(s), U8, cell=11.78x11.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k447`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k447` |
+| `k4521` | RasterDataset (3-band U8) | 4752x4367px, 3 band(s), U8, cell=11.71x11.72 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4521`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k4521` |
+| `k4566` | RasterDataset (3-band U8) | 4848x4356px, 3 band(s), U8, cell=11.48x11.49 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4566`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k4566` |
+| `k457` | RasterDataset (3-band U8) | 4746x4385px, 3 band(s), U8, cell=11.73x11.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k457`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k457` |
+| `k4577` | RasterDataset (3-band U8) | 4864x4372px, 3 band(s), U8, cell=11.45x11.4 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4577`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k4577` |
+| `k458` | RasterDataset (3-band U8) | 4722x4387px, 3 band(s), U8, cell=11.79x11.73 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k458`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k458` |
+| `k4589` | RasterDataset (3-band U8) | 4920x4385px, 3 band(s), U8, cell=11.31x11.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4589`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k4589` |
+| `k49107` | RasterDataset (3-band U8) | 4954x4354px, 3 band(s), U8, cell=11.24x11.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49107`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49107` |
+| `k49115` | RasterDataset (3-band U8) | 4967x4353px, 3 band(s), U8, cell=11.21x11.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49115`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49115` |
+| `k49116` | RasterDataset (3-band U8) | 4977x4356px, 3 band(s), U8, cell=11.19x11.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49116`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49116` |
+| `k49119` | RasterDataset (3-band U8) | 4977x4369px, 3 band(s), U8, cell=11.18x11.23 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49119`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49119` |
+| `k49128` | RasterDataset (3-band U8) | 4999x4357px, 3 band(s), U8, cell=11.14x11.2 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49128`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49128` |
+| `k49143` | RasterDataset (3-band U8) | 5040x4396px, 3 band(s), U8, cell=11.04x11.04 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49143`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49143` |
+| `k49144` | RasterDataset (3-band U8) | 5017x4374px, 3 band(s), U8, cell=11.1x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49144`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49144` |
+| `k51141` | RasterDataset (3-band U8) | 5007x4374px, 3 band(s), U8, cell=11.12x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k51141`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k51141` |
+| `k5147` | RasterDataset (3-band U8) | 4819x4377px, 3 band(s), U8, cell=11.55x11.57 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5147`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5147` |
+| `k5147m` | RasterDataset (3-band U8) | 5266x5325px, 3 band(s), U8, cell=11.55x11.57 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5147m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5147m` |
+| `k5156` | RasterDataset (3-band U8) | 4847x4378px, 3 band(s), U8, cell=11.48x11.5 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5156`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5156` |
+| `k5164` | RasterDataset (3-band U8) | 4870x4365px, 3 band(s), U8, cell=11.43x11.47 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5164`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5164` |
+| `k5168` | RasterDataset (3-band U8) | 4867x4362px, 3 band(s), U8, cell=11.44x11.47 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5168`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5168` |
+| `k5176` | RasterDataset (3-band U8) | 4900x4376px, 3 band(s), U8, cell=11.36x11.39 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5176`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5176` |
+| `k5245_Clip` | RasterDataset (3-band U8) | 4821x4361px, 3 band(s), U8, cell=11.55x11.61 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5245_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5245_Clip` |
+| `l44139` | RasterDataset (3-band U8) | 4605x4285px, 3 band(s), U8, cell=12.09x12.07 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l44139`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l44139` |
+| `l45139` | RasterDataset (3-band U8) | 4713x4377px, 3 band(s), U8, cell=11.81x11.82 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l45139`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l45139` |
+| `l45140` | RasterDataset (3-band U8) | 4713x4380px, 3 band(s), U8, cell=11.81x11.81 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l45140`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l45140` |
+| `l50131` | RasterDataset (3-band U8) | 4683x4388px, 3 band(s), U8, cell=11.89x11.86 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50131`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l50131` |
+| `l50132` | RasterDataset (3-band U8) | 4699x4382px, 3 band(s), U8, cell=11.85x11.88 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50132`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l50132` |
+| `l50143` | RasterDataset (3-band U8) | 4720x4370px, 3 band(s), U8, cell=11.79x11.84 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50143`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l50143` |
+| `l50144` | RasterDataset (3-band U8) | 4707x4385px, 3 band(s), U8, cell=11.83x11.8 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50144`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l50144` |
+| `l51106` | RasterDataset (3-band U8) | 4635x4386px, 3 band(s), U8, cell=12.01x12 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l51106`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l51106` |
+| `l5178` | RasterDataset (3-band U8) | 4586x4378px, 3 band(s), U8, cell=12.14x12.17 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5178`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5178` |
+| `l5190` | RasterDataset (3-band U8) | 4616x4381px, 3 band(s), U8, cell=12.06x12.09 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5190`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5190` |
+| `l5245` | RasterDataset (3-band U8) | 5424x5280px, 3 band(s), U8, cell=11.55x11.61 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5245`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5245` |
+| `l5273` | RasterDataset (3-band U8) | 4566x4394px, 3 band(s), U8, cell=12.19x12.13 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5273` |
+| `l5274` | RasterDataset (3-band U8) | 4573x4377px, 3 band(s), U8, cell=12.17x12.17 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5274` |
+
+#### `ru_topo_model_1977/ru_topo_mosaic_gdb.gdb` (6.4 GB, 4 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `ru_5_1_600_training_data` | FeatureClass (Polygon) | 210 features | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_1_600` | RasterDataset (3-band U8) | 686219x399689px, 3 band(s), U8, cell=9.008x9.008 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Segmented_5_1_600_interIndex` | RasterDataset (1-band S32) | 686219x399689px, 1 band(s), S32, cell=9.008x9.008 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `topo_mosaic_dataset` | MosaicDataset | 297 items | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `ru_topo_model_1977/TopoMosaicOnly/TopoMosaicOnly.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `russian_topo_mosaic/russian_topo_mosaic.gdb` (38.1 GB, 600 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `c6840s_100_r8_e496m_Clip` | RasterDataset (3-band U8) | 6180x4342px, 3 band(s), U8, cell=9.008x9.087 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_e496m_Clip` |
+| `c6840s_100_r8_h4889_Clip` | RasterDataset (3-band U8) | 5723x4361px, 3 band(s), U8, cell=9.726x9.777 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_h4889_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_h4889_Clip` |
+| `c6840s_100_r8_h4948m_Clip` | RasterDataset (3-band U8) | 5601x4353px, 3 band(s), U8, cell=9.937x9.93 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_h4948m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_h4948m_Clip` |
+| `c6840s_100_r8_h4972m_Clip` | RasterDataset (3-band U8) | 5668x4380px, 3 band(s), U8, cell=9.82x9.795 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_h4972m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_h4972m_Clip` |
+| `c6840s_100_r8_i51121m_Clip` | RasterDataset (3-band U8) | 3697x2915px, 3 band(s), U8, cell=15.05x15.09 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_i51121m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_i51121m_Clip` |
+| `c6840s_100_r8_i51133m_Clip` | RasterDataset (3-band U8) | 3713x2900px, 3 band(s), U8, cell=14.99x15.11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_i51133m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_i51133m_Clip` |
+| `c6840s_100_r8_j4310_Clip` | RasterDataset (3-band U8) | 4984x4324px, 3 band(s), U8, cell=11.17x11.18 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4310_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4310_Clip` |
+| `c6840s_100_r8_j4319_Clip` | RasterDataset (3-band U8) | 5045x4362px, 3 band(s), U8, cell=11.03x11.03 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4319_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4319_Clip` |
+| `c6840s_100_r8_j4322_Clip` | RasterDataset (3-band U8) | 5053x4375px, 3 band(s), U8, cell=11.01x10.99 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4322_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4322_Clip` |
+| `c6840s_100_r8_j4331_Clip` | RasterDataset (3-band U8) | 5055x4349px, 3 band(s), U8, cell=11.01x11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4331_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4331_Clip` |
+| `c6840s_100_r8_j4333_Clip` | RasterDataset (3-band U8) | 5078x4384px, 3 band(s), U8, cell=10.96x10.91 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4333_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4333_Clip` |
+| `c6840s_100_r8_j4334_Clip` | RasterDataset (3-band U8) | 5057x4357px, 3 band(s), U8, cell=11.01x10.98 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4334_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4334_Clip` |
+| `c6840s_100_r8_j4343_Clip` | RasterDataset (3-band U8) | 5077x4346px, 3 band(s), U8, cell=10.96x10.97 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4343_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4343_Clip` |
+| `c6840s_100_r8_j4344_Clip` | RasterDataset (3-band U8) | 5074x4356px, 3 band(s), U8, cell=10.97x10.94 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4344_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4344_Clip` |
+| `c6840s_100_r8_j4345_Clip` | RasterDataset (3-band U8) | 5075x4355px, 3 band(s), U8, cell=10.97x10.94 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4345_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4345_Clip` |
+| `c6840s_100_r8_j4346_Clip` | RasterDataset (3-band U8) | 5041x4313px, 3 band(s), U8, cell=11.04x11.05 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4346_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4346_Clip` |
+| `c6840s_100_r8_j4347_Clip` | RasterDataset (3-band U8) | 4971x4311px, 3 band(s), U8, cell=11.2x11.21 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4347_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4347_Clip` |
+| `c6840s_100_r8_j438_Clip` | RasterDataset (3-band U8) | 5016x4353px, 3 band(s), U8, cell=11.1x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j438_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j438_Clip` |
+| `c6840s_100_r8_j439_Clip` | RasterDataset (3-band U8) | 5009x4355px, 3 band(s), U8, cell=11.11x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j439_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j439_Clip` |
+| `c6840s_100_r8_j44101_Clip` | RasterDataset (3-band U8) | 5209x4367px, 3 band(s), U8, cell=10.69x10.66 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44101_Clip` |
+| `c6840s_100_r8_j44102_Clip` | RasterDataset (3-band U8) | 5228x4344px, 3 band(s), U8, cell=10.65x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44102_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44102_Clip` |
+| `c6840s_100_r8_j44103_Clip` | RasterDataset (3-band U8) | 5233x4373px, 3 band(s), U8, cell=10.64x10.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44103_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44103_Clip` |
+| `c6840s_100_r8_j44111_Clip` | RasterDataset (3-band U8) | 5238x4379px, 3 band(s), U8, cell=10.63x10.59 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44111_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44111_Clip` |
+| `c6840s_100_r8_j44112_Clip` | RasterDataset (3-band U8) | 5226x4363px, 3 band(s), U8, cell=10.65x10.63 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44112_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44112_Clip` |
+| `c6840s_100_r8_j44113_Clip` | RasterDataset (3-band U8) | 5224x4358px, 3 band(s), U8, cell=10.66x10.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44113_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j44113_Clip` |
+| `c6840s_100_r8_j4487_Clip` | RasterDataset (3-band U8) | 5194x4372px, 3 band(s), U8, cell=10.72x10.7 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4487_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4487_Clip` |
+| `c6840s_100_r8_j4488_Clip` | RasterDataset (3-band U8) | 5714x4381px, 3 band(s), U8, cell=9.742x9.734 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4488_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4488_Clip` |
+| `c6840s_100_r8_j4488aa_Clip` | RasterDataset (3-band U8) | 5189x4369px, 3 band(s), U8, cell=10.73x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4488aa_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4488aa_Clip` |
+| `c6840s_100_r8_j4489_Clip` | RasterDataset (3-band U8) | 5183x4367px, 3 band(s), U8, cell=10.74x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4489_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4489_Clip` |
+| `c6840s_100_r8_j4499_Clip` | RasterDataset (3-band U8) | 5201x4355px, 3 band(s), U8, cell=10.7x10.69 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4499_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j4499_Clip` |
+| `c6840s_100_r8_j48137m_Clip` | RasterDataset (3-band U8) | 5279x4369px, 3 band(s), U8, cell=10.55x10.52 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j48137m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j48137m_Clip` |
+| `c6840s_100_r8_j50104_Clip` | RasterDataset (3-band U8) | 5230x4342px, 3 band(s), U8, cell=10.64x10.72 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50104_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50104_Clip` |
+| `c6840s_100_r8_j50105_Clip` | RasterDataset (3-band U8) | 5224x4386px, 3 band(s), U8, cell=10.66x10.61 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50105_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50105_Clip` |
+| `c6840s_100_r8_j50106_Clip` | RasterDataset (3-band U8) | 5245x4364px, 3 band(s), U8, cell=10.61x10.67 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50106_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50106_Clip` |
+| `c6840s_100_r8_j50107_Clip` | RasterDataset (3-band U8) | 5238x4375px, 3 band(s), U8, cell=10.63x10.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50107_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50107_Clip` |
+| `c6840s_100_r8_j50136_Clip` | RasterDataset (3-band U8) | 5313x4365px, 3 band(s), U8, cell=10.48x10.53 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50136_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j50136_Clip` |
+| `c6840s_100_r8_j5092_Clip` | RasterDataset (3-band U8) | 5219x4375px, 3 band(s), U8, cell=10.67x10.69 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j5092_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j5092_Clip` |
+| `c6840s_100_r8_j5095_Clip` | RasterDataset (3-band U8) | 5209x4353px, 3 band(s), U8, cell=10.68x10.75 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j5095_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j5095_Clip` |
+| `c6840s_100_r8_j51_100_Clip` | RasterDataset (3-band U8) | 5245x4364px, 3 band(s), U8, cell=10.61x10.67 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j51_100_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j51_100_Clip` |
+| `c6840s_100_r8_j51_101_Clip` | RasterDataset (3-band U8) | 5236x4358px, 3 band(s), U8, cell=10.63x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_j51_101_Clip` |
+| `c6840s_100_r8_k51100m_Clip` | RasterDataset (3-band U8) | 390x4344px, 3 band(s), U8, cell=11.29x11.34 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51100m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51100m_Clip` |
+| `c6840s_100_r8_k51101m_Clip` | RasterDataset (3-band U8) | 4937x4378px, 3 band(s), U8, cell=11.27x11.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51101m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_101_Clip` |
+| `c6840s_100_r8_k51112m_Clip` | RasterDataset (3-band U8) | 4981x4361px, 3 band(s), U8, cell=11.17x11.25 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51112m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51112m_Clip` |
+| `c6840s_100_r8_k51113m_Clip` | RasterDataset (3-band U8) | 4970x4354px, 3 band(s), U8, cell=11.2x11.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51113m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51113m_Clip` |
+| `c6840s_100_r8_k51129m_Clip` | RasterDataset (3-band U8) | 5001x4364px, 3 band(s), U8, cell=11.13x11.18 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51129m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51129m_Clip` |
+| `c6840s_100_r8_k51130m_Clip` | RasterDataset (3-band U8) | 4986x4350px, 3 band(s), U8, cell=11.16x11.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51130m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51130m_Clip` |
+| `c6840s_100_r8_k51142m_Clip` | RasterDataset (3-band U8) | 5002x4381px, 3 band(s), U8, cell=11.13x11.08 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51142m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51142m_Clip` |
+| `c6840s_100_r8_k5146m_Clip` | RasterDataset (3-band U8) | 4825x4370px, 3 band(s), U8, cell=11.54x11.58 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5146m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5146m_Clip` |
+| `c6840s_100_r8_k5155m_Clip` | RasterDataset (3-band U8) | 4838x4394px, 3 band(s), U8, cell=11.51x11.46 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5155m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_55_Clip` |
+| `c6840s_100_r8_k5157m_Clip` | RasterDataset (3-band U8) | 4839x4362px, 3 band(s), U8, cell=11.5x11.54 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5157m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_57_Clip` |
+| `c6840s_100_r8_k5163_m_Clip` | RasterDataset (3-band U8) | 4862x4360px, 3 band(s), U8, cell=11.45x11.48 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5163_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5163_m_Clip` |
+| `c6840s_100_r8_k5165_m_Clip` | RasterDataset (3-band U8) | 4868x4371px, 3 band(s), U8, cell=11.43x11.45 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5165_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5165_m_Clip` |
+| `c6840s_100_r8_k5167_m_Clip` | RasterDataset (3-band U8) | 4864x4353px, 3 band(s), U8, cell=11.44x11.5 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5167_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5167_m_Clip` |
+| `c6840s_100_r8_k5169_m_Clip` | RasterDataset (3-band U8) | 4851x4378px, 3 band(s), U8, cell=11.48x11.43 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5169_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5169_m_Clip` |
+| `c6840s_100_r8_k5175_m_Clip` | RasterDataset (3-band U8) | 4894x4348px, 3 band(s), U8, cell=11.37x11.46 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5175_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5175_m_Clip` |
+| `c6840s_100_r8_k5177_b_m_Clip` | RasterDataset (3-band U8) | 4886x4378px, 3 band(s), U8, cell=11.39x11.38 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5177_b_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5177_b_m_Clip` |
+| `c6840s_100_r8_k5179m_Clip` | RasterDataset (3-band U8) | 4898x4373px, 3 band(s), U8, cell=11.36x11.39 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5179m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5179m_Clip` |
+| `c6840s_100_r8_k5180m_Clip` | RasterDataset (3-band U8) | 4898x4380px, 3 band(s), U8, cell=11.36x11.37 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5180m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5180m_Clip` |
+| `c6840s_100_r8_k5181m_Clip` | RasterDataset (3-band U8) | 4896x4387px, 3 band(s), U8, cell=11.37x11.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5181m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5181m_Clip` |
+| `c6840s_100_r8_k_45_19_Clip` | RasterDataset (3-band U8) | 4743x4368px, 3 band(s), U8, cell=11.74x11.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_19_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_19_Clip` |
+| `c6840s_100_r8_k_45_20_Clip` | RasterDataset (3-band U8) | 4743x4379px, 3 band(s), U8, cell=11.74x11.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_20_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_20_Clip` |
+| `c6840s_100_r8_k_45_76_Clip` | RasterDataset (3-band U8) | 4896x4386px, 3 band(s), U8, cell=11.37x11.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_76_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_76_Clip` |
+| `c6840s_100_r8_k_45_88_Clip` | RasterDataset (3-band U8) | 4920x4385px, 3 band(s), U8, cell=11.32x11.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_88_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_45_88_Clip` |
+| `c6840s_100_r8_k_49_106_Clip` | RasterDataset (3-band U8) | 4935x4338px, 3 band(s), U8, cell=11.28x11.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_106_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_106_Clip` |
+| `c6840s_100_r8_k_49_108_Clip` | RasterDataset (3-band U8) | 4915x4319px, 3 band(s), U8, cell=11.32x11.41 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_108_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_108_Clip` |
+| `c6840s_100_r8_k_49_118_Clip` | RasterDataset (3-band U8) | 4980x4363px, 3 band(s), U8, cell=11.18x11.25 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_118_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_118_Clip` |
+| `c6840s_100_r8_k_49_120_Clip` | RasterDataset (3-band U8) | 4964x4380px, 3 band(s), U8, cell=11.21x11.2 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_120_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_120_Clip` |
+| `c6840s_100_r8_k_49_127_Clip` | RasterDataset (3-band U8) | 4992x4351px, 3 band(s), U8, cell=11.15x11.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_127_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_127_Clip` |
+| `c6840s_100_r8_k_49_142_Clip` | RasterDataset (3-band U8) | 5008x4370px, 3 band(s), U8, cell=11.11x11.11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_142_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_49_142_Clip` |
+| `c6840s_100_r8_k_51_100_Clip` | RasterDataset (3-band U8) | 4932x4344px, 3 band(s), U8, cell=11.29x11.34 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_100_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_100_Clip` |
+| `c6840s_100_r8_k_51_101_Clip` | RasterDataset (3-band U8) | 4937x4378px, 3 band(s), U8, cell=11.27x11.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51101m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51101m_Clip` |
+| `c6840s_100_r8_k_51_55_Clip` | RasterDataset (3-band U8) | 4838x4394px, 3 band(s), U8, cell=11.51x11.46 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5155m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5155m_Clip` |
+| `c6840s_100_r8_k_51_57_Clip` | RasterDataset (3-band U8) | 4839x4362px, 3 band(s), U8, cell=11.5x11.54 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5157m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5157m_Clip` |
+| `c6840s_100_r8_l45127m_Clip` | RasterDataset (3-band U8) | 4623x4335px, 3 band(s), U8, cell=12.04x12 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l45127m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l45127m_Clip` |
+| `c6840s_100_r8_l45128m_Clip` | RasterDataset (3-band U8) | 4653x4366px, 3 band(s), U8, cell=11.96x11.92 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l45128m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l45128m_Clip` |
+| `c6840s_100_r8_l5190m_Clip` | RasterDataset (3-band U8) | 4613x4381px, 3 band(s), U8, cell=12.07x12.09 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5190m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5190m_Clip` |
+| `c6840s_100_r8_l5261m_Clip` | RasterDataset (3-band U8) | 4558x4357px, 3 band(s), U8, cell=12.21x12.29 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5261m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5261m_Clip` |
+| `c6840s_100_r8_l5262m_Clip` | RasterDataset (3-band U8) | 4556x4365px, 3 band(s), U8, cell=12.22x12.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5262m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5262m_Clip` |
+| `c6840s_100_r8_l5263m_Clip` | RasterDataset (3-band U8) | 4529x4334px, 3 band(s), U8, cell=12.29x12.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5263m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5263m_Clip` |
+| `c6840s_100_r8_l5273m_Clip` | RasterDataset (3-band U8) | 4566x4394px, 3 band(s), U8, cell=12.19x12.13 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5273m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5273` |
+| `c6840s_100_r8_l5274m_Clip` | RasterDataset (3-band U8) | 4573x4377px, 3 band(s), U8, cell=12.17x12.17 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5274m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5274` |
+| `c6840s_100_r8_l5275m_Clip` | RasterDataset (3-band U8) | 4578x4367px, 3 band(s), U8, cell=12.16x12.2 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5275m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5275m_Clip` |
+| `c6840s_100_r8_l5285m_Clip` | RasterDataset (3-band U8) | 4609x4371px, 3 band(s), U8, cell=12.08x12.11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5285m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5285m_Clip` |
+| `c6840s_100_r8_l5286m_Clip` | RasterDataset (3-band U8) | 4605x4381px, 3 band(s), U8, cell=12.09x12.08 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5286m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5286m_Clip` |
+| `c6840s_100_r8_l5287m_Clip` | RasterDataset (3-band U8) | 4605x4362px, 3 band(s), U8, cell=12.09x12.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5287m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5287m_Clip` |
+| `c6840s_100_r8_l5297m_Clip` | RasterDataset (3-band U8) | 4642x4362px, 3 band(s), U8, cell=11.99x12.06 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5297m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5297m_Clip` |
+| `c6840s_100_r8_l5298m_Clip` | RasterDataset (3-band U8) | 4634x4380px, 3 band(s), U8, cell=12.01x12.01 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5298m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5298m_Clip` |
+| `e4912` | RasterDataset (3-band U8) | 6110x4317px, 3 band(s), U8, cell=9.112x9.201 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/e4912`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_e4912` |
+| `e495` | RasterDataset (3-band U8) | 6168x4367px, 3 band(s), U8, cell=9.025x9.037 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/e495`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_e495` |
+| `f49113` | RasterDataset (3-band U8) | 6126x4376px, 3 band(s), U8, cell=9.088x9.077 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49113`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49113` |
+| `f49114` | RasterDataset (3-band U8) | 6141x4365px, 3 band(s), U8, cell=9.066x9.101 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49114`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49114` |
+| `f49125` | RasterDataset (3-band U8) | 6136x4366px, 3 band(s), U8, cell=9.071x9.075 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49125`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49125` |
+| `f49126` | RasterDataset (3-band U8) | 6141x4370px, 3 band(s), U8, cell=9.065x9.067 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49126`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49126` |
+| `f49136` | RasterDataset (3-band U8) | 6132x4342px, 3 band(s), U8, cell=9.078x9.102 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49136`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49136` |
+| `f49137` | RasterDataset (3-band U8) | 6129x4340px, 3 band(s), U8, cell=9.084x9.105 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49137`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49137` |
+| `f49138` | RasterDataset (3-band U8) | 6138x4352px, 3 band(s), U8, cell=9.069x9.081 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49138`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f49138` |
+| `f4935_Clip` | RasterDataset (3-band U8) | 6028x4370px, 3 band(s), U8, cell=9.234x9.231 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4935_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4935_Clip` |
+| `f4936_Clip` | RasterDataset (3-band U8) | 6016x4363px, 3 band(s), U8, cell=9.253x9.248 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4936_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4936_Clip` |
+| `f4947_Clip` | RasterDataset (3-band U8) | 6027x4351px, 3 band(s), U8, cell=9.235x9.258 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4947_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4947_Clip` |
+| `f4948_Clip` | RasterDataset (3-band U8) | 6053x4379px, 3 band(s), U8, cell=9.197x9.199 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4948_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4948_Clip` |
+| `f4958_Clip` | RasterDataset (3-band U8) | 6076x4362px, 3 band(s), U8, cell=9.162x9.21 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4958_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4958_Clip` |
+| `f4970` | RasterDataset (3-band U8) | 6077x4368px, 3 band(s), U8, cell=9.16x9.171 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4970`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4970` |
+| `f4971m` | RasterDataset (3-band U8) | 6067x4368px, 3 band(s), U8, cell=9.175x9.172 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4971m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4971m` |
+| `f4972m` | RasterDataset (3-band U8) | 6071x4335px, 3 band(s), U8, cell=9.17x9.242 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4972m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f4972m` |
+| `f5025_Clip` | RasterDataset (3-band U8) | 6049x4361px, 3 band(s), U8, cell=9.202x9.253 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5025_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5025_Clip` |
+| `f5026_Clip` | RasterDataset (3-band U8) | 6017x4363px, 3 band(s), U8, cell=9.251x9.247 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5026_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5026_Clip` |
+| `f5027_Clip` | RasterDataset (3-band U8) | 6039x4347px, 3 band(s), U8, cell=9.218x9.281 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5027_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5027_Clip` |
+| `f5037_Clip` | RasterDataset (3-band U8) | 6045x4375px, 3 band(s), U8, cell=9.208x9.206 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5037_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5037_Clip` |
+| `f5038_Clip` | RasterDataset (3-band U8) | 6040x4368px, 3 band(s), U8, cell=9.215x9.222 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5038_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5038_Clip` |
+| `f5039_Clip` | RasterDataset (3-band U8) | 6060x4349px, 3 band(s), U8, cell=9.184x9.261 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5039_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5039_Clip` |
+| `f5051_Clip` | RasterDataset (3-band U8) | 6084x4375px, 3 band(s), U8, cell=9.149x9.157 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5051_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5051_Clip` |
+| `f5094` | RasterDataset (3-band U8) | 5204x4383px, 3 band(s), U8, cell=10.7x10.67 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5094`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f5094` |
+| `f_4959_Clip` | RasterDataset (3-band U8) | 6072x4366px, 3 band(s), U8, cell=9.167x9.199 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_4959_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_4959_Clip` |
+| `f_4960_Clip` | RasterDataset (3-band U8) | 6062x4377px, 3 band(s), U8, cell=9.182x9.177 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_4960_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_4960_Clip` |
+| `f_5013_Clip` | RasterDataset (3-band U8) | 6031x4360px, 3 band(s), U8, cell=9.23x9.282 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_5013_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5013_Clip` |
+| `f_501_Clip` | RasterDataset (3-band U8) | 6007x4367px, 3 band(s), U8, cell=9.266x9.294 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_501_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_501_Clip` |
+| `f_5049_Clip` | RasterDataset (3-band U8) | 6076x4350px, 3 band(s), U8, cell=9.161x9.236 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_5049_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5049_Clip` |
+| `f_5050_Clip` | RasterDataset (3-band U8) | 6052x4364px, 3 band(s), U8, cell=9.197x9.204 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_5050_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5050_Clip` |
+| `f_5051_Clip` | RasterDataset (3-band U8) | 6044x4363px, 3 band(s), U8, cell=9.209x9.207 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_5051_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_f_5051_Clip` |
+| `Fri_3_10_25` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/Fri_3_10_25`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_3_10_25` |
+| `Fri_3_10_30` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/Fri_3_10_30`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_3_10_30` |
+| `Fri_3_8_25` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/Fri_3_8_25`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_3_8_25` |
+| `Fri_5_13_25` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/Fri_5_13_25`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_Fri_5_13_25` |
+| `g48111_Clip` | RasterDataset (3-band U8) | 5952x4379px, 3 band(s), U8, cell=9.353x9.34 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g48111_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g48111_Clip` |
+| `g48123_Clip` | RasterDataset (3-band U8) | 5958x4365px, 3 band(s), U8, cell=9.342x9.345 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g48123_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g48123_Clip` |
+| `g4898` | RasterDataset (3-band U8) | 5952x4367px, 3 band(s), U8, cell=9.353x9.386 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g4898`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g4898` |
+| `g4899` | RasterDataset (3-band U8) | 5959x4367px, 3 band(s), U8, cell=9.341x9.385 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g4899`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g4899` |
+| `g49101` | RasterDataset (3-band U8) | 5943x4380px, 3 band(s), U8, cell=9.367x9.357 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g49101`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g49101` |
+| `g49102` | RasterDataset (3-band U8) | 5908x4347px, 3 band(s), U8, cell=9.424x9.43 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g49102`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g49102` |
+| `g50117` | RasterDataset (3-band U8) | 5937x4346px, 3 band(s), U8, cell=9.378x9.411 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g50117`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50117` |
+| `g50128` | RasterDataset (3-band U8) | 5948x4331px, 3 band(s), U8, cell=9.358x9.418 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g50128`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50128` |
+| `g50129130` | RasterDataset (3-band U8) | 8996x4306px, 3 band(s), U8, cell=9.281x9.472 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/xiamen/xiamen.gdb/g_50_129_130`, `ru_topo_model_1977/ru_topo_model.gdb/g50129130`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50129130` |
+| `g5014` | RasterDataset (3-band U8) | 6020x4370px, 3 band(s), U8, cell=9.247x9.263 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g5014`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g5014` |
+| `g50140141_Clip` | RasterDataset (3-band U8) | 8964x4356px, 3 band(s), U8, cell=9.314x9.333 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g50140141_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g50140141_Clip` |
+| `g502` | RasterDataset (3-band U8) | 5996x4369px, 3 band(s), U8, cell=9.284x9.289 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g502`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g502` |
+| `g_49113_Clip` | RasterDataset (3-band U8) | 5965x4370px, 3 band(s), U8, cell=9.332x9.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g_49113_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g_49113_Clip` |
+| `g_49116_Clip` | RasterDataset (3-band U8) | 5909x4313px, 3 band(s), U8, cell=9.421x9.485 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g_49116_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g_49116_Clip` |
+| `g_50118_Clip` | RasterDataset (3-band U8) | 5950x4359px, 3 band(s), U8, cell=9.355x9.384 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g_50118_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_g_50118_Clip` |
+| `h44100` | RasterDataset (3-band U8) | 5204x4345px, 3 band(s), U8, cell=10.7x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h44100`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h44100` |
+| `h4674m` | RasterDataset (3-band U8) | 5704x4366px, 3 band(s), U8, cell=9.76x9.801 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4674m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4674m` |
+| `h4675m` | RasterDataset (3-band U8) | 5647x4295px, 3 band(s), U8, cell=9.858x9.965 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4675m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4675m` |
+| `h4686m` | RasterDataset (3-band U8) | 5690x4335px, 3 band(s), U8, cell=9.783x9.839 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4686m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4686m` |
+| `h4687m` | RasterDataset (3-band U8) | 5720x4369px, 3 band(s), U8, cell=9.731x9.762 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4687m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4687m` |
+| `h48115m` | RasterDataset (3-band U8) | 5754x4357px, 3 band(s), U8, cell=9.675x9.728 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h48115m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h48115m` |
+| `h48116m` | RasterDataset (3-band U8) | 5717x4347px, 3 band(s), U8, cell=9.737x9.751 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h48116m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h48116m` |
+| `h4839` | RasterDataset (3-band U8) | 5633x4387px, 3 band(s), U8, cell=9.882x9.855 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4839`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4839` |
+| `h4840` | RasterDataset (3-band U8) | 5601x4337px, 3 band(s), U8, cell=9.94x9.968 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4840`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4840` |
+| `h4841` | RasterDataset (3-band U8) | 5593x4346px, 3 band(s), U8, cell=9.952x9.947 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4841`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4841` |
+| `h4851` | RasterDataset (3-band U8) | 5620x4311px, 3 band(s), U8, cell=9.905x9.993 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4851`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4851` |
+| `h4852` | RasterDataset (3-band U8) | 5628x4360px, 3 band(s), U8, cell=9.893x9.882 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4852`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4852` |
+| `h4853` | RasterDataset (3-band U8) | 5628x4374px, 3 band(s), U8, cell=9.892x9.85 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4853`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4853` |
+| `h4863` | RasterDataset (3-band U8) | 5683x4355px, 3 band(s), U8, cell=9.795x9.853 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4863`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4863` |
+| `h4864` | RasterDataset (3-band U8) | 5645x4339px, 3 band(s), U8, cell=9.861x9.889 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4864`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4864` |
+| `h4865` | RasterDataset (3-band U8) | 5652x4353px, 3 band(s), U8, cell=9.851x9.857 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4865`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4865` |
+| `h49101` | RasterDataset (3-band U8) | 5730x4362px, 3 band(s), U8, cell=9.714x9.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h49101`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h49101` |
+| `h49102` | RasterDataset (3-band U8) | 5718x4386px, 3 band(s), U8, cell=9.735x9.687 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h49102`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h49102` |
+| `h4955m` | RasterDataset (3-band U8) | 5665x4377px, 3 band(s), U8, cell=9.827x9.842 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4955m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4955m` |
+| `h4989` | RasterDataset (3-band U8) | 5921x4352px, 3 band(s), U8, cell=9.402x9.448 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4989`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h4989` |
+| `h50104` | RasterDataset (3-band U8) | 5750x4383px, 3 band(s), U8, cell=9.682x9.692 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50104`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50104` |
+| `h50105` | RasterDataset (3-band U8) | 5733x4367px, 3 band(s), U8, cell=9.711x9.729 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50105`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50105` |
+| `h5010m` | RasterDataset (3-band U8) | 5587x4352px, 3 band(s), U8, cell=9.963x10.04 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5010m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5010m` |
+| `h50112` | RasterDataset (3-band U8) | 5758x4351px, 3 band(s), U8, cell=9.668x9.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112`, `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112_1`, `ru_topo_model_1977/ru_topo_model.gdb/h50112`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50112` |
+| `h50113` | RasterDataset (3-band U8) | 5775x4374px, 3 band(s), U8, cell=9.64x9.688 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50113`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50113` |
+| `h50124m` | RasterDataset (3-band U8) | 5770x4382px, 3 band(s), U8, cell=9.647x9.638 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50124m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50124m` |
+| `h50125m` | RasterDataset (3-band U8) | 5765x4387px, 3 band(s), U8, cell=9.655x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50125m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h50125m` |
+| `h5021m` | RasterDataset (3-band U8) | 5604x4368px, 3 band(s), U8, cell=9.934x9.966 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5021m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5021m` |
+| `h5022m` | RasterDataset (3-band U8) | 5416x4348px, 3 band(s), U8, cell=10.28x10.01 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5022m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5022m` |
+| `h5033m` | RasterDataset (3-band U8) | 5624x4357px, 3 band(s), U8, cell=9.897x9.952 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5033m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5033m` |
+| `h5037` | RasterDataset (3-band U8) | 5621x4340px, 3 band(s), U8, cell=9.904x9.963 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5037`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5037` |
+| `h5038` | RasterDataset (3-band U8) | 5622x4337px, 3 band(s), U8, cell=9.9x9.97 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5038m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/h5038`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5038` |
+| `h5039` | RasterDataset (3-band U8) | 5519x4375px, 3 band(s), U8, cell=10.09x9.882 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5039n_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/h5039`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5039` |
+| `h5049` | RasterDataset (3-band U8) | 5632x4359px, 3 band(s), U8, cell=9.884x9.883 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5049`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5049` |
+| `h5081` | RasterDataset (3-band U8) | 5699x4371px, 3 band(s), U8, cell=9.768x9.79 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5081`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5081` |
+| `h5092` | RasterDataset (3-band U8) | 5736x4393px, 3 band(s), U8, cell=9.704x9.707 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5092`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5092` |
+| `h5093` | RasterDataset (3-band U8) | 5702x4375px, 3 band(s), U8, cell=9.763x9.749 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5093`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h5093` |
+| `h509m` | RasterDataset (3-band U8) | 5552x4360px, 3 band(s), U8, cell=10.03x10.02 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h509m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h509m` |
+| `h51111` | RasterDataset (3-band U8) | 5764x4386px, 3 band(s), U8, cell=9.659x9.663 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h51111`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h51111` |
+| `h_48_103_Clip` | RasterDataset (3-band U8) | 5741x4368px, 3 band(s), U8, cell=9.694x9.727 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_103_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_103_Clip` |
+| `h_48_104_Clip` | RasterDataset (3-band U8) | 5698x4317px, 3 band(s), U8, cell=9.769x9.841 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_104_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_104_Clip` |
+| `h_48_27_Clip` | RasterDataset (3-band U8) | 5576x4340px, 3 band(s), U8, cell=9.982x9.988 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_27_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_27_Clip` |
+| `h_48_28_Clip` | RasterDataset (3-band U8) | 5588x4353px, 3 band(s), U8, cell=9.962x9.959 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_28_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_28_Clip` |
+| `h_48_29_Clip` | RasterDataset (3-band U8) | 5562x4331px, 3 band(s), U8, cell=10.01x10.01 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_29_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_29_Clip` |
+| `h_48_30_Clip` | RasterDataset (3-band U8) | 5581x4342px, 3 band(s), U8, cell=9.973x9.982 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_30_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_30_Clip` |
+| `h_48_54_Clip` | RasterDataset (3-band U8) | 5635x4363px, 3 band(s), U8, cell=9.878x9.872 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_54_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_54_Clip` |
+| `h_48_66_Clip` | RasterDataset (3-band U8) | 5648x4356px, 3 band(s), U8, cell=9.854x9.85 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_66_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_66_Clip` |
+| `h_48_75_Clip` | RasterDataset (3-band U8) | 5695x4392px, 3 band(s), U8, cell=9.775x9.743 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_75_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_75_Clip` |
+| `h_48_76_Clip` | RasterDataset (3-band U8) | 5711x4384px, 3 band(s), U8, cell=9.746x9.761 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_76_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_76_Clip` |
+| `h_48_77_Clip` | RasterDataset (3-band U8) | 5691x4378px, 3 band(s), U8, cell=9.781x9.774 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_77_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_77_Clip` |
+| `h_48_78_Clip` | RasterDataset (3-band U8) | 5699x4375px, 3 band(s), U8, cell=9.768x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_78_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_78_Clip` |
+| `h_48_87_Clip` | RasterDataset (3-band U8) | 5721x4374px, 3 band(s), U8, cell=9.729x9.75 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_87_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_87_Clip` |
+| `h_48_90_Clip` | RasterDataset (3-band U8) | 5717x4383px, 3 band(s), U8, cell=9.737x9.73 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_90_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_48_90_Clip` |
+| `h_49_50_Clip` | RasterDataset (3-band U8) | 5426x4372px, 3 band(s), U8, cell=10.26x10.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_49_50_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_49_50_Clip` |
+| `h_49_61_Clip` | RasterDataset (3-band U8) | 5445x4361px, 3 band(s), U8, cell=10.22x10.28 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_49_61_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_49_61_Clip` |
+| `h_49_73_Clip` | RasterDataset (3-band U8) | 5459x4367px, 3 band(s), U8, cell=10.2x10.23 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_49_73_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_49_73_Clip` |
+| `h_50_136_Clip` | RasterDataset (3-band U8) | 5791x4369px, 3 band(s), U8, cell=9.611x9.631 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_136_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_136_Clip` |
+| `h_50_137_Clip` | RasterDataset (3-band U8) | 5787x4375px, 3 band(s), U8, cell=9.619x9.617 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_137_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_137_Clip` |
+| `h_50_34_Clip` | RasterDataset (3-band U8) | 5608x4335px, 3 band(s), U8, cell=9.926x10 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_34_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_34_Clip` |
+| `h_50_69_Clip` | RasterDataset (3-band U8) | 5690x4361px, 3 band(s), U8, cell=9.783x9.838 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_69_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_69_Clip` |
+| `h_50_82_Clip` | RasterDataset (3-band U8) | 5695x4373px, 3 band(s), U8, cell=9.774x9.785 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_82_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_82_Clip` |
+| `h_50_94_Clip` | RasterDataset (3-band U8) | 5690x4323px, 3 band(s), U8, cell=9.782x9.863 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_94_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_h_50_94_Clip` |
+| `i4947m` | RasterDataset (3-band U8) | 5384x4386px, 3 band(s), U8, cell=10.34x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4947m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4947m` |
+| `i4948m` | RasterDataset (3-band U8) | 5387x4357px, 3 band(s), U8, cell=10.33x10.38 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4948m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4948m` |
+| `i4951` | RasterDataset (3-band U8) | 5435x4369px, 3 band(s), U8, cell=10.24x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4951`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4951` |
+| `i4959m` | RasterDataset (3-band U8) | 5418x4363px, 3 band(s), U8, cell=10.27x10.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4959m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4959m` |
+| `i4960m` | RasterDataset (3-band U8) | 5408x4380px, 3 band(s), U8, cell=10.29x10.28 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4960m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4960m` |
+| `i4962` | RasterDataset (3-band U8) | 5395x4344px, 3 band(s), U8, cell=10.32x10.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4962`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4962` |
+| `i4963` | RasterDataset (3-band U8) | 5451x4366px, 3 band(s), U8, cell=10.21x10.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4963`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4963` |
+| `i4971` | RasterDataset (3-band U8) | 5429x4388px, 3 band(s), U8, cell=10.26x10.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4971`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4971` |
+| `i4975` | RasterDataset (3-band U8) | 5451x4360px, 3 band(s), U8, cell=10.21x10.25 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4975`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i4975` |
+| `i50131` | RasterDataset (3-band U8) | 5541x4373px, 3 band(s), U8, cell=10.05x10.06 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i50131`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50131` |
+| `i50132` | RasterDataset (3-band U8) | 5543x4379px, 3 band(s), U8, cell=10.04x10.05 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i50132`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50132` |
+| `i50143` | RasterDataset (3-band U8) | 5556x4383px, 3 band(s), U8, cell=10.02x9.998 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i50143`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50143` |
+| `i50144` | RasterDataset (3-band U8) | 5555x4371px, 3 band(s), U8, cell=10.02x10.03 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i50144`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i50144` |
+| `i5017` | RasterDataset (3-band U8) | 3565x2917px, 3 band(s), U8, cell=15.62x15.63 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5017`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5017` |
+| `i5018` | RasterDataset (3-band U8) | 3567x2893px, 3 band(s), U8, cell=15.61x15.76 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5018`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5018` |
+| `i5029` | RasterDataset (3-band U8) | 3582x2917px, 3 band(s), U8, cell=15.54x15.56 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5029`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5029` |
+| `i5030` | RasterDataset (3-band U8) | 3570x2889px, 3 band(s), U8, cell=15.6x15.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5030`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5030` |
+| `i5037m` | RasterDataset (3-band U8) | 5399x4360px, 3 band(s), U8, cell=10.31x10.37 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5037m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5037m` |
+| `i5047` | RasterDataset (3-band U8) | 5370x4358px, 3 band(s), U8, cell=10.37x10.38 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5047`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5047` |
+| `i5049m` | RasterDataset (3-band U8) | 5417x4392px, 3 band(s), U8, cell=10.28x10.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5049m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5049m` |
+| `i5050` | RasterDataset (3-band U8) | 5646x4357px, 3 band(s), U8, cell=9.859x9.885 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5050n_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/i5050`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5050` |
+| `i5051` | RasterDataset (3-band U8) | 5653x4379px, 3 band(s), U8, cell=9.848x9.839 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5051`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5051` |
+| `i5059` | RasterDataset (3-band U8) | 5423x4372px, 3 band(s), U8, cell=10.27x10.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5059`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5059` |
+| `i5061` | RasterDataset (3-band U8) | 5691x4367px, 3 band(s), U8, cell=9.78x9.827 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5061`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5061` |
+| `i5062` | RasterDataset (3-band U8) | 5681x4352px, 3 band(s), U8, cell=9.799x9.859 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5062`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5062` |
+| `i5063` | RasterDataset (3-band U8) | 5662x4359px, 3 band(s), U8, cell=9.833x9.845 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `geodatabases/city_groups.gdb/i5063`, `ru_topo_model_1977/ru_topo_model.gdb/i5063`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5063` |
+| `i5067` | RasterDataset (3-band U8) | 5430x4384px, 3 band(s), U8, cell=10.25x10.23 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5067`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i5067` |
+| `i_49_39_Clip` | RasterDataset (3-band U8) | 5385x4382px, 3 band(s), U8, cell=10.34x10.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_49_39_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_49_39_Clip` |
+| `i_49_49_Clip` | RasterDataset (3-band U8) | 5395x4348px, 3 band(s), U8, cell=10.32x10.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_49_49_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_49_49_Clip` |
+| `i_49_74_Clip` | RasterDataset (3-band U8) | 5421x4352px, 3 band(s), U8, cell=10.27x10.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_49_74_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_49_74_Clip` |
+| `i_50_35_Clip` | RasterDataset (3-band U8) | 5374x4361px, 3 band(s), U8, cell=10.36x10.41 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_35_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_35_Clip` |
+| `i_50_46_Clip` | RasterDataset (3-band U8) | 5396x4380px, 3 band(s), U8, cell=10.32x10.33 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_46_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_46_Clip` |
+| `i_50_58_Clip` | RasterDataset (3-band U8) | 5421x4367px, 3 band(s), U8, cell=10.27x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_58_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_58_Clip` |
+| `i_50_60_Clip` | RasterDataset (3-band U8) | 5426x4368px, 3 band(s), U8, cell=10.26x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_60_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_60_Clip` |
+| `i_50_70_Clip` | RasterDataset (3-band U8) | 5443x4356px, 3 band(s), U8, cell=10.23x10.29 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_70_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_70_Clip` |
+| `i_50_71_Clip` | RasterDataset (3-band U8) | 5431x4385px, 3 band(s), U8, cell=10.25x10.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_71_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_71_Clip` |
+| `i_50_72_Clip` | RasterDataset (3-band U8) | 5433x4390px, 3 band(s), U8, cell=10.24x10.21 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_72_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_i_50_72_Clip` |
+| `j4320` | RasterDataset (3-band U8) | 5010x4342px, 3 band(s), U8, cell=11.11x11.08 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j4320`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4320` |
+| `j4321` | RasterDataset (3-band U8) | 5034x4362px, 3 band(s), U8, cell=11.06x11.03 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j4321`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4321` |
+| `j4332` | RasterDataset (3-band U8) | 5063x4354px, 3 band(s), U8, cell=10.99x10.99 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j4332`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4332` |
+| `j48124` | RasterDataset (3-band U8) | 5214x4311px, 3 band(s), U8, cell=10.68x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j48124`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j48124` |
+| `j48125` | RasterDataset (3-band U8) | 5272x4379px, 3 band(s), U8, cell=10.56x10.55 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j48125`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j48125` |
+| `j48136` | RasterDataset (3-band U8) | 5258x4339px, 3 band(s), U8, cell=10.59x10.59 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j48136`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j48136` |
+| `j4862m` | RasterDataset (3-band U8) | 5141x4353px, 3 band(s), U8, cell=10.83x10.84 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j4862m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j4862m` |
+| `j50114` | RasterDataset (3-band U8) | 5266x4395px, 3 band(s), U8, cell=10.57x10.55 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50114`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50114` |
+| `j50115` | RasterDataset (3-band U8) | 5247x4343px, 3 band(s), U8, cell=10.61x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50115`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50115` |
+| `j50116` | RasterDataset (3-band U8) | 5257x4383px, 3 band(s), U8, cell=10.59x10.58 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50116`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50116` |
+| `j50117` | RasterDataset (3-band U8) | 5268x4342px, 3 band(s), U8, cell=10.57x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50117`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50117` |
+| `j50124` | RasterDataset (3-band U8) | 5276x4356px, 3 band(s), U8, cell=10.55x10.6 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50124`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50124` |
+| `j50125` | RasterDataset (3-band U8) | 5276x4350px, 3 band(s), U8, cell=10.55x10.62 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50125`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50125` |
+| `j50126` | RasterDataset (3-band U8) | 5265x4376px, 3 band(s), U8, cell=10.57x10.55 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50126`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50126` |
+| `j50127` | RasterDataset (3-band U8) | 5280x4369px, 3 band(s), U8, cell=10.54x10.57 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50127`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50127` |
+| `j50128m` | RasterDataset (3-band U8) | 5282x4366px, 3 band(s), U8, cell=10.54x10.58 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50128m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50128m` |
+| `j50129m` | RasterDataset (3-band U8) | 5278x4347px, 3 band(s), U8, cell=10.55x10.62 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50129m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j50129m` |
+| `j5039` | RasterDataset (3-band U8) | 5123x4365px, 3 band(s), U8, cell=10.87x10.92 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5039`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5039` |
+| `j5040` | RasterDataset (3-band U8) | 5112x4386px, 3 band(s), U8, cell=10.89x10.87 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5040`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5040` |
+| `j5061` | RasterDataset (3-band U8) | 5153x4382px, 3 band(s), U8, cell=10.8x10.77 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5061`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5061` |
+| `j5062` | RasterDataset (3-band U8) | 5178x4361px, 3 band(s), U8, cell=10.75x10.82 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5062`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5062` |
+| `j5073` | RasterDataset (3-band U8) | 5183x4387px, 3 band(s), U8, cell=10.74x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5073`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5073` |
+| `j5074` | RasterDataset (3-band U8) | 5194x4368px, 3 band(s), U8, cell=10.72x10.76 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5074`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5074` |
+| `j5093` | RasterDataset (3-band U8) | 5214x4368px, 3 band(s), U8, cell=10.68x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5093`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5093` |
+| `j5188_1983` | RasterDataset (3-band U8) | 5221x4382px, 3 band(s), U8, cell=10.66x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5188_1983`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5188_1983` |
+| `j5189` | RasterDataset (3-band U8) | 5214x4388px, 3 band(s), U8, cell=10.68x10.66 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5189`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5189` |
+| `j5189_1983` | RasterDataset (3-band U8) | 5224x4381px, 3 band(s), U8, cell=10.66x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5189_1983`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j5189_1983` |
+| `j519` | RasterDataset (3-band U8) | 5016x4332px, 3 band(s), U8, cell=11.1x11.16 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j519`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_j519` |
+| `k447` | RasterDataset (3-band U8) | 4725x4367px, 3 band(s), U8, cell=11.78x11.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k447`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k447` |
+| `k4521` | RasterDataset (3-band U8) | 4752x4367px, 3 band(s), U8, cell=11.71x11.72 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k4521`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4521` |
+| `k4566` | RasterDataset (3-band U8) | 4848x4356px, 3 band(s), U8, cell=11.48x11.49 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k4566`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4566` |
+| `k457` | RasterDataset (3-band U8) | 4746x4385px, 3 band(s), U8, cell=11.73x11.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k457`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k457` |
+| `k4577` | RasterDataset (3-band U8) | 4864x4372px, 3 band(s), U8, cell=11.45x11.4 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k4577`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4577` |
+| `k458` | RasterDataset (3-band U8) | 4722x4387px, 3 band(s), U8, cell=11.79x11.73 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k458`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k458` |
+| `k4589` | RasterDataset (3-band U8) | 4920x4385px, 3 band(s), U8, cell=11.31x11.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k4589`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k4589` |
+| `k49107` | RasterDataset (3-band U8) | 4954x4354px, 3 band(s), U8, cell=11.24x11.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49107`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49107` |
+| `k49115` | RasterDataset (3-band U8) | 4967x4353px, 3 band(s), U8, cell=11.21x11.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49115`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49115` |
+| `k49116` | RasterDataset (3-band U8) | 4977x4356px, 3 band(s), U8, cell=11.19x11.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49116`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49116` |
+| `k49119` | RasterDataset (3-band U8) | 4977x4369px, 3 band(s), U8, cell=11.18x11.23 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49119`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49119` |
+| `k49128` | RasterDataset (3-band U8) | 4999x4357px, 3 band(s), U8, cell=11.14x11.2 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49128`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49128` |
+| `k49143` | RasterDataset (3-band U8) | 5040x4396px, 3 band(s), U8, cell=11.04x11.04 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49143`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49143` |
+| `k49144` | RasterDataset (3-band U8) | 5017x4374px, 3 band(s), U8, cell=11.1x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49144`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k49144` |
+| `k51141` | RasterDataset (3-band U8) | 5007x4374px, 3 band(s), U8, cell=11.12x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k51141`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k51141` |
+| `k5147` | RasterDataset (3-band U8) | 4819x4377px, 3 band(s), U8, cell=11.55x11.57 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5147`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5147` |
+| `k5147m` | RasterDataset (3-band U8) | 5266x5325px, 3 band(s), U8, cell=11.55x11.57 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5147m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5147m` |
+| `k5156` | RasterDataset (3-band U8) | 4847x4378px, 3 band(s), U8, cell=11.48x11.5 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5156`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5156` |
+| `k5164` | RasterDataset (3-band U8) | 4870x4365px, 3 band(s), U8, cell=11.43x11.47 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5164`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5164` |
+| `k5168` | RasterDataset (3-band U8) | 4867x4362px, 3 band(s), U8, cell=11.44x11.47 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5168`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5168` |
+| `k5176` | RasterDataset (3-band U8) | 4900x4376px, 3 band(s), U8, cell=11.36x11.39 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5176`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5176` |
+| `k5245_Clip` | RasterDataset (3-band U8) | 4821x4361px, 3 band(s), U8, cell=11.55x11.61 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5245_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_k5245_Clip` |
+| `l44139` | RasterDataset (3-band U8) | 4605x4285px, 3 band(s), U8, cell=12.09x12.07 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l44139`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l44139` |
+| `l45139` | RasterDataset (3-band U8) | 4713x4377px, 3 band(s), U8, cell=11.81x11.82 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l45139`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l45139` |
+| `l45140` | RasterDataset (3-band U8) | 4713x4380px, 3 band(s), U8, cell=11.81x11.81 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l45140`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l45140` |
+| `l50131` | RasterDataset (3-band U8) | 4683x4388px, 3 band(s), U8, cell=11.89x11.86 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l50131`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50131` |
+| `l50132` | RasterDataset (3-band U8) | 4699x4382px, 3 band(s), U8, cell=11.85x11.88 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l50132`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50132` |
+| `l50143` | RasterDataset (3-band U8) | 4720x4370px, 3 band(s), U8, cell=11.79x11.84 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l50143`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50143` |
+| `l50144` | RasterDataset (3-band U8) | 4707x4385px, 3 band(s), U8, cell=11.83x11.8 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l50144`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l50144` |
+| `l51106` | RasterDataset (3-band U8) | 4635x4386px, 3 band(s), U8, cell=12.01x12 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l51106`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l51106` |
+| `l5178` | RasterDataset (3-band U8) | 4586x4378px, 3 band(s), U8, cell=12.14x12.17 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l5178`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5178` |
+| `l5190` | RasterDataset (3-band U8) | 4616x4381px, 3 band(s), U8, cell=12.06x12.09 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l5190`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5190` |
+| `l5245` | RasterDataset (3-band U8) | 5424x5280px, 3 band(s), U8, cell=11.55x11.61 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l5245`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5245` |
+| `l5273` | RasterDataset (3-band U8) | 4566x4394px, 3 band(s), U8, cell=12.19x12.13 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5273m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5273m_Clip` |
+| `l5274` | RasterDataset (3-band U8) | 4573x4377px, 3 band(s), U8, cell=12.17x12.17 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5274m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5274m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_h4889_Clip` | RasterDataset (3-band U8) | 5723x4361px, 3 band(s), U8, cell=9.726x9.777 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_h4889_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_h4889_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_h4948m_Clip` | RasterDataset (3-band U8) | 5601x4353px, 3 band(s), U8, cell=9.937x9.93 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_h4948m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_h4948m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_h4972m_Clip` | RasterDataset (3-band U8) | 5668x4380px, 3 band(s), U8, cell=9.82x9.795 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_h4972m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_h4972m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_i51121m_Clip` | RasterDataset (3-band U8) | 3697x2915px, 3 band(s), U8, cell=15.05x15.09 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_i51121m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_i51121m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_i51133m_Clip` | RasterDataset (3-band U8) | 3713x2900px, 3 band(s), U8, cell=14.99x15.11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_i51133m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_i51133m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4310_Clip` | RasterDataset (3-band U8) | 4984x4324px, 3 band(s), U8, cell=11.17x11.18 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4310_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4310_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4319_Clip` | RasterDataset (3-band U8) | 5045x4362px, 3 band(s), U8, cell=11.03x11.03 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4319_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4319_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4322_Clip` | RasterDataset (3-band U8) | 5053x4375px, 3 band(s), U8, cell=11.01x10.99 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4322_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4322_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4331_Clip` | RasterDataset (3-band U8) | 5055x4349px, 3 band(s), U8, cell=11.01x11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4331_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4331_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4333_Clip` | RasterDataset (3-band U8) | 5078x4384px, 3 band(s), U8, cell=10.96x10.91 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4333_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4333_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4334_Clip` | RasterDataset (3-band U8) | 5057x4357px, 3 band(s), U8, cell=11.01x10.98 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4334_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4334_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4343_Clip` | RasterDataset (3-band U8) | 5077x4346px, 3 band(s), U8, cell=10.96x10.97 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4343_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4343_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4344_Clip` | RasterDataset (3-band U8) | 5074x4356px, 3 band(s), U8, cell=10.97x10.94 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4344_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4344_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4345_Clip` | RasterDataset (3-band U8) | 5075x4355px, 3 band(s), U8, cell=10.97x10.94 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4345_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4345_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4346_Clip` | RasterDataset (3-band U8) | 5041x4313px, 3 band(s), U8, cell=11.04x11.05 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4346_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4346_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4347_Clip` | RasterDataset (3-band U8) | 4971x4311px, 3 band(s), U8, cell=11.2x11.21 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4347_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4347_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j438_Clip` | RasterDataset (3-band U8) | 5016x4353px, 3 band(s), U8, cell=11.1x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j438_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j438_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j439_Clip` | RasterDataset (3-band U8) | 5009x4355px, 3 band(s), U8, cell=11.11x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j439_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j439_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j44101_Clip` | RasterDataset (3-band U8) | 5209x4367px, 3 band(s), U8, cell=10.69x10.66 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44101_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j44102_Clip` | RasterDataset (3-band U8) | 5228x4344px, 3 band(s), U8, cell=10.65x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44102_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44102_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j44103_Clip` | RasterDataset (3-band U8) | 5233x4373px, 3 band(s), U8, cell=10.64x10.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44103_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44103_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j44111_Clip` | RasterDataset (3-band U8) | 5238x4379px, 3 band(s), U8, cell=10.63x10.59 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44111_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44111_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j44112_Clip` | RasterDataset (3-band U8) | 5226x4363px, 3 band(s), U8, cell=10.65x10.63 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44112_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44112_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j44113_Clip` | RasterDataset (3-band U8) | 5224x4358px, 3 band(s), U8, cell=10.66x10.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j44113_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j44113_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4487_Clip` | RasterDataset (3-band U8) | 5194x4372px, 3 band(s), U8, cell=10.72x10.7 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4487_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4487_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4488_Clip` | RasterDataset (3-band U8) | 5714x4381px, 3 band(s), U8, cell=9.742x9.734 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4488_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4488_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4488aa_Clip` | RasterDataset (3-band U8) | 5189x4369px, 3 band(s), U8, cell=10.73x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4488aa_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4488aa_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4489_Clip` | RasterDataset (3-band U8) | 5183x4367px, 3 band(s), U8, cell=10.74x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4489_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4489_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j4499_Clip` | RasterDataset (3-band U8) | 5201x4355px, 3 band(s), U8, cell=10.7x10.69 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j4499_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j4499_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j48137m_Clip` | RasterDataset (3-band U8) | 5279x4369px, 3 band(s), U8, cell=10.55x10.52 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j48137m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j48137m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j50104_Clip` | RasterDataset (3-band U8) | 5230x4342px, 3 band(s), U8, cell=10.64x10.72 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50104_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50104_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j50105_Clip` | RasterDataset (3-band U8) | 5224x4386px, 3 band(s), U8, cell=10.66x10.61 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50105_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50105_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j50106_Clip` | RasterDataset (3-band U8) | 5245x4364px, 3 band(s), U8, cell=10.61x10.67 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50106_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50106_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j50107_Clip` | RasterDataset (3-band U8) | 5238x4375px, 3 band(s), U8, cell=10.63x10.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50107_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50107_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j50136_Clip` | RasterDataset (3-band U8) | 5313x4365px, 3 band(s), U8, cell=10.48x10.53 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j50136_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j50136_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j5092_Clip` | RasterDataset (3-band U8) | 5219x4375px, 3 band(s), U8, cell=10.67x10.69 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j5092_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j5092_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j5095_Clip` | RasterDataset (3-band U8) | 5209x4353px, 3 band(s), U8, cell=10.68x10.75 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j5095_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j5095_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j51_100_Clip` | RasterDataset (3-band U8) | 5245x4364px, 3 band(s), U8, cell=10.61x10.67 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j51_100_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j51_100_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_j51_101_Clip` | RasterDataset (3-band U8) | 5236x4358px, 3 band(s), U8, cell=10.63x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_j51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_j51_101_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k51100m_Clip` | RasterDataset (3-band U8) | 390x4344px, 3 band(s), U8, cell=11.29x11.34 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51100m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51100m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k51101m_Clip` | RasterDataset (3-band U8) | 4937x4378px, 3 band(s), U8, cell=11.27x11.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51101m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_101_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k51112m_Clip` | RasterDataset (3-band U8) | 4981x4361px, 3 band(s), U8, cell=11.17x11.25 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51112m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51112m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k51113m_Clip` | RasterDataset (3-band U8) | 4970x4354px, 3 band(s), U8, cell=11.2x11.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51113m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51113m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k51129m_Clip` | RasterDataset (3-band U8) | 5001x4364px, 3 band(s), U8, cell=11.13x11.18 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51129m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51129m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k51130m_Clip` | RasterDataset (3-band U8) | 4986x4350px, 3 band(s), U8, cell=11.16x11.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51130m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51130m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k51142m_Clip` | RasterDataset (3-band U8) | 5002x4381px, 3 band(s), U8, cell=11.13x11.08 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51142m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51142m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5146m_Clip` | RasterDataset (3-band U8) | 4825x4370px, 3 band(s), U8, cell=11.54x11.58 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5146m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5146m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5155m_Clip` | RasterDataset (3-band U8) | 4838x4394px, 3 band(s), U8, cell=11.51x11.46 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5155m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_55_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5157m_Clip` | RasterDataset (3-band U8) | 4839x4362px, 3 band(s), U8, cell=11.5x11.54 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5157m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_57_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5163_m_Clip` | RasterDataset (3-band U8) | 4862x4360px, 3 band(s), U8, cell=11.45x11.48 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5163_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5163_m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5165_m_Clip` | RasterDataset (3-band U8) | 4868x4371px, 3 band(s), U8, cell=11.43x11.45 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5165_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5165_m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5167_m_Clip` | RasterDataset (3-band U8) | 4864x4353px, 3 band(s), U8, cell=11.44x11.5 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5167_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5167_m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5169_m_Clip` | RasterDataset (3-band U8) | 4851x4378px, 3 band(s), U8, cell=11.48x11.43 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5169_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5169_m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5175_m_Clip` | RasterDataset (3-band U8) | 4894x4348px, 3 band(s), U8, cell=11.37x11.46 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5175_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5175_m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5177_b_m_Clip` | RasterDataset (3-band U8) | 4886x4378px, 3 band(s), U8, cell=11.39x11.38 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5177_b_m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5177_b_m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5179m_Clip` | RasterDataset (3-band U8) | 4898x4373px, 3 band(s), U8, cell=11.36x11.39 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5179m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5179m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5180m_Clip` | RasterDataset (3-band U8) | 4898x4380px, 3 band(s), U8, cell=11.36x11.37 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5180m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5180m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k5181m_Clip` | RasterDataset (3-band U8) | 4896x4387px, 3 band(s), U8, cell=11.37x11.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5181m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5181m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_45_19_Clip` | RasterDataset (3-band U8) | 4743x4368px, 3 band(s), U8, cell=11.74x11.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_19_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_19_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_45_20_Clip` | RasterDataset (3-band U8) | 4743x4379px, 3 band(s), U8, cell=11.74x11.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_20_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_20_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_45_76_Clip` | RasterDataset (3-band U8) | 4896x4386px, 3 band(s), U8, cell=11.37x11.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_76_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_76_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_45_88_Clip` | RasterDataset (3-band U8) | 4920x4385px, 3 band(s), U8, cell=11.32x11.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_45_88_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_45_88_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_49_106_Clip` | RasterDataset (3-band U8) | 4935x4338px, 3 band(s), U8, cell=11.28x11.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_106_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_106_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_49_108_Clip` | RasterDataset (3-band U8) | 4915x4319px, 3 band(s), U8, cell=11.32x11.41 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_108_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_108_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_49_118_Clip` | RasterDataset (3-band U8) | 4980x4363px, 3 band(s), U8, cell=11.18x11.25 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_118_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_118_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_49_120_Clip` | RasterDataset (3-band U8) | 4964x4380px, 3 band(s), U8, cell=11.21x11.2 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_120_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_120_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_49_127_Clip` | RasterDataset (3-band U8) | 4992x4351px, 3 band(s), U8, cell=11.15x11.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_127_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_127_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_49_142_Clip` | RasterDataset (3-band U8) | 5008x4370px, 3 band(s), U8, cell=11.11x11.11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_49_142_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_49_142_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_51_100_Clip` | RasterDataset (3-band U8) | 4932x4344px, 3 band(s), U8, cell=11.29x11.34 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_100_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_100_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_51_101_Clip` | RasterDataset (3-band U8) | 4937x4378px, 3 band(s), U8, cell=11.27x11.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k51101m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_101_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k51101m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_101_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_51_55_Clip` | RasterDataset (3-band U8) | 4838x4394px, 3 band(s), U8, cell=11.51x11.46 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5155m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_55_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5155m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_55_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_k_51_57_Clip` | RasterDataset (3-band U8) | 4839x4362px, 3 band(s), U8, cell=11.5x11.54 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k5157m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_k_51_57_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k5157m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_k_51_57_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l45127m_Clip` | RasterDataset (3-band U8) | 4623x4335px, 3 band(s), U8, cell=12.04x12 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l45127m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l45127m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l45128m_Clip` | RasterDataset (3-band U8) | 4653x4366px, 3 band(s), U8, cell=11.96x11.92 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l45128m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l45128m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5190m_Clip` | RasterDataset (3-band U8) | 4613x4381px, 3 band(s), U8, cell=12.07x12.09 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5190m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5190m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5261m_Clip` | RasterDataset (3-band U8) | 4558x4357px, 3 band(s), U8, cell=12.21x12.29 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5261m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5261m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5262m_Clip` | RasterDataset (3-band U8) | 4556x4365px, 3 band(s), U8, cell=12.22x12.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5262m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5262m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5263m_Clip` | RasterDataset (3-band U8) | 4529x4334px, 3 band(s), U8, cell=12.29x12.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5263m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5263m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5273m_Clip` | RasterDataset (3-band U8) | 4566x4394px, 3 band(s), U8, cell=12.19x12.13 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5273m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5273` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5274m_Clip` | RasterDataset (3-band U8) | 4573x4377px, 3 band(s), U8, cell=12.17x12.17 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5274m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5274` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5275m_Clip` | RasterDataset (3-band U8) | 4578x4367px, 3 band(s), U8, cell=12.16x12.2 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5275m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5275m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5285m_Clip` | RasterDataset (3-band U8) | 4609x4371px, 3 band(s), U8, cell=12.08x12.11 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5285m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5285m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5286m_Clip` | RasterDataset (3-band U8) | 4605x4381px, 3 band(s), U8, cell=12.09x12.08 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5286m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5286m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5287m_Clip` | RasterDataset (3-band U8) | 4605x4362px, 3 band(s), U8, cell=12.09x12.14 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5287m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5287m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5297m_Clip` | RasterDataset (3-band U8) | 4642x4362px, 3 band(s), U8, cell=11.99x12.06 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5297m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5297m_Clip` |
+| `ProjectRaster_OutRaster_c6840s_100_r8_l5298m_Clip` | RasterDataset (3-band U8) | 4634x4380px, 3 band(s), U8, cell=12.01x12.01 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5298m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5298m_Clip` |
+| `ProjectRaster_OutRaster_e4912` | RasterDataset (3-band U8) | 6110x4317px, 3 band(s), U8, cell=9.112x9.201 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/e4912`, `russian_topo_mosaic/russian_topo_mosaic.gdb/e4912` |
+| `ProjectRaster_OutRaster_e495` | RasterDataset (3-band U8) | 6168x4367px, 3 band(s), U8, cell=9.025x9.037 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/e495`, `russian_topo_mosaic/russian_topo_mosaic.gdb/e495` |
+| `ProjectRaster_OutRaster_f49113` | RasterDataset (3-band U8) | 6126x4376px, 3 band(s), U8, cell=9.088x9.077 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49113`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49113` |
+| `ProjectRaster_OutRaster_f49114` | RasterDataset (3-band U8) | 6141x4365px, 3 band(s), U8, cell=9.066x9.101 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49114`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49114` |
+| `ProjectRaster_OutRaster_f49125` | RasterDataset (3-band U8) | 6136x4366px, 3 band(s), U8, cell=9.071x9.075 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49125`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49125` |
+| `ProjectRaster_OutRaster_f49126` | RasterDataset (3-band U8) | 6141x4370px, 3 band(s), U8, cell=9.065x9.067 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49126`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49126` |
+| `ProjectRaster_OutRaster_f49136` | RasterDataset (3-band U8) | 6132x4342px, 3 band(s), U8, cell=9.078x9.102 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49136`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49136` |
+| `ProjectRaster_OutRaster_f49137` | RasterDataset (3-band U8) | 6129x4340px, 3 band(s), U8, cell=9.084x9.105 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49137`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49137` |
+| `ProjectRaster_OutRaster_f49138` | RasterDataset (3-band U8) | 6138x4352px, 3 band(s), U8, cell=9.069x9.081 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f49138`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f49138` |
+| `ProjectRaster_OutRaster_f4935_Clip` | RasterDataset (3-band U8) | 6028x4370px, 3 band(s), U8, cell=9.234x9.231 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4935_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4935_Clip` |
+| `ProjectRaster_OutRaster_f4936_Clip` | RasterDataset (3-band U8) | 6016x4363px, 3 band(s), U8, cell=9.253x9.248 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4936_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4936_Clip` |
+| `ProjectRaster_OutRaster_f4947_Clip` | RasterDataset (3-band U8) | 6027x4351px, 3 band(s), U8, cell=9.235x9.258 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4947_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4947_Clip` |
+| `ProjectRaster_OutRaster_f4948_Clip` | RasterDataset (3-band U8) | 6053x4379px, 3 band(s), U8, cell=9.197x9.199 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4948_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4948_Clip` |
+| `ProjectRaster_OutRaster_f4958_Clip` | RasterDataset (3-band U8) | 6076x4362px, 3 band(s), U8, cell=9.162x9.21 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4958_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4958_Clip` |
+| `ProjectRaster_OutRaster_f4970` | RasterDataset (3-band U8) | 6077x4368px, 3 band(s), U8, cell=9.16x9.171 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4970`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4970` |
+| `ProjectRaster_OutRaster_f4971m` | RasterDataset (3-band U8) | 6067x4368px, 3 band(s), U8, cell=9.175x9.172 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4971m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4971m` |
+| `ProjectRaster_OutRaster_f4972m` | RasterDataset (3-band U8) | 6071x4335px, 3 band(s), U8, cell=9.17x9.242 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f4972m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f4972m` |
+| `ProjectRaster_OutRaster_f5025_Clip` | RasterDataset (3-band U8) | 6049x4361px, 3 band(s), U8, cell=9.202x9.253 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5025_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5025_Clip` |
+| `ProjectRaster_OutRaster_f5026_Clip` | RasterDataset (3-band U8) | 6017x4363px, 3 band(s), U8, cell=9.251x9.247 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5026_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5026_Clip` |
+| `ProjectRaster_OutRaster_f5027_Clip` | RasterDataset (3-band U8) | 6039x4347px, 3 band(s), U8, cell=9.218x9.281 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5027_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5027_Clip` |
+| `ProjectRaster_OutRaster_f5037_Clip` | RasterDataset (3-band U8) | 6045x4375px, 3 band(s), U8, cell=9.208x9.206 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5037_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5037_Clip` |
+| `ProjectRaster_OutRaster_f5038_Clip` | RasterDataset (3-band U8) | 6040x4368px, 3 band(s), U8, cell=9.215x9.222 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5038_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5038_Clip` |
+| `ProjectRaster_OutRaster_f5039_Clip` | RasterDataset (3-band U8) | 6060x4349px, 3 band(s), U8, cell=9.184x9.261 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5039_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5039_Clip` |
+| `ProjectRaster_OutRaster_f5051_Clip` | RasterDataset (3-band U8) | 6084x4375px, 3 band(s), U8, cell=9.149x9.157 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5051_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5051_Clip` |
+| `ProjectRaster_OutRaster_f5094` | RasterDataset (3-band U8) | 5204x4383px, 3 band(s), U8, cell=10.7x10.67 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f5094`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f5094` |
+| `ProjectRaster_OutRaster_f_4959_Clip` | RasterDataset (3-band U8) | 6072x4366px, 3 band(s), U8, cell=9.167x9.199 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_4959_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_4959_Clip` |
+| `ProjectRaster_OutRaster_f_4960_Clip` | RasterDataset (3-band U8) | 6062x4377px, 3 band(s), U8, cell=9.182x9.177 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_4960_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_4960_Clip` |
+| `ProjectRaster_OutRaster_f_5013_Clip` | RasterDataset (3-band U8) | 6031x4360px, 3 band(s), U8, cell=9.23x9.282 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_5013_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5013_Clip` |
+| `ProjectRaster_OutRaster_f_501_Clip` | RasterDataset (3-band U8) | 6007x4367px, 3 band(s), U8, cell=9.266x9.294 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_501_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_501_Clip` |
+| `ProjectRaster_OutRaster_f_5049_Clip` | RasterDataset (3-band U8) | 6076x4350px, 3 band(s), U8, cell=9.161x9.236 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_5049_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5049_Clip` |
+| `ProjectRaster_OutRaster_f_5050_Clip` | RasterDataset (3-band U8) | 6052x4364px, 3 band(s), U8, cell=9.197x9.204 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_5050_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5050_Clip` |
+| `ProjectRaster_OutRaster_f_5051_Clip` | RasterDataset (3-band U8) | 6044x4363px, 3 band(s), U8, cell=9.209x9.207 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/f_5051_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/f_5051_Clip` |
+| `ProjectRaster_OutRaster_Fri_3_10_25` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/Fri_3_10_25`, `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_3_10_25` |
+| `ProjectRaster_OutRaster_Fri_3_10_30` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/Fri_3_10_30`, `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_3_10_30` |
+| `ProjectRaster_OutRaster_Fri_3_8_25` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/Fri_3_8_25`, `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_3_8_25` |
+| `ProjectRaster_OutRaster_Fri_5_13_25` | RasterDataset (3-band U8) | 11549x8777px, 3 band(s), U8, cell=9.64x9.64 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/Fri_5_13_25`, `russian_topo_mosaic/russian_topo_mosaic.gdb/Fri_5_13_25` |
+| `ProjectRaster_OutRaster_g48111_Clip` | RasterDataset (3-band U8) | 5952x4379px, 3 band(s), U8, cell=9.353x9.34 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g48111_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g48111_Clip` |
+| `ProjectRaster_OutRaster_g48123_Clip` | RasterDataset (3-band U8) | 5958x4365px, 3 band(s), U8, cell=9.342x9.345 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g48123_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g48123_Clip` |
+| `ProjectRaster_OutRaster_g4898` | RasterDataset (3-band U8) | 5952x4367px, 3 band(s), U8, cell=9.353x9.386 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g4898`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g4898` |
+| `ProjectRaster_OutRaster_g4899` | RasterDataset (3-band U8) | 5959x4367px, 3 band(s), U8, cell=9.341x9.385 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g4899`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g4899` |
+| `ProjectRaster_OutRaster_g49101` | RasterDataset (3-band U8) | 5943x4380px, 3 band(s), U8, cell=9.367x9.357 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g49101`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g49101` |
+| `ProjectRaster_OutRaster_g49102` | RasterDataset (3-band U8) | 5908x4347px, 3 band(s), U8, cell=9.424x9.43 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g49102`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g49102` |
+| `ProjectRaster_OutRaster_g50117` | RasterDataset (3-band U8) | 5937x4346px, 3 band(s), U8, cell=9.378x9.411 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g50117`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g50117` |
+| `ProjectRaster_OutRaster_g50128` | RasterDataset (3-band U8) | 5948x4331px, 3 band(s), U8, cell=9.358x9.418 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g50128`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g50128` |
+| `ProjectRaster_OutRaster_g50129130` | RasterDataset (3-band U8) | 8996x4306px, 3 band(s), U8, cell=9.281x9.472 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/xiamen/xiamen.gdb/g_50_129_130`, `ru_topo_model_1977/ru_topo_model.gdb/g50129130`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g50129130` |
+| `ProjectRaster_OutRaster_g5014` | RasterDataset (3-band U8) | 6020x4370px, 3 band(s), U8, cell=9.247x9.263 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g5014`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g5014` |
+| `ProjectRaster_OutRaster_g50140141_Clip` | RasterDataset (3-band U8) | 8964x4356px, 3 band(s), U8, cell=9.314x9.333 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g50140141_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g50140141_Clip` |
+| `ProjectRaster_OutRaster_g502` | RasterDataset (3-band U8) | 5996x4369px, 3 band(s), U8, cell=9.284x9.289 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g502`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g502` |
+| `ProjectRaster_OutRaster_g_49113_Clip` | RasterDataset (3-band U8) | 5965x4370px, 3 band(s), U8, cell=9.332x9.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g_49113_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g_49113_Clip` |
+| `ProjectRaster_OutRaster_g_49116_Clip` | RasterDataset (3-band U8) | 5909x4313px, 3 band(s), U8, cell=9.421x9.485 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g_49116_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g_49116_Clip` |
+| `ProjectRaster_OutRaster_g_50118_Clip` | RasterDataset (3-band U8) | 5950x4359px, 3 band(s), U8, cell=9.355x9.384 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/g_50118_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/g_50118_Clip` |
+| `ProjectRaster_OutRaster_h44100` | RasterDataset (3-band U8) | 5204x4345px, 3 band(s), U8, cell=10.7x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h44100`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h44100` |
+| `ProjectRaster_OutRaster_h4674m` | RasterDataset (3-band U8) | 5704x4366px, 3 band(s), U8, cell=9.76x9.801 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4674m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4674m` |
+| `ProjectRaster_OutRaster_h4675m` | RasterDataset (3-band U8) | 5647x4295px, 3 band(s), U8, cell=9.858x9.965 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4675m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4675m` |
+| `ProjectRaster_OutRaster_h4686m` | RasterDataset (3-band U8) | 5690x4335px, 3 band(s), U8, cell=9.783x9.839 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4686m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4686m` |
+| `ProjectRaster_OutRaster_h4687m` | RasterDataset (3-band U8) | 5720x4369px, 3 band(s), U8, cell=9.731x9.762 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4687m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4687m` |
+| `ProjectRaster_OutRaster_h48115m` | RasterDataset (3-band U8) | 5754x4357px, 3 band(s), U8, cell=9.675x9.728 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h48115m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h48115m` |
+| `ProjectRaster_OutRaster_h48116m` | RasterDataset (3-band U8) | 5717x4347px, 3 band(s), U8, cell=9.737x9.751 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h48116m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h48116m` |
+| `ProjectRaster_OutRaster_h4839` | RasterDataset (3-band U8) | 5633x4387px, 3 band(s), U8, cell=9.882x9.855 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4839`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4839` |
+| `ProjectRaster_OutRaster_h4840` | RasterDataset (3-band U8) | 5601x4337px, 3 band(s), U8, cell=9.94x9.968 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4840`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4840` |
+| `ProjectRaster_OutRaster_h4841` | RasterDataset (3-band U8) | 5593x4346px, 3 band(s), U8, cell=9.952x9.947 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4841`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4841` |
+| `ProjectRaster_OutRaster_h4851` | RasterDataset (3-band U8) | 5620x4311px, 3 band(s), U8, cell=9.905x9.993 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4851`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4851` |
+| `ProjectRaster_OutRaster_h4852` | RasterDataset (3-band U8) | 5628x4360px, 3 band(s), U8, cell=9.893x9.882 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4852`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4852` |
+| `ProjectRaster_OutRaster_h4853` | RasterDataset (3-band U8) | 5628x4374px, 3 band(s), U8, cell=9.892x9.85 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4853`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4853` |
+| `ProjectRaster_OutRaster_h4863` | RasterDataset (3-band U8) | 5683x4355px, 3 band(s), U8, cell=9.795x9.853 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4863`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4863` |
+| `ProjectRaster_OutRaster_h4864` | RasterDataset (3-band U8) | 5645x4339px, 3 band(s), U8, cell=9.861x9.889 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4864`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4864` |
+| `ProjectRaster_OutRaster_h4865` | RasterDataset (3-band U8) | 5652x4353px, 3 band(s), U8, cell=9.851x9.857 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4865`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4865` |
+| `ProjectRaster_OutRaster_h49101` | RasterDataset (3-band U8) | 5730x4362px, 3 band(s), U8, cell=9.714x9.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h49101`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h49101` |
+| `ProjectRaster_OutRaster_h49102` | RasterDataset (3-band U8) | 5718x4386px, 3 band(s), U8, cell=9.735x9.687 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h49102`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h49102` |
+| `ProjectRaster_OutRaster_h4955m` | RasterDataset (3-band U8) | 5665x4377px, 3 band(s), U8, cell=9.827x9.842 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4955m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4955m` |
+| `ProjectRaster_OutRaster_h4989` | RasterDataset (3-band U8) | 5921x4352px, 3 band(s), U8, cell=9.402x9.448 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h4989`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h4989` |
+| `ProjectRaster_OutRaster_h50104` | RasterDataset (3-band U8) | 5750x4383px, 3 band(s), U8, cell=9.682x9.692 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50104`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50104` |
+| `ProjectRaster_OutRaster_h50105` | RasterDataset (3-band U8) | 5733x4367px, 3 band(s), U8, cell=9.711x9.729 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50105`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50105` |
+| `ProjectRaster_OutRaster_h5010m` | RasterDataset (3-band U8) | 5587x4352px, 3 band(s), U8, cell=9.963x10.04 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5010m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5010m` |
+| `ProjectRaster_OutRaster_h50112` | RasterDataset (3-band U8) | 5758x4351px, 3 band(s), U8, cell=9.668x9.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112`, `cities/nanchang/NanchangTraining/NanchangTraining.gdb/h50112_1`, `ru_topo_model_1977/ru_topo_model.gdb/h50112`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50112` |
+| `ProjectRaster_OutRaster_h50113` | RasterDataset (3-band U8) | 5775x4374px, 3 band(s), U8, cell=9.64x9.688 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50113`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50113` |
+| `ProjectRaster_OutRaster_h50124m` | RasterDataset (3-band U8) | 5770x4382px, 3 band(s), U8, cell=9.647x9.638 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50124m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50124m` |
+| `ProjectRaster_OutRaster_h50125m` | RasterDataset (3-band U8) | 5765x4387px, 3 band(s), U8, cell=9.655x9.628 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h50125m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h50125m` |
+| `ProjectRaster_OutRaster_h5021m` | RasterDataset (3-band U8) | 5604x4368px, 3 band(s), U8, cell=9.934x9.966 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5021m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5021m` |
+| `ProjectRaster_OutRaster_h5022m` | RasterDataset (3-band U8) | 5416x4348px, 3 band(s), U8, cell=10.28x10.01 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5022m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5022m` |
+| `ProjectRaster_OutRaster_h5033m` | RasterDataset (3-band U8) | 5624x4357px, 3 band(s), U8, cell=9.897x9.952 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5033m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5033m` |
+| `ProjectRaster_OutRaster_h5037` | RasterDataset (3-band U8) | 5621x4340px, 3 band(s), U8, cell=9.904x9.963 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5037`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5037` |
+| `ProjectRaster_OutRaster_h5038` | RasterDataset (3-band U8) | 5622x4337px, 3 band(s), U8, cell=9.9x9.97 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5038m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/h5038`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5038` |
+| `ProjectRaster_OutRaster_h5039` | RasterDataset (3-band U8) | 5519x4375px, 3 band(s), U8, cell=10.09x9.882 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5039n_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/h5039`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5039` |
+| `ProjectRaster_OutRaster_h5049` | RasterDataset (3-band U8) | 5632x4359px, 3 band(s), U8, cell=9.884x9.883 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5049`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5049` |
+| `ProjectRaster_OutRaster_h5081` | RasterDataset (3-band U8) | 5699x4371px, 3 band(s), U8, cell=9.768x9.79 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5081`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5081` |
+| `ProjectRaster_OutRaster_h5092` | RasterDataset (3-band U8) | 5736x4393px, 3 band(s), U8, cell=9.704x9.707 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5092`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5092` |
+| `ProjectRaster_OutRaster_h5093` | RasterDataset (3-band U8) | 5702x4375px, 3 band(s), U8, cell=9.763x9.749 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h5093`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h5093` |
+| `ProjectRaster_OutRaster_h509m` | RasterDataset (3-band U8) | 5552x4360px, 3 band(s), U8, cell=10.03x10.02 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h509m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h509m` |
+| `ProjectRaster_OutRaster_h51111` | RasterDataset (3-band U8) | 5764x4386px, 3 band(s), U8, cell=9.659x9.663 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h51111`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h51111` |
+| `ProjectRaster_OutRaster_h_48_103_Clip` | RasterDataset (3-band U8) | 5741x4368px, 3 band(s), U8, cell=9.694x9.727 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_103_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_103_Clip` |
+| `ProjectRaster_OutRaster_h_48_104_Clip` | RasterDataset (3-band U8) | 5698x4317px, 3 band(s), U8, cell=9.769x9.841 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_104_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_104_Clip` |
+| `ProjectRaster_OutRaster_h_48_27_Clip` | RasterDataset (3-band U8) | 5576x4340px, 3 band(s), U8, cell=9.982x9.988 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_27_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_27_Clip` |
+| `ProjectRaster_OutRaster_h_48_28_Clip` | RasterDataset (3-band U8) | 5588x4353px, 3 band(s), U8, cell=9.962x9.959 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_28_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_28_Clip` |
+| `ProjectRaster_OutRaster_h_48_29_Clip` | RasterDataset (3-band U8) | 5562x4331px, 3 band(s), U8, cell=10.01x10.01 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_29_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_29_Clip` |
+| `ProjectRaster_OutRaster_h_48_30_Clip` | RasterDataset (3-band U8) | 5581x4342px, 3 band(s), U8, cell=9.973x9.982 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_30_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_30_Clip` |
+| `ProjectRaster_OutRaster_h_48_54_Clip` | RasterDataset (3-band U8) | 5635x4363px, 3 band(s), U8, cell=9.878x9.872 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_54_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_54_Clip` |
+| `ProjectRaster_OutRaster_h_48_66_Clip` | RasterDataset (3-band U8) | 5648x4356px, 3 band(s), U8, cell=9.854x9.85 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_66_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_66_Clip` |
+| `ProjectRaster_OutRaster_h_48_75_Clip` | RasterDataset (3-band U8) | 5695x4392px, 3 band(s), U8, cell=9.775x9.743 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_75_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_75_Clip` |
+| `ProjectRaster_OutRaster_h_48_76_Clip` | RasterDataset (3-band U8) | 5711x4384px, 3 band(s), U8, cell=9.746x9.761 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_76_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_76_Clip` |
+| `ProjectRaster_OutRaster_h_48_77_Clip` | RasterDataset (3-band U8) | 5691x4378px, 3 band(s), U8, cell=9.781x9.774 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_77_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_77_Clip` |
+| `ProjectRaster_OutRaster_h_48_78_Clip` | RasterDataset (3-band U8) | 5699x4375px, 3 band(s), U8, cell=9.768x9.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_78_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_78_Clip` |
+| `ProjectRaster_OutRaster_h_48_87_Clip` | RasterDataset (3-band U8) | 5721x4374px, 3 band(s), U8, cell=9.729x9.75 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_87_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_87_Clip` |
+| `ProjectRaster_OutRaster_h_48_90_Clip` | RasterDataset (3-band U8) | 5717x4383px, 3 band(s), U8, cell=9.737x9.73 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_48_90_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_48_90_Clip` |
+| `ProjectRaster_OutRaster_h_49_50_Clip` | RasterDataset (3-band U8) | 5426x4372px, 3 band(s), U8, cell=10.26x10.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_49_50_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_49_50_Clip` |
+| `ProjectRaster_OutRaster_h_49_61_Clip` | RasterDataset (3-band U8) | 5445x4361px, 3 band(s), U8, cell=10.22x10.28 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_49_61_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_49_61_Clip` |
+| `ProjectRaster_OutRaster_h_49_73_Clip` | RasterDataset (3-band U8) | 5459x4367px, 3 band(s), U8, cell=10.2x10.23 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_49_73_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_49_73_Clip` |
+| `ProjectRaster_OutRaster_h_50_136_Clip` | RasterDataset (3-band U8) | 5791x4369px, 3 band(s), U8, cell=9.611x9.631 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_136_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_136_Clip` |
+| `ProjectRaster_OutRaster_h_50_137_Clip` | RasterDataset (3-band U8) | 5787x4375px, 3 band(s), U8, cell=9.619x9.617 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_137_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_137_Clip` |
+| `ProjectRaster_OutRaster_h_50_34_Clip` | RasterDataset (3-band U8) | 5608x4335px, 3 band(s), U8, cell=9.926x10 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_34_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_34_Clip` |
+| `ProjectRaster_OutRaster_h_50_69_Clip` | RasterDataset (3-band U8) | 5690x4361px, 3 band(s), U8, cell=9.783x9.838 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_69_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_69_Clip` |
+| `ProjectRaster_OutRaster_h_50_82_Clip` | RasterDataset (3-band U8) | 5695x4373px, 3 band(s), U8, cell=9.774x9.785 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_82_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_82_Clip` |
+| `ProjectRaster_OutRaster_h_50_94_Clip` | RasterDataset (3-band U8) | 5690x4323px, 3 band(s), U8, cell=9.782x9.863 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/h_50_94_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/h_50_94_Clip` |
+| `ProjectRaster_OutRaster_i4947m` | RasterDataset (3-band U8) | 5384x4386px, 3 band(s), U8, cell=10.34x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4947m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4947m` |
+| `ProjectRaster_OutRaster_i4948m` | RasterDataset (3-band U8) | 5387x4357px, 3 band(s), U8, cell=10.33x10.38 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4948m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4948m` |
+| `ProjectRaster_OutRaster_i4951` | RasterDataset (3-band U8) | 5435x4369px, 3 band(s), U8, cell=10.24x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4951`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4951` |
+| `ProjectRaster_OutRaster_i4959m` | RasterDataset (3-band U8) | 5418x4363px, 3 band(s), U8, cell=10.27x10.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4959m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4959m` |
+| `ProjectRaster_OutRaster_i4960m` | RasterDataset (3-band U8) | 5408x4380px, 3 band(s), U8, cell=10.29x10.28 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4960m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4960m` |
+| `ProjectRaster_OutRaster_i4962` | RasterDataset (3-band U8) | 5395x4344px, 3 band(s), U8, cell=10.32x10.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4962`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4962` |
+| `ProjectRaster_OutRaster_i4963` | RasterDataset (3-band U8) | 5451x4366px, 3 band(s), U8, cell=10.21x10.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4963`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4963` |
+| `ProjectRaster_OutRaster_i4971` | RasterDataset (3-band U8) | 5429x4388px, 3 band(s), U8, cell=10.26x10.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4971`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4971` |
+| `ProjectRaster_OutRaster_i4975` | RasterDataset (3-band U8) | 5451x4360px, 3 band(s), U8, cell=10.21x10.25 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i4975`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i4975` |
+| `ProjectRaster_OutRaster_i50131` | RasterDataset (3-band U8) | 5541x4373px, 3 band(s), U8, cell=10.05x10.06 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i50131`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i50131` |
+| `ProjectRaster_OutRaster_i50132` | RasterDataset (3-band U8) | 5543x4379px, 3 band(s), U8, cell=10.04x10.05 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i50132`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i50132` |
+| `ProjectRaster_OutRaster_i50143` | RasterDataset (3-band U8) | 5556x4383px, 3 band(s), U8, cell=10.02x9.998 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i50143`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i50143` |
+| `ProjectRaster_OutRaster_i50144` | RasterDataset (3-band U8) | 5555x4371px, 3 band(s), U8, cell=10.02x10.03 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i50144`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i50144` |
+| `ProjectRaster_OutRaster_i5017` | RasterDataset (3-band U8) | 3565x2917px, 3 band(s), U8, cell=15.62x15.63 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5017`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5017` |
+| `ProjectRaster_OutRaster_i5018` | RasterDataset (3-band U8) | 3567x2893px, 3 band(s), U8, cell=15.61x15.76 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5018`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5018` |
+| `ProjectRaster_OutRaster_i5029` | RasterDataset (3-band U8) | 3582x2917px, 3 band(s), U8, cell=15.54x15.56 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5029`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5029` |
+| `ProjectRaster_OutRaster_i5030` | RasterDataset (3-band U8) | 3570x2889px, 3 band(s), U8, cell=15.6x15.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5030`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5030` |
+| `ProjectRaster_OutRaster_i5037m` | RasterDataset (3-band U8) | 5399x4360px, 3 band(s), U8, cell=10.31x10.37 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5037m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5037m` |
+| `ProjectRaster_OutRaster_i5047` | RasterDataset (3-band U8) | 5370x4358px, 3 band(s), U8, cell=10.37x10.38 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5047`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5047` |
+| `ProjectRaster_OutRaster_i5049m` | RasterDataset (3-band U8) | 5417x4392px, 3 band(s), U8, cell=10.28x10.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5049m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5049m` |
+| `ProjectRaster_OutRaster_i5050` | RasterDataset (3-band U8) | 5646x4357px, 3 band(s), U8, cell=9.859x9.885 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `cities/wuhan/wuhan_fresh.gdb/c6840s_100_r8_h5050n_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/i5050`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5050` |
+| `ProjectRaster_OutRaster_i5051` | RasterDataset (3-band U8) | 5653x4379px, 3 band(s), U8, cell=9.848x9.839 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5051`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5051` |
+| `ProjectRaster_OutRaster_i5059` | RasterDataset (3-band U8) | 5423x4372px, 3 band(s), U8, cell=10.27x10.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5059`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5059` |
+| `ProjectRaster_OutRaster_i5061` | RasterDataset (3-band U8) | 5691x4367px, 3 band(s), U8, cell=9.78x9.827 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5061`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5061` |
+| `ProjectRaster_OutRaster_i5062` | RasterDataset (3-band U8) | 5681x4352px, 3 band(s), U8, cell=9.799x9.859 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5062`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5062` |
+| `ProjectRaster_OutRaster_i5063` | RasterDataset (3-band U8) | 5662x4359px, 3 band(s), U8, cell=9.833x9.845 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `geodatabases/city_groups.gdb/i5063`, `ru_topo_model_1977/ru_topo_model.gdb/i5063`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5063` |
+| `ProjectRaster_OutRaster_i5067` | RasterDataset (3-band U8) | 5430x4384px, 3 band(s), U8, cell=10.25x10.23 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i5067`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i5067` |
+| `ProjectRaster_OutRaster_i_49_39_Clip` | RasterDataset (3-band U8) | 5385x4382px, 3 band(s), U8, cell=10.34x10.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_49_39_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_49_39_Clip` |
+| `ProjectRaster_OutRaster_i_49_49_Clip` | RasterDataset (3-band U8) | 5395x4348px, 3 band(s), U8, cell=10.32x10.36 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_49_49_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_49_49_Clip` |
+| `ProjectRaster_OutRaster_i_49_74_Clip` | RasterDataset (3-band U8) | 5421x4352px, 3 band(s), U8, cell=10.27x10.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_49_74_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_49_74_Clip` |
+| `ProjectRaster_OutRaster_i_50_35_Clip` | RasterDataset (3-band U8) | 5374x4361px, 3 band(s), U8, cell=10.36x10.41 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_35_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_35_Clip` |
+| `ProjectRaster_OutRaster_i_50_46_Clip` | RasterDataset (3-band U8) | 5396x4380px, 3 band(s), U8, cell=10.32x10.33 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_46_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_46_Clip` |
+| `ProjectRaster_OutRaster_i_50_58_Clip` | RasterDataset (3-band U8) | 5421x4367px, 3 band(s), U8, cell=10.27x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_58_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_58_Clip` |
+| `ProjectRaster_OutRaster_i_50_60_Clip` | RasterDataset (3-band U8) | 5426x4368px, 3 band(s), U8, cell=10.26x10.31 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_60_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_60_Clip` |
+| `ProjectRaster_OutRaster_i_50_70_Clip` | RasterDataset (3-band U8) | 5443x4356px, 3 band(s), U8, cell=10.23x10.29 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_70_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_70_Clip` |
+| `ProjectRaster_OutRaster_i_50_71_Clip` | RasterDataset (3-band U8) | 5431x4385px, 3 band(s), U8, cell=10.25x10.22 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_71_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_71_Clip` |
+| `ProjectRaster_OutRaster_i_50_72_Clip` | RasterDataset (3-band U8) | 5433x4390px, 3 band(s), U8, cell=10.24x10.21 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/i_50_72_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/i_50_72_Clip` |
+| `ProjectRaster_OutRaster_j4320` | RasterDataset (3-band U8) | 5010x4342px, 3 band(s), U8, cell=11.11x11.08 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j4320`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j4320` |
+| `ProjectRaster_OutRaster_j4321` | RasterDataset (3-band U8) | 5034x4362px, 3 band(s), U8, cell=11.06x11.03 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j4321`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j4321` |
+| `ProjectRaster_OutRaster_j4332` | RasterDataset (3-band U8) | 5063x4354px, 3 band(s), U8, cell=10.99x10.99 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j4332`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j4332` |
+| `ProjectRaster_OutRaster_j48124` | RasterDataset (3-band U8) | 5214x4311px, 3 band(s), U8, cell=10.68x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j48124`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j48124` |
+| `ProjectRaster_OutRaster_j48125` | RasterDataset (3-band U8) | 5272x4379px, 3 band(s), U8, cell=10.56x10.55 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j48125`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j48125` |
+| `ProjectRaster_OutRaster_j48136` | RasterDataset (3-band U8) | 5258x4339px, 3 band(s), U8, cell=10.59x10.59 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j48136`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j48136` |
+| `ProjectRaster_OutRaster_j4862m` | RasterDataset (3-band U8) | 5141x4353px, 3 band(s), U8, cell=10.83x10.84 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j4862m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j4862m` |
+| `ProjectRaster_OutRaster_j50114` | RasterDataset (3-band U8) | 5266x4395px, 3 band(s), U8, cell=10.57x10.55 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50114`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50114` |
+| `ProjectRaster_OutRaster_j50115` | RasterDataset (3-band U8) | 5247x4343px, 3 band(s), U8, cell=10.61x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50115`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50115` |
+| `ProjectRaster_OutRaster_j50116` | RasterDataset (3-band U8) | 5257x4383px, 3 band(s), U8, cell=10.59x10.58 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50116`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50116` |
+| `ProjectRaster_OutRaster_j50117` | RasterDataset (3-band U8) | 5268x4342px, 3 band(s), U8, cell=10.57x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50117`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50117` |
+| `ProjectRaster_OutRaster_j50124` | RasterDataset (3-band U8) | 5276x4356px, 3 band(s), U8, cell=10.55x10.6 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50124`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50124` |
+| `ProjectRaster_OutRaster_j50125` | RasterDataset (3-band U8) | 5276x4350px, 3 band(s), U8, cell=10.55x10.62 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50125`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50125` |
+| `ProjectRaster_OutRaster_j50126` | RasterDataset (3-band U8) | 5265x4376px, 3 band(s), U8, cell=10.57x10.55 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50126`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50126` |
+| `ProjectRaster_OutRaster_j50127` | RasterDataset (3-band U8) | 5280x4369px, 3 band(s), U8, cell=10.54x10.57 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50127`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50127` |
+| `ProjectRaster_OutRaster_j50128m` | RasterDataset (3-band U8) | 5282x4366px, 3 band(s), U8, cell=10.54x10.58 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50128m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50128m` |
+| `ProjectRaster_OutRaster_j50129m` | RasterDataset (3-band U8) | 5278x4347px, 3 band(s), U8, cell=10.55x10.62 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j50129m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j50129m` |
+| `ProjectRaster_OutRaster_j5039` | RasterDataset (3-band U8) | 5123x4365px, 3 band(s), U8, cell=10.87x10.92 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5039`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5039` |
+| `ProjectRaster_OutRaster_j5040` | RasterDataset (3-band U8) | 5112x4386px, 3 band(s), U8, cell=10.89x10.87 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5040`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5040` |
+| `ProjectRaster_OutRaster_j5061` | RasterDataset (3-band U8) | 5153x4382px, 3 band(s), U8, cell=10.8x10.77 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5061`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5061` |
+| `ProjectRaster_OutRaster_j5062` | RasterDataset (3-band U8) | 5178x4361px, 3 band(s), U8, cell=10.75x10.82 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5062`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5062` |
+| `ProjectRaster_OutRaster_j5073` | RasterDataset (3-band U8) | 5183x4387px, 3 band(s), U8, cell=10.74x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5073`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5073` |
+| `ProjectRaster_OutRaster_j5074` | RasterDataset (3-band U8) | 5194x4368px, 3 band(s), U8, cell=10.72x10.76 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5074`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5074` |
+| `ProjectRaster_OutRaster_j5093` | RasterDataset (3-band U8) | 5214x4368px, 3 band(s), U8, cell=10.68x10.71 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5093`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5093` |
+| `ProjectRaster_OutRaster_j5188_1983` | RasterDataset (3-band U8) | 5221x4382px, 3 band(s), U8, cell=10.66x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5188_1983`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5188_1983` |
+| `ProjectRaster_OutRaster_j5189` | RasterDataset (3-band U8) | 5214x4388px, 3 band(s), U8, cell=10.68x10.66 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5189`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5189` |
+| `ProjectRaster_OutRaster_j5189_1983` | RasterDataset (3-band U8) | 5224x4381px, 3 band(s), U8, cell=10.66x10.68 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j5189_1983`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j5189_1983` |
+| `ProjectRaster_OutRaster_j519` | RasterDataset (3-band U8) | 5016x4332px, 3 band(s), U8, cell=11.1x11.16 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/j519`, `russian_topo_mosaic/russian_topo_mosaic.gdb/j519` |
+| `ProjectRaster_OutRaster_k447` | RasterDataset (3-band U8) | 4725x4367px, 3 band(s), U8, cell=11.78x11.78 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k447`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k447` |
+| `ProjectRaster_OutRaster_k4521` | RasterDataset (3-band U8) | 4752x4367px, 3 band(s), U8, cell=11.71x11.72 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k4521`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k4521` |
+| `ProjectRaster_OutRaster_k4566` | RasterDataset (3-band U8) | 4848x4356px, 3 band(s), U8, cell=11.48x11.49 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k4566`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k4566` |
+| `ProjectRaster_OutRaster_k457` | RasterDataset (3-band U8) | 4746x4385px, 3 band(s), U8, cell=11.73x11.74 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k457`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k457` |
+| `ProjectRaster_OutRaster_k4577` | RasterDataset (3-band U8) | 4864x4372px, 3 band(s), U8, cell=11.45x11.4 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k4577`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k4577` |
+| `ProjectRaster_OutRaster_k458` | RasterDataset (3-band U8) | 4722x4387px, 3 band(s), U8, cell=11.79x11.73 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k458`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k458` |
+| `ProjectRaster_OutRaster_k4589` | RasterDataset (3-band U8) | 4920x4385px, 3 band(s), U8, cell=11.31x11.3 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k4589`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k4589` |
+| `ProjectRaster_OutRaster_k49107` | RasterDataset (3-band U8) | 4954x4354px, 3 band(s), U8, cell=11.24x11.32 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49107`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49107` |
+| `ProjectRaster_OutRaster_k49115` | RasterDataset (3-band U8) | 4967x4353px, 3 band(s), U8, cell=11.21x11.27 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49115`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49115` |
+| `ProjectRaster_OutRaster_k49116` | RasterDataset (3-band U8) | 4977x4356px, 3 band(s), U8, cell=11.19x11.26 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49116`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49116` |
+| `ProjectRaster_OutRaster_k49119` | RasterDataset (3-band U8) | 4977x4369px, 3 band(s), U8, cell=11.18x11.23 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49119`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49119` |
+| `ProjectRaster_OutRaster_k49128` | RasterDataset (3-band U8) | 4999x4357px, 3 band(s), U8, cell=11.14x11.2 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49128`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49128` |
+| `ProjectRaster_OutRaster_k49143` | RasterDataset (3-band U8) | 5040x4396px, 3 band(s), U8, cell=11.04x11.04 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49143`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49143` |
+| `ProjectRaster_OutRaster_k49144` | RasterDataset (3-band U8) | 5017x4374px, 3 band(s), U8, cell=11.1x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k49144`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k49144` |
+| `ProjectRaster_OutRaster_k51141` | RasterDataset (3-band U8) | 5007x4374px, 3 band(s), U8, cell=11.12x11.1 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k51141`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k51141` |
+| `ProjectRaster_OutRaster_k5147` | RasterDataset (3-band U8) | 4819x4377px, 3 band(s), U8, cell=11.55x11.57 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5147`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5147` |
+| `ProjectRaster_OutRaster_k5147m` | RasterDataset (3-band U8) | 5266x5325px, 3 band(s), U8, cell=11.55x11.57 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5147m`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5147m` |
+| `ProjectRaster_OutRaster_k5156` | RasterDataset (3-band U8) | 4847x4378px, 3 band(s), U8, cell=11.48x11.5 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5156`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5156` |
+| `ProjectRaster_OutRaster_k5164` | RasterDataset (3-band U8) | 4870x4365px, 3 band(s), U8, cell=11.43x11.47 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5164`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5164` |
+| `ProjectRaster_OutRaster_k5168` | RasterDataset (3-band U8) | 4867x4362px, 3 band(s), U8, cell=11.44x11.47 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5168`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5168` |
+| `ProjectRaster_OutRaster_k5176` | RasterDataset (3-band U8) | 4900x4376px, 3 band(s), U8, cell=11.36x11.39 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5176`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5176` |
+| `ProjectRaster_OutRaster_k5245_Clip` | RasterDataset (3-band U8) | 4821x4361px, 3 band(s), U8, cell=11.55x11.61 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/k5245_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/k5245_Clip` |
+| `ProjectRaster_OutRaster_l44139` | RasterDataset (3-band U8) | 4605x4285px, 3 band(s), U8, cell=12.09x12.07 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l44139`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l44139` |
+| `ProjectRaster_OutRaster_l45139` | RasterDataset (3-band U8) | 4713x4377px, 3 band(s), U8, cell=11.81x11.82 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l45139`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l45139` |
+| `ProjectRaster_OutRaster_l45140` | RasterDataset (3-band U8) | 4713x4380px, 3 band(s), U8, cell=11.81x11.81 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l45140`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l45140` |
+| `ProjectRaster_OutRaster_l50131` | RasterDataset (3-band U8) | 4683x4388px, 3 band(s), U8, cell=11.89x11.86 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l50131`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l50131` |
+| `ProjectRaster_OutRaster_l50132` | RasterDataset (3-band U8) | 4699x4382px, 3 band(s), U8, cell=11.85x11.88 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l50132`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l50132` |
+| `ProjectRaster_OutRaster_l50143` | RasterDataset (3-band U8) | 4720x4370px, 3 band(s), U8, cell=11.79x11.84 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l50143`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l50143` |
+| `ProjectRaster_OutRaster_l50144` | RasterDataset (3-band U8) | 4707x4385px, 3 band(s), U8, cell=11.83x11.8 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l50144`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l50144` |
+| `ProjectRaster_OutRaster_l51106` | RasterDataset (3-band U8) | 4635x4386px, 3 band(s), U8, cell=12.01x12 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l51106`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l51106` |
+| `ProjectRaster_OutRaster_l5178` | RasterDataset (3-band U8) | 4586x4378px, 3 band(s), U8, cell=12.14x12.17 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l5178`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5178` |
+| `ProjectRaster_OutRaster_l5190` | RasterDataset (3-band U8) | 4616x4381px, 3 band(s), U8, cell=12.06x12.09 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l5190`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5190` |
+| `ProjectRaster_OutRaster_l5245` | RasterDataset (3-band U8) | 5424x5280px, 3 band(s), U8, cell=11.55x11.61 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/l5245`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5245` |
+| `ProjectRaster_OutRaster_l5273` | RasterDataset (3-band U8) | 4566x4394px, 3 band(s), U8, cell=12.19x12.13 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5273m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/l5273`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5273m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5273` |
+| `ProjectRaster_OutRaster_l5274` | RasterDataset (3-band U8) | 4573x4377px, 3 band(s), U8, cell=12.17x12.17 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same & other GDB**: `ru_topo_model_1977/ru_topo_model.gdb/c6840s_100_r8_l5274m_Clip`, `ru_topo_model_1977/ru_topo_model.gdb/l5274`, `russian_topo_mosaic/russian_topo_mosaic.gdb/ProjectRaster_OutRaster_c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/c6840s_100_r8_l5274m_Clip`, `russian_topo_mosaic/russian_topo_mosaic.gdb/l5274` |
+| `topo_mosaic_dataset` | MosaicDataset | 464 items | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `russian_topo_mosaic_3/russian_topo_mosaic_3.gdb` (280.3 MB, 5 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `Classified_202612161848516464673` | RasterDataset (1-band U8) | 51776x30819px, 1 band(s), U8, cell=9.025x9.025 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_202612162034299702479` | RasterDataset (1-band U8) | 51776x30819px, 1 band(s), U8, cell=9.025x9.025 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same GDB**: `russian_topo_mosaic_3/russian_topo_mosaic_3.gdb/Classified_202612171456397111060_max` |
+| `Classified_202612171456397111060_max` | RasterDataset (1-band U8) | 51776x30819px, 1 band(s), U8, cell=9.025x9.025 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | **YES — same GDB**: `russian_topo_mosaic_3/russian_topo_mosaic_3.gdb/Classified_202612162034299702479` |
+| `Classified_max_202612161227463499042` | RasterDataset (1-band U8) | 51776x30819px, 1 band(s), U8, cell=9.025x9.025 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+| `Classified_SVM_202612161201257221078` | RasterDataset (1-band U8) | 51776x30819px, 1 band(s), U8, cell=9.025x9.025 | WGS_1984_Web_Mercator_Auxiliary_Sphere (EPSG:3857) | No (unique) |
+
+#### `shelley_scripts/china-cities-esri/project/hello_world.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `urban_growth_gemini/urban_growth_gemini.gdb` (176.4 KB, 0 dataset(s))
+
+_Empty geodatabase (no datasets)._
+
+#### `WebMaps/WebMaps.gdb` (359.4 KB, 1 dataset(s))
+
+| Dataset | Type | Details | Spatial Reference | Exact Duplicate? |
+| --- | --- | --- | --- | --- |
+| `allmaps_outlines` | FeatureClass (Polygon) | 170 features | GCS_WGS_1984 (EPSG:4326) | No (unique) |
 
 ## Directory Tree
 
