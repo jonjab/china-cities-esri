@@ -16,8 +16,12 @@ Python scripts and helpers for working with ArcGIS Pro (`.aprx` / `arcpy`) proje
 │   ├── config.py                # Cross-platform JSON config loader
 │   ├── explore.py               # Folder/database connections, filesystem scan & report renderer
 │   ├── gdb_audit.py             # File Geodatabase dataset inventory & exact duplicate checker
-│   └── pro_env.py               # Safe arcpy import wrapper
+│   ├── pro_env.py               # Safe arcpy import wrapper
+│   ├── remote_runner.py         # Remote Shelley CLI runner invoked over `coder ssh`
+│   └── shelley_bridge.py        # ArcGIS Pro <-> Shelley bridge helpers
 ├── tests/                       # Pure-Python unit tests runnable on Linux or Windows
+├── toolboxes/
+│   └── shelley_tools.pyt        # ArcGIS Pro Python Toolbox (`Ask Shelley`, `Pull Latest Scripts`)
 └── windows/
     ├── run_pro.bat              # Windows Batch launcher using ArcGIS Pro's Python
     └── run_pro.ps1              # Windows PowerShell launcher using ArcGIS Pro's Python
@@ -59,6 +63,18 @@ Keep scripts compatible with Python 3.9+ and standard-library-only runtime impor
    ..\windows\run_pro.bat ..\scripts\explore_urban_form.py
    ```
    *(Close ArcGIS Pro first if you want the script to save the new folder/database connections into the `.aprx`, or pass `--target` / `--output` to customize paths.)*
+
+## 3. Chatting with Shelley Inside ArcGIS Pro (`toolboxes/shelley_tools.pyt`)
+
+Prerequisites on Windows: install the [Coder CLI](https://coder.com/docs/install) and sign in once (`coder login https://coder-dev.dreamlab.ucsb.edu`), so `coder ssh shelley-holiday-spice -- echo ok` works non-interactively.
+
+1. In ArcGIS Pro's **Catalog** pane, right-click **Toolboxes → Add Toolbox** and select `toolboxes\shelley_tools.pyt`.
+2. Open **Shelley Tools → Ask Shelley**:
+   - Enter your **Prompt**.
+   - Keep **Conversation ID** as `c42GDDY` to continue the active thread (or enter `NEW` / leave blank for a new conversation).
+   - Keep **Include Active Map & Layer Context** checked to attach live `"CURRENT"` project/map/layer info.
+   - Replies appear in Pro's **Geoprocessing Messages** pane and are optionally appended to `project/shelley_chat_log.md`.
+3. Use **Shelley Tools → Pull Latest Scripts from GitHub** anytime inside ArcGIS Pro to `git pull` updates pushed by Shelley.
 
 ## Daily Loop
 

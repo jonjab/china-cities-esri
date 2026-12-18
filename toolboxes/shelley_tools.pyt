@@ -1,0 +1,204 @@
+"""ArcGIS Pro Python Toolbox (.pyt) for chatting with Shelley and pulling repo updates."""
+
+from __future__ import annotations
+
+import importlib
+import sys
+from pathlib import Path
+
+import arcpy  # type: ignore[import-not-found]
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+SRC_DIR = REPO_ROOT / "src"
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
+
+
+def _load_bridge():
+    import china_cities_esri.shelley_bridge as bridge
+
+    return importlib.reload(bridge)
+
+
+class Toolbox:
+    """ArcGIS Pro Python Toolbox container."""
+
+    def __init__(self) -> None:
+        self.label = "Shelley Tools"
+        self.alias = "shelley_tools"
+        self.tools = [AskShelley, GitPullRepo]
+
+
+class AskShelley:
+    """Send a prompt (and optional live CURRENT project context) to Shelley via `coder ssh`."""
+
+    def __init__(self) -> None:
+        self.label = "Ask Shelley"
+        self.description = (
+            "Send a question or instruction to the Shelley agent in your Coder workspace "
+            "via `coder ssh` and print the reply in Geoprocessing Messages."
+        )
+        self.canRunInBackground = False
+
+    def getParameterInfo(self) -> list[arcpy.Parameter]:
+        p_prompt = arcpy.Parameter(
+            displayName="Prompt",
+            name="prompt",
+            datatype="GPString",
+            parameterType="Required",
+            direction="Input",
+        )
+
+        p_conv = arcpy.Parameter(
+            displayName="Conversation ID (or NEW)",
+            name="conversation_id",
+            datatype="GPString",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_conv.value = "c42GDDY"
+
+        p_context = arcpy.Parameter(
+            displayName="Include Active Map & Layer Context",
+            name="include_context",
+            datatype="GPBoolean",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_context.value = True
+
+        p_workspace = arcpy.Parameter(
+            displayName="Coder Workspace",
+            name="workspace",
+            datatype="GPString",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_workspace.value = "shelley-holiday-spice"
+
+        p_timeout = arcpy.Parameter(
+            displayName="Timeout (seconds)",
+            name="timeout_seconds",
+            datatype="GPLong",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_timeout.value = 180
+
+        p_save_log = arcpy.Parameter(
+            displayName="Append Reply to project/shelley_chat_log.md",
+            name="save_to_log",
+            datatype="GPBoolean",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_save_log.value = True
+
+        p_reply = arcpy.Parameter(
+            displayName="Reply Text",
+            name="reply_text",
+            datatype="GPString",
+            parameterType="Derived",
+            direction="Output",
+        )
+
+        return [
+            p_prompt,
+            p_conv,
+            p_context,
+            p_workspace,
+            p_timeout,
+            p_save_log,
+            p_reply,
+        ]
+
+    def isLicensed(self) -> bool:
+        return True
+
+    def updateParameters(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def updateMessages(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def execute(self, parameters: list[arcpy.Parameter], messages) -> None:
+        bridge = _load_bridge()
+
+        raw_prompt = parameters[0].valueAsText or ""
+        conv_id = (parameters[1].valueAsText or "").strip()
+        include_ctx = bool(parameters[2].value)
+        workspace = bridge.resolve_default_workspace(parameters[3].valueAsText)
+        timeout = int(parameters[4].value or 180)
+        save_to_log = bool(parameters[5].value)
+
+        pro_ctx = None
+        if include_ctx:
+            messages.addMessage("Collecting active ArcGIS Pro project context...")
+            pro_ctx = bridge.collect_current_pro_context(arcpy)
+
+        full_prompt = bridge.build_prompt(raw_prompt, pro_ctx)
+        target_label = conv_id if conv_id else "NEW"
+        messages.addMessage(
+            f"Sending prompt to Shelley (`{workspace}`, conversation `{target_label}`)..."
+        )
+
+        resp = bridge.ask_shelley_via_coder(
+            prompt=full_prompt,
+            conversation_id=conv_id,
+            workspace=workspace,
+            timeout=timeout,
+        )
+
+        messages.addMessage(f"--- Shelley ({resp.conversation_id}) ---")
+        for line in resp.reply.splitlines():
+            messages.addMessage(line)
+        messages.addMessage("--- End Reply ---")
+
+        if save_to_log:
+            log_path = REPO_ROOT / "project" / "shelley_chat_log.md"
+            bridge.append_chat_log(log_path, prompt=raw_prompt, response=resp)
+            messages.addMessage(f"Saved exchange to: {log_path}")
+
+        parameters[6].value = resp.reply
+
+    def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+
+class GitPullRepo:
+    """Run `git pull --ff-only` in this repository from inside ArcGIS Pro."""
+
+    def __init__(self) -> None:
+        self.label = "Pull Latest Scripts from GitHub"
+        self.description = "Run `git pull --ff-only` in the china-cities-esri repository."
+        self.canRunInBackground = False
+
+    def getParameterInfo(self) -> list[arcpy.Parameter]:
+        p_out = arcpy.Parameter(
+            displayName="Git Output",
+            name="git_output",
+            datatype="GPString",
+            parameterType="Derived",
+            direction="Output",
+        )
+        return [p_out]
+
+    def isLicensed(self) -> bool:
+        return True
+
+    def updateParameters(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def updateMessages(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def execute(self, parameters: list[arcpy.Parameter], messages) -> None:
+        bridge = _load_bridge()
+        messages.addMessage(f"Running git pull in {REPO_ROOT}...")
+        out = bridge.git_pull_repo(REPO_ROOT)
+        for line in out.splitlines():
+            messages.addMessage(line)
+        parameters[0].value = out
+
+    def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
+        return
