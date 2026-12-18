@@ -133,6 +133,15 @@ class AskShelley:
         )
         p_auto_pull.value = True
 
+        p_stream = arcpy.Parameter(
+            displayName="Show Live Shelley Activity Stream",
+            name="stream_progress",
+            datatype="GPBoolean",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_stream.value = True
+
         p_reply = arcpy.Parameter(
             displayName="Reply Text",
             name="reply_text",
@@ -149,6 +158,7 @@ class AskShelley:
             p_timeout,
             p_save_log,
             p_auto_pull,
+            p_stream,
             p_reply,
         ]
 
@@ -171,6 +181,7 @@ class AskShelley:
         timeout = int(parameters[4].value or 180)
         save_to_log = bool(parameters[5].value)
         auto_pull = bool(parameters[6].value)
+        stream_progress = bool(parameters[7].value)
 
         pro_ctx = None
         if include_ctx:
@@ -183,12 +194,34 @@ class AskShelley:
             f"Sending prompt to Shelley (`{workspace}`, conversation `{target_label}`)..."
         )
 
-        resp = bridge.ask_shelley_via_coder(
-            prompt=full_prompt,
-            conversation_id=conv_id,
-            workspace=workspace,
-            timeout=timeout,
-        )
+        def _on_stream_event(evt: dict) -> None:
+            formatted = bridge.format_stream_event_for_pro(evt)
+            if formatted is None:
+                return
+            level, text = formatted
+            if level == "warning":
+                messages.addWarningMessage(text)
+            else:
+                messages.addMessage(text)
+            if hasattr(arcpy, "SetProgressorLabel"):
+                arcpy.SetProgressorLabel(text.strip()[:120])
+
+        progressor_active = False
+        if stream_progress and hasattr(arcpy, "SetProgressor"):
+            arcpy.SetProgressor("default", "Waiting for Shelley...")
+            progressor_active = True
+
+        try:
+            resp = bridge.ask_shelley_via_coder(
+                prompt=full_prompt,
+                conversation_id=conv_id,
+                workspace=workspace,
+                timeout=timeout,
+                on_event=_on_stream_event if stream_progress else None,
+            )
+        finally:
+            if progressor_active and hasattr(arcpy, "ResetProgressor"):
+                arcpy.ResetProgressor()
 
         messages.addMessage(f"--- Shelley ({resp.conversation_id}) ---")
         for line in resp.reply.splitlines():
@@ -217,7 +250,7 @@ class AskShelley:
             except (RuntimeError, OSError) as exc:
                 messages.addWarningMessage(f"Auto-pull skipped/failed: {exc}")
 
-        parameters[7].value = resp.reply
+        parameters[8].value = resp.reply
 
     def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
         return

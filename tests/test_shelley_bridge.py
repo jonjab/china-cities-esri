@@ -11,13 +11,18 @@ from unittest.mock import patch
 
 import pytest
 
-from china_cities_esri.remote_runner import extract_turn_reply, run_request
+from china_cities_esri.remote_runner import (
+    extract_stream_events,
+    extract_turn_reply,
+    run_request,
+)
 from china_cities_esri.shelley_bridge import (
     ShelleyResponse,
     append_chat_log,
     ask_shelley_via_coder,
     build_prompt,
     collect_current_pro_context,
+    format_stream_event_for_pro,
     git_pull_repo_detailed,
 )
 
@@ -200,11 +205,13 @@ def test_pyt_toolbox_parses_and_builds_parameters(monkeypatch: pytest.MonkeyPatc
 
     ask_tool = mod.AskShelley()
     params = ask_tool.getParameterInfo()
-    assert len(params) == 8
+    assert len(params) == 9
     assert params[0].name == "prompt"
     assert params[1].value == "c42GDDY"
     assert params[6].name == "auto_pull"
     assert params[6].value is True
+    assert params[7].name == "stream_progress"
+    assert params[7].value is True
 
     # Simulate ArcGIS Pro clearing custom sys.path entries before execute()
     src_dir = str(pyt_path.resolve().parent.parent / "src")
@@ -237,3 +244,92 @@ def test_git_pull_repo_detailed_detects_changed_files(tmp_path: Path) -> None:
         "src/china_cities_esri/map_tools.py",
         "toolboxes/shelley_tools.pyt",
     ]
+
+
+def test_extract_stream_events_and_format_for_pro() -> None:
+    agent_msg = {
+        "sequence_id": 10,
+        "type": "agent",
+        "end_of_turn": False,
+        "llm_data": {
+            "Content": [
+                {"Type": 3, "Thinking": "**Checking tests**\nRunning pytest now."},
+                {
+                    "Type": 5,
+                    "ToolName": "bash",
+                    "ToolInput": {"command": "uv run pytest -v"},
+                },
+            ]
+        },
+    }
+    tool_res_msg = {
+        "sequence_id": 11,
+        "type": "user",
+        "llm_data": {
+            "Content": [
+                {
+                    "Type": 6,
+                    "ToolError": False,
+                    "ToolResult": [{"Text": "31 passed in 0.12s"}],
+                }
+            ]
+        },
+    }
+    git_msg = {
+        "sequence_id": 12,
+        "type": "gitinfo",
+        "content": [{"Text": "~/workspace/china-cities-esri (main) now at abc1234"}],
+    }
+
+    evts = (
+        extract_stream_events(agent_msg)
+        + extract_stream_events(tool_res_msg)
+        + extract_stream_events(git_msg)
+    )
+    assert [e["event"] for e in evts] == ["thinking", "tool_call", "tool_result", "gitinfo"]
+
+    formatted = [format_stream_event_for_pro(e) for e in evts]
+    assert formatted[0] == ("info", "  [thinking] **Checking tests** Running pytest now.")
+    assert formatted[1] == ("info", "  [tool: bash] $ uv run pytest -v")
+    assert formatted[2] == ("info", "  [result: ok] 31 passed in 0.12s")
+    assert formatted[3] == ("info", "  [git] ~/workspace/china-cities-esri (main) now at abc1234")
+
+
+def test_ask_shelley_via_coder_streams_events_live(tmp_path: Path) -> None:
+    import io
+
+    fake_coder = tmp_path / "coder"
+    fake_coder.write_text("#!/bin/sh\n", encoding="utf-8")
+
+    stream_lines = "\n".join(
+        [
+            json.dumps({"event": "thinking", "seq": 10, "text": "Inspecting repo"}),
+            json.dumps({"event": "tool_call", "seq": 10, "tool": "bash", "summary": "$ pytest"}),
+            json.dumps({"event": "done", "conversation_id": "c42GDDY", "reply": "All good!"}),
+        ]
+    )
+
+    class _FakePopen:
+        def __init__(self, *args, **kwargs) -> None:
+            self.stdin = io.StringIO()
+            self.stdout = io.StringIO(stream_lines + "\n")
+            self.stderr = io.StringIO("")
+            self.returncode = 0
+
+        def wait(self, timeout=None) -> int:
+            return 0
+
+        def kill(self) -> None:
+            return None
+
+    seen: list[dict] = []
+    with patch("china_cities_esri.shelley_bridge.subprocess.Popen", _FakePopen):
+        resp = ask_shelley_via_coder(
+            prompt="status?",
+            conversation_id="c42GDDY",
+            coder_exe=str(fake_coder),
+            on_event=seen.append,
+        )
+
+    assert resp == ShelleyResponse(conversation_id="c42GDDY", reply="All good!")
+    assert [e["event"] for e in seen] == ["thinking", "tool_call"]

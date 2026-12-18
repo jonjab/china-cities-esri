@@ -7,6 +7,8 @@ import os
 import shutil
 import subprocess
 import sys
+import threading
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
@@ -122,6 +124,31 @@ def _subprocess_kwargs() -> dict[str, Any]:
     return {}
 
 
+def format_stream_event_for_pro(evt: dict[str, Any]) -> tuple[str, str] | None:
+    """Format a streaming event into `(level, line)` for ArcGIS Pro messages."""
+    kind = evt.get("event")
+    if kind == "thinking":
+        txt = str(evt.get("text") or "").strip()
+        return ("info", f"  [thinking] {txt}") if txt else None
+    if kind == "tool_call":
+        tool = str(evt.get("tool") or "tool")
+        summary = str(evt.get("summary") or tool)
+        return ("info", f"  [tool: {tool}] {summary}")
+    if kind == "tool_result":
+        is_err = bool(evt.get("error"))
+        summary = str(evt.get("summary") or "")
+        tag = "result: ERROR" if is_err else "result: ok"
+        level = "warning" if is_err else "info"
+        return (level, f"  [{tag}] {summary}" if summary else f"  [{tag}]")
+    if kind == "agent_note":
+        txt = str(evt.get("text") or "").strip()
+        return ("info", f"  [note] {txt}") if txt else None
+    if kind == "gitinfo":
+        txt = str(evt.get("text") or "").strip()
+        return ("info", f"  [git] {txt}") if txt else None
+    return None
+
+
 def ask_shelley_via_coder(
     *,
     prompt: str,
@@ -131,9 +158,11 @@ def ask_shelley_via_coder(
     shelley_bin: str = DEFAULT_SHELLEY_BIN,
     timeout: int = 180,
     coder_exe: str = "coder",
+    on_event: Callable[[dict[str, Any]], None] | None = None,
 ) -> ShelleyResponse:
     """Send a prompt to Shelley via `coder ssh` and wait for the reply."""
     resolved_coder = find_coder_exe(coder_exe)
+    streaming = on_event is not None
     payload = json.dumps(
         {
             "prompt": prompt,
@@ -141,6 +170,7 @@ def ask_shelley_via_coder(
             "cwd": remote_cwd,
             "shelley_bin": shelley_bin,
             "timeout": timeout,
+            "stream": streaming,
         }
     )
 
@@ -155,28 +185,105 @@ def ask_shelley_via_coder(
         "-m",
         "china_cities_esri.remote_runner",
     ]
-    proc = subprocess.run(
+
+    if not streaming:
+        proc = subprocess.run(
+            cmd,
+            input=payload,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            timeout=timeout + 30,
+            check=False,
+            **_subprocess_kwargs(),
+        )
+        if proc.returncode != 0:
+            detail = proc.stderr.strip() or proc.stdout.strip() or f"exit code {proc.returncode}"
+            raise RuntimeError(f"`coder ssh {workspace}` failed: {detail}")
+
+        stdout_lines = [line.strip() for line in proc.stdout.splitlines() if line.strip()]
+        if not stdout_lines:
+            raise RuntimeError("No output returned from remote Shelley runner.")
+
+        data = json.loads(stdout_lines[-1])
+        return ShelleyResponse(
+            conversation_id=str(data["conversation_id"]),
+            reply=str(data["reply"]),
+        )
+
+    proc_p = subprocess.Popen(
         cmd,
-        input=payload,
-        capture_output=True,
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
         text=True,
         encoding="utf-8",
-        timeout=timeout + 30,
-        check=False,
+        bufsize=1,
         **_subprocess_kwargs(),
     )
-    if proc.returncode != 0:
-        detail = proc.stderr.strip() or proc.stdout.strip() or f"exit code {proc.returncode}"
+    stderr_lines: list[str] = []
+
+    def _drain_stderr() -> None:
+        if proc_p.stderr is None:
+            return
+        stderr_lines.extend(proc_p.stderr)
+
+    stderr_thread = threading.Thread(target=_drain_stderr, daemon=True)
+    stderr_thread.start()
+
+    timed_out = threading.Event()
+
+    def _kill_on_timeout() -> None:
+        timed_out.set()
+        proc_p.kill()
+
+    timer = threading.Timer(timeout + 30, _kill_on_timeout)
+    timer.start()
+
+    done_data: dict[str, Any] | None = None
+    last_json: dict[str, Any] | None = None
+    stream_error: str | None = None
+
+    try:
+        if proc_p.stdin is not None:
+            proc_p.stdin.write(payload)
+            proc_p.stdin.close()
+
+        if proc_p.stdout is not None:
+            for raw_line in proc_p.stdout:
+                stripped = raw_line.strip()
+                if not stripped:
+                    continue
+                evt = json.loads(stripped)
+                last_json = evt
+                kind = evt.get("event")
+                if kind == "done":
+                    done_data = evt
+                elif kind == "error":
+                    stream_error = str(evt.get("error") or "Shelley returned an error")
+                elif kind is not None and on_event is not None:
+                    on_event(evt)
+
+        rc = proc_p.wait(timeout=10)
+    finally:
+        timer.cancel()
+        stderr_thread.join(timeout=2)
+
+    if timed_out.is_set():
+        raise TimeoutError(f"Timed out after {timeout + 30}s waiting for `{workspace}`")
+    if stream_error:
+        raise RuntimeError(stream_error)
+    if rc != 0:
+        detail = "".join(stderr_lines).strip() or f"exit code {rc}"
         raise RuntimeError(f"`coder ssh {workspace}` failed: {detail}")
 
-    stdout_lines = [line.strip() for line in proc.stdout.splitlines() if line.strip()]
-    if not stdout_lines:
-        raise RuntimeError("No output returned from remote Shelley runner.")
+    final_data = done_data or last_json
+    if not final_data or "reply" not in final_data:
+        raise RuntimeError("No final reply returned from remote Shelley runner.")
 
-    data = json.loads(stdout_lines[-1])
     return ShelleyResponse(
-        conversation_id=str(data["conversation_id"]),
-        reply=str(data["reply"]),
+        conversation_id=str(final_data["conversation_id"]),
+        reply=str(final_data["reply"]),
     )
 
 
