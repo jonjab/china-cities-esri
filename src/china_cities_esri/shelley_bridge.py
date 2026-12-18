@@ -24,6 +24,18 @@ class ShelleyResponse:
     reply: str
 
 
+@dataclass(frozen=True)
+class GitPullResult:
+    output: str
+    before_head: str
+    after_head: str
+    changed_files: list[str]
+
+    @property
+    def updated(self) -> bool:
+        return bool(self.before_head and self.after_head and self.before_head != self.after_head)
+
+
 def collect_current_pro_context(arcpy: Any) -> str:
     """Summarize the open ArcGIS Pro project (`CURRENT`) into plain text."""
     lines: list[str] = []
@@ -187,20 +199,47 @@ def append_chat_log(
         fh.write(entry)
 
 
-def git_pull_repo(repo_root: Path) -> str:
-    """Run `git pull --ff-only` in `repo_root` and return combined output."""
-    proc = subprocess.run(
-        ["git", "-C", str(repo_root), "pull", "--ff-only"],
+def _run_git(repo_root: Path, *args: str) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(
+        ["git", "-C", str(repo_root), *args],
         capture_output=True,
         text=True,
         encoding="utf-8",
         check=False,
         **_subprocess_kwargs(),
     )
-    out = (proc.stdout + "\n" + proc.stderr).strip()
-    if proc.returncode != 0:
+
+
+def git_pull_repo_detailed(repo_root: Path) -> GitPullResult:
+    """Run `git pull --ff-only` and report changed files between before/after HEAD."""
+    before_proc = _run_git(repo_root, "rev-parse", "HEAD")
+    before_head = before_proc.stdout.strip() if before_proc.returncode == 0 else ""
+
+    pull_proc = _run_git(repo_root, "pull", "--ff-only")
+    out = (pull_proc.stdout + "\n" + pull_proc.stderr).strip() or "Already up to date."
+    if pull_proc.returncode != 0:
         raise RuntimeError(f"git pull failed: {out}")
-    return out or "Already up to date."
+
+    after_proc = _run_git(repo_root, "rev-parse", "HEAD")
+    after_head = after_proc.stdout.strip() if after_proc.returncode == 0 else ""
+
+    changed_files: list[str] = []
+    if before_head and after_head and before_head != after_head:
+        diff_proc = _run_git(repo_root, "diff", "--name-only", before_head, after_head)
+        if diff_proc.returncode == 0:
+            changed_files = [line.strip() for line in diff_proc.stdout.splitlines() if line.strip()]
+
+    return GitPullResult(
+        output=out,
+        before_head=before_head,
+        after_head=after_head,
+        changed_files=changed_files,
+    )
+
+
+def git_pull_repo(repo_root: Path) -> str:
+    """Run `git pull --ff-only` in `repo_root` and return combined output."""
+    return git_pull_repo_detailed(repo_root).output
 
 
 def resolve_default_workspace(param_value: str | None) -> str:

@@ -39,7 +39,7 @@ def _load_bridge():
 
 def _load_map_tools():
     _ensure_src_on_path()
-    import china_cities_esri.map_tools as map_tools
+    from china_cities_esri import map_tools
 
     return importlib.reload(map_tools)
 
@@ -118,6 +118,15 @@ class AskShelley:
         )
         p_save_log.value = True
 
+        p_auto_pull = arcpy.Parameter(
+            displayName="Auto-Pull Updates from GitHub After Reply",
+            name="auto_pull",
+            datatype="GPBoolean",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_auto_pull.value = True
+
         p_reply = arcpy.Parameter(
             displayName="Reply Text",
             name="reply_text",
@@ -133,6 +142,7 @@ class AskShelley:
             p_workspace,
             p_timeout,
             p_save_log,
+            p_auto_pull,
             p_reply,
         ]
 
@@ -154,6 +164,7 @@ class AskShelley:
         workspace = bridge.resolve_default_workspace(parameters[3].valueAsText)
         timeout = int(parameters[4].value or 180)
         save_to_log = bool(parameters[5].value)
+        auto_pull = bool(parameters[6].value)
 
         pro_ctx = None
         if include_ctx:
@@ -178,15 +189,54 @@ class AskShelley:
             messages.addMessage(line)
         messages.addMessage("--- End Reply ---")
 
+        repo_root = _repo_root()
         if save_to_log:
-            log_path = _repo_root() / "project" / "shelley_chat_log.md"
+            log_path = repo_root / "project" / "shelley_chat_log.md"
             bridge.append_chat_log(log_path, prompt=raw_prompt, response=resp)
             messages.addMessage(f"Saved exchange to: {log_path}")
 
-        parameters[6].value = resp.reply
+        if auto_pull:
+            try:
+                pull_res = bridge.git_pull_repo_detailed(repo_root)
+                if pull_res.updated:
+                    messages.addMessage(
+                        f"Auto-pulled updates from GitHub ({len(pull_res.changed_files)} file(s)):"
+                    )
+                    for rel_f in pull_res.changed_files:
+                        messages.addMessage(f"  - {rel_f}")
+                    if "toolboxes/shelley_tools.pyt" in pull_res.changed_files:
+                        _try_refresh_toolbox(messages)
+                else:
+                    messages.addMessage("GitHub check: repository is already up to date.")
+            except (RuntimeError, OSError) as exc:
+                messages.addWarningMessage(f"Auto-pull skipped/failed: {exc}")
+
+        parameters[7].value = resp.reply
 
     def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
         return
+
+
+def _try_refresh_toolbox(messages) -> None:
+    """Best-effort refresh when `shelley_tools.pyt` itself changed on disk."""
+    pyt_path = _repo_root() / "toolboxes" / "shelley_tools.pyt"
+    try:
+        arcpy.ImportToolbox(str(pyt_path))
+    except (AttributeError, RuntimeError, OSError):
+        pass
+
+    try:
+        aprx = arcpy.mp.ArcGISProject("CURRENT")
+        if hasattr(aprx, "updateToolboxes") and hasattr(aprx, "toolboxes"):
+            aprx.updateToolboxes(list(aprx.toolboxes), True)
+    except (AttributeError, RuntimeError, OSError):
+        pass
+
+    messages.addWarningMessage(
+        "toolboxes/shelley_tools.pyt was updated. ArcGIS Pro does not expose an ArcPy "
+        "RefreshCatalog() API for the Catalog pane—if you added/renamed tools or parameters, "
+        "right-click shelley_tools.pyt -> Refresh in Catalog to update the tool list."
+    )
 
 
 class GitPullRepo:

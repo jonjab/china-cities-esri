@@ -18,6 +18,7 @@ from china_cities_esri.shelley_bridge import (
     ask_shelley_via_coder,
     build_prompt,
     collect_current_pro_context,
+    git_pull_repo_detailed,
 )
 
 
@@ -199,9 +200,11 @@ def test_pyt_toolbox_parses_and_builds_parameters(monkeypatch: pytest.MonkeyPatc
 
     ask_tool = mod.AskShelley()
     params = ask_tool.getParameterInfo()
-    assert len(params) == 7
+    assert len(params) == 8
     assert params[0].name == "prompt"
     assert params[1].value == "c42GDDY"
+    assert params[6].name == "auto_pull"
+    assert params[6].value is True
 
     # Simulate ArcGIS Pro clearing custom sys.path entries before execute()
     src_dir = str(pyt_path.resolve().parent.parent / "src")
@@ -211,3 +214,26 @@ def test_pyt_toolbox_parses_and_builds_parameters(monkeypatch: pytest.MonkeyPatc
 
     reloaded = mod._load_bridge()
     assert hasattr(reloaded, "ask_shelley_via_coder")
+
+
+def test_git_pull_repo_detailed_detects_changed_files(tmp_path: Path) -> None:
+    responses = [
+        types.SimpleNamespace(returncode=0, stdout="aaa111\n", stderr=""),
+        types.SimpleNamespace(returncode=0, stdout="Updating aaa111..bbb222\n", stderr=""),
+        types.SimpleNamespace(returncode=0, stdout="bbb222\n", stderr=""),
+        types.SimpleNamespace(
+            returncode=0,
+            stdout="src/china_cities_esri/map_tools.py\ntoolboxes/shelley_tools.pyt\n",
+            stderr="",
+        ),
+    ]
+    with patch("china_cities_esri.shelley_bridge.subprocess.run", side_effect=responses):
+        res = git_pull_repo_detailed(tmp_path)
+
+    assert res.updated is True
+    assert res.before_head == "aaa111"
+    assert res.after_head == "bbb222"
+    assert res.changed_files == [
+        "src/china_cities_esri/map_tools.py",
+        "toolboxes/shelley_tools.pyt",
+    ]
