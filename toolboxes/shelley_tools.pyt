@@ -56,6 +56,7 @@ class Toolbox:
             AddGeoreferencedScans,
             SortRastersByExtent,
             CreateRasterBoundingBoxes,
+            RenameAndSortLayersByYear,
         ]
 
 
@@ -602,6 +603,85 @@ class CreateRasterBoundingBoxes:
             messages.addWarningMessage(warn)
 
         parameters[4].value = res.fc_path
+
+    def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+
+class RenameAndSortLayersByYear:
+    """Prefix layers with their year and sort no-year on top, then latest-to-earliest."""
+
+    def __init__(self) -> None:
+        self.label = "Rename and Sort Layers by Year"
+        self.description = (
+            "Prefix each map layer name with the year it already contains, move layers "
+            "without a year to the top, and sort dated layers from latest to earliest."
+        )
+        self.canRunInBackground = False
+
+    def getParameterInfo(self) -> list[arcpy.Parameter]:
+        p_map = arcpy.Parameter(
+            displayName="Map Name (optional, defaults to active/first map)",
+            name="map_name",
+            datatype="GPString",
+            parameterType="Optional",
+            direction="Input",
+        )
+
+        p_save = arcpy.Parameter(
+            displayName="Save Project (.aprx) Afterward",
+            name="save_project",
+            datatype="GPBoolean",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_save.value = True
+
+        p_count = arcpy.Parameter(
+            displayName="Renamed Layer Count",
+            name="renamed_count",
+            datatype="GPLong",
+            parameterType="Derived",
+            direction="Output",
+        )
+
+        return [p_map, p_save, p_count]
+
+    def isLicensed(self) -> bool:
+        return True
+
+    def updateParameters(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def updateMessages(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def execute(self, parameters: list[arcpy.Parameter], messages) -> None:
+        map_tools = _load_map_tools()
+        map_name = (parameters[0].valueAsText or "").strip() or None
+        save_project = bool(parameters[1].value)
+
+        aprx = arcpy.mp.ArcGISProject("CURRENT")
+        res = map_tools.rename_and_sort_layers_by_year(
+            aprx,
+            map_name=map_name,
+            save_if_disk=save_project,
+            arcpy=arcpy,
+        )
+
+        messages.addMessage(
+            f"Map '{res.map_name}': renamed {len(res.renamed)} layer(s); "
+            f"{len(res.no_year_layers)} layer(s) without a year moved to top; "
+            f"{len(res.dated_layers)} dated layer(s) sorted latest -> earliest."
+        )
+        for old, new in res.renamed[:10]:
+            messages.addMessage(f"  {old} -> {new}")
+        if len(res.renamed) > 10:
+            messages.addMessage(f"  ... and {len(res.renamed) - 10} more renamed.")
+        for warn in res.warnings:
+            messages.addWarningMessage(warn)
+
+        parameters[2].value = len(res.renamed)
 
     def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
         return

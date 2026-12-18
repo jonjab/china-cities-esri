@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import math
 import os
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -110,6 +111,122 @@ class BBoxResult:
     skipped_layers: list[str] = field(default_factory=list)
     saved: bool = False
     warnings: list[str] = field(default_factory=list)
+
+
+@dataclass
+class YearSortResult:
+    map_name: str
+    renamed: list[tuple[str, str]] = field(default_factory=list)
+    no_year_layers: list[str] = field(default_factory=list)
+    dated_layers: list[tuple[str, str]] = field(default_factory=list)
+    saved: bool = False
+    warnings: list[str] = field(default_factory=list)
+
+
+_YEAR_PATTERN = re.compile(r"(?<!\d)(1[89]\d{2}|20\d{2}|1[89]\dx|20\dx)(?!\d)", re.IGNORECASE)
+
+
+def extract_year_from_name(name: str) -> tuple[str, int] | None:
+    """Extract `(year_label, sort_value)` from a layer name, or None if no year exists.
+
+    Handles 4-digit years (`1800`–`2099`) even before scale suffixes like `1989x1.5`,
+    plus decade placeholders such as `199x` (sorted at `1990`).
+    """
+    matches = _YEAR_PATTERN.findall(name)
+    if not matches:
+        return None
+    raw = matches[0].lower()
+    if raw.endswith("x"):
+        return raw, int(raw[:-1] + "0")
+    return raw, int(raw)
+
+
+def _reorder_layers(target_map: Any, all_layers: list[Any], ordered_layers: list[Any]) -> None:
+    """Reorder `ordered_layers` to the top of `target_map`, leaving others below."""
+    if not ordered_layers:
+        return
+    live = list(all_layers)
+    first = ordered_layers[0]
+    if _layer_id(live[0]) != _layer_id(first):
+        target_map.moveLayer(live[0], first, "BEFORE")
+        live.remove(first)
+        live.insert(0, first)
+
+    for i in range(1, len(ordered_layers)):
+        ref_lyr = ordered_layers[i - 1]
+        mov_lyr = ordered_layers[i]
+        ref_idx = live.index(ref_lyr)
+        mov_idx = live.index(mov_lyr)
+        if mov_idx != ref_idx + 1:
+            target_map.moveLayer(ref_lyr, mov_lyr, "AFTER")
+            live.remove(mov_lyr)
+            new_ref_idx = live.index(ref_lyr)
+            live.insert(new_ref_idx + 1, mov_lyr)
+
+
+def rename_and_sort_layers_by_year(
+    aprx: Any,
+    *,
+    map_name: str | None = None,
+    save_if_disk: bool = True,
+    arcpy: Any = None,
+) -> YearSortResult:
+    """Prefix layer names with their embedded year and sort no-year on top, then latest-to-earliest."""
+    arcpy_err = getattr(arcpy, "ExecuteError", RuntimeError) if arcpy is not None else RuntimeError
+    handled = (arcpy_err, AttributeError, RuntimeError, OSError, ValueError)
+
+    target_map = _resolve_target_map(aprx, map_name)
+    all_layers = list(target_map.listLayers() or [])
+    result = YearSortResult(map_name=target_map.name)
+
+    no_year: list[tuple[int, Any]] = []
+    dated: list[tuple[int, str, int, Any]] = []
+
+    for idx, lyr in enumerate(all_layers):
+        # Leave basemap layers at the bottom and skip nested group-child layers
+        if getattr(lyr, "isBasemapLayer", False):
+            continue
+        lyr_name = str(getattr(lyr, "name", "(unnamed)"))
+        long_name = str(getattr(lyr, "longName", lyr_name) or lyr_name)
+        if "\\" in long_name and long_name != lyr_name:
+            continue
+
+        parsed = extract_year_from_name(lyr_name)
+        if parsed is None:
+            no_year.append((idx, lyr))
+            result.no_year_layers.append(lyr_name)
+            continue
+
+        year_label, sort_year = parsed
+        prefix = f"{year_label}_"
+        if lyr_name.lower().startswith(prefix) or lyr_name.lower().startswith(f"{year_label} "):
+            new_name = lyr_name
+        else:
+            new_name = f"{prefix}{lyr_name}"
+            try:
+                lyr.name = new_name
+                result.renamed.append((lyr_name, new_name))
+            except handled as exc:
+                result.warnings.append(f"Could not rename '{lyr_name}': {exc}")
+                new_name = lyr_name
+
+        dated.append((sort_year, new_name.lower(), idx, lyr))
+
+    # Dated layers sorted latest -> earliest, tie-broken alphabetically
+    dated.sort(key=lambda item: (-item[0], item[1], item[2]))
+    result.dated_layers = [(str(getattr(item[3], "name", "")), item[1]) for item in dated]
+
+    ordered_layers = [item[1] for item in no_year] + [item[3] for item in dated]
+    _reorder_layers(target_map, all_layers, ordered_layers)
+
+    if save_if_disk and not getattr(aprx, "isReadOnly", False):
+        try:
+            aprx.save()
+            result.saved = True
+        except handled as exc:
+            result.warnings.append(f"Could not auto-save APRX: {exc}")
+
+    return result
 
 
 def _extent_area_deg2(ext: Any, arcpy: Any = None) -> float:
@@ -393,23 +510,7 @@ def sort_map_rasters_by_extent(
         (str(getattr(item[2], "name", "(unnamed)")), item[0]) for item in sortable
     ]
 
-    live = list(all_layers)
-    first = ordered_layers[0]
-    if _layer_id(live[0]) != _layer_id(first):
-        target_map.moveLayer(live[0], first, "BEFORE")
-        live.remove(first)
-        live.insert(0, first)
-
-    for i in range(1, len(ordered_layers)):
-        ref_lyr = ordered_layers[i - 1]
-        mov_lyr = ordered_layers[i]
-        ref_idx = live.index(ref_lyr)
-        mov_idx = live.index(mov_lyr)
-        if mov_idx != ref_idx + 1:
-            target_map.moveLayer(ref_lyr, mov_lyr, "AFTER")
-            live.remove(mov_lyr)
-            new_ref_idx = live.index(ref_lyr)
-            live.insert(new_ref_idx + 1, mov_lyr)
+    _reorder_layers(target_map, all_layers, ordered_layers)
 
     if save_if_disk and not getattr(aprx, "isReadOnly", False):
         try:

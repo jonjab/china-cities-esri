@@ -6,7 +6,9 @@ from china_cities_esri.map_tools import (
     GeorefRaster,
     add_rasters_to_map,
     create_raster_bounding_boxes,
+    extract_year_from_name,
     find_georeferenced_rasters,
+    rename_and_sort_layers_by_year,
     resolve_agsl_scans_dir,
     sort_map_rasters_by_extent,
 )
@@ -384,3 +386,83 @@ def test_create_raster_bounding_boxes_creates_fc_and_symbolizes_green(tmp_path: 
     assert top_layer.symbology.renderer.symbol.color == {"RGB": [0, 0, 0, 0]}
     assert top_layer.symbology.renderer.symbol.outlineColor == {"RGB": [0, 255, 0, 100]}
     assert top_layer.symbology.renderer.symbol.outlineWidth == 10.0
+
+
+def test_extract_year_from_name_handles_edge_cases() -> None:
+    assert extract_year_from_name("yangzhou_1989.jpg") == ("1989", 1989)
+    assert extract_year_from_name("jinan__flattened_1989x1.5.png") == ("1989", 1989)
+    assert extract_year_from_name("shijiazhuang_a_2005_2x.png") == ("2005", 2005)
+    assert extract_year_from_name("zhengzhou_199x.png") == ("199x", 1990)
+    assert extract_year_from_name("hotan_2.png") is None
+    assert extract_year_from_name("zhili_prov_trans2x.png") is None
+    assert extract_year_from_name("agsl_scans_bboxes") is None
+
+
+def test_rename_and_sort_layers_by_year() -> None:
+    class _Layer:
+        def __init__(self, name: str, *, basemap: bool = False) -> None:
+            self.name = name
+            self.longName = name
+            self.isBasemapLayer = basemap
+
+    class _Map:
+        def __init__(self, name: str, layers: list[_Layer]) -> None:
+            self.name = name
+            self._layers = layers
+
+        def listLayers(self):
+            return list(self._layers)
+
+        def moveLayer(self, ref: _Layer, mov: _Layer, pos: str) -> None:
+            self._layers.remove(mov)
+            idx = self._layers.index(ref)
+            self._layers.insert(idx if pos == "BEFORE" else idx + 1, mov)
+
+    class _Aprx:
+        def __init__(self, m: _Map) -> None:
+            self.activeMap = m
+            self.isReadOnly = False
+            self.saved = False
+
+        def listMaps(self, wildcard: str = "*"):
+            return [self.activeMap]
+
+        def save(self) -> None:
+            self.saved = True
+
+    layers = [
+        _Layer("wuhan_1915.jpg"),
+        _Layer("zhili_detail.png"),
+        _Layer("xian_2000.png"),
+        _Layer("zhengzhou_199x.png"),
+        _Layer("jinan__flattened_1989x1.5.png"),
+        _Layer("agsl_scans_bboxes"),
+        _Layer("World Topographic Map", basemap=True),
+    ]
+    m = _Map("agsl_scans_georeferenced", layers)
+    aprx = _Aprx(m)
+
+    res = rename_and_sort_layers_by_year(aprx)
+    assert res.saved is True
+    assert [lyr.name for lyr in m.listLayers()] == [
+        "zhili_detail.png",
+        "agsl_scans_bboxes",
+        "2000_xian_2000.png",
+        "199x_zhengzhou_199x.png",
+        "1989_jinan__flattened_1989x1.5.png",
+        "1915_wuhan_1915.jpg",
+        "World Topographic Map",
+    ]
+
+    # Running a second time is idempotent (no double year prefixes)
+    res2 = rename_and_sort_layers_by_year(aprx)
+    assert res2.renamed == []
+    assert [lyr.name for lyr in m.listLayers()] == [
+        "zhili_detail.png",
+        "agsl_scans_bboxes",
+        "2000_xian_2000.png",
+        "199x_zhengzhou_199x.png",
+        "1989_jinan__flattened_1989x1.5.png",
+        "1915_wuhan_1915.jpg",
+        "World Topographic Map",
+    ]
