@@ -37,13 +37,20 @@ def _load_bridge():
     return importlib.reload(bridge)
 
 
+def _load_map_tools():
+    _ensure_src_on_path()
+    import china_cities_esri.map_tools as map_tools
+
+    return importlib.reload(map_tools)
+
+
 class Toolbox:
     """ArcGIS Pro Python Toolbox container."""
 
     def __init__(self) -> None:
         self.label = "Shelley Tools"
         self.alias = "shelley_tools"
-        self.tools = [AskShelley, GitPullRepo]
+        self.tools = [AskShelley, GitPullRepo, AddGeoreferencedScans]
 
 
 class AskShelley:
@@ -217,6 +224,117 @@ class GitPullRepo:
         for line in out.splitlines():
             messages.addMessage(line)
         parameters[0].value = out
+
+    def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+
+class AddGeoreferencedScans:
+    """Discover georeferenced rasters in `agsl_scans` and add them to a map in CURRENT."""
+
+    def __init__(self) -> None:
+        self.label = "Add Georeferenced Scans to Map"
+        self.description = (
+            "Find all georeferenced rasters under urban_form/agsl_scans and add them "
+            "to a new (or existing) map in the open ArcGIS Pro project."
+        )
+        self.canRunInBackground = False
+
+    def getParameterInfo(self) -> list[arcpy.Parameter]:
+        p_map = arcpy.Parameter(
+            displayName="Target Map Name",
+            name="map_name",
+            datatype="GPString",
+            parameterType="Required",
+            direction="Input",
+        )
+        p_map.value = "agsl_scans_georeferenced"
+
+        p_dir = arcpy.Parameter(
+            displayName="Scans Folder (optional, defaults to urban_form/agsl_scans)",
+            name="scan_dir",
+            datatype="DEFolder",
+            parameterType="Optional",
+            direction="Input",
+        )
+
+        p_open = arcpy.Parameter(
+            displayName="Open Map View When Finished",
+            name="open_view",
+            datatype="GPBoolean",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_open.value = True
+
+        p_save = arcpy.Parameter(
+            displayName="Save Project (.aprx) Afterward",
+            name="save_project",
+            datatype="GPBoolean",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_save.value = True
+
+        p_count = arcpy.Parameter(
+            displayName="Layers Added",
+            name="added_count",
+            datatype="GPLong",
+            parameterType="Derived",
+            direction="Output",
+        )
+
+        return [p_map, p_dir, p_open, p_save, p_count]
+
+    def isLicensed(self) -> bool:
+        return True
+
+    def updateParameters(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def updateMessages(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def execute(self, parameters: list[arcpy.Parameter], messages) -> None:
+        map_tools = _load_map_tools()
+        map_name = (parameters[0].valueAsText or "agsl_scans_georeferenced").strip()
+        explicit_dir_str = (parameters[1].valueAsText or "").strip()
+        open_view = bool(parameters[2].value)
+        save_project = bool(parameters[3].value)
+
+        aprx = arcpy.mp.ArcGISProject("CURRENT")
+        aprx_path = Path(aprx.filePath)
+        scan_dir = map_tools.resolve_agsl_scans_dir(
+            aprx_path,
+            explicit_dir=Path(explicit_dir_str) if explicit_dir_str else None,
+        )
+        if not scan_dir.is_dir():
+            raise NotADirectoryError(f"Scans folder not found: {scan_dir}")
+
+        messages.addMessage(f"Scanning for georeferenced rasters in: {scan_dir}")
+        rasters = map_tools.find_georeferenced_rasters(scan_dir, arcpy)
+        messages.addMessage(f"Found {len(rasters)} georeferenced raster(s).")
+
+        result = map_tools.add_rasters_to_map(
+            aprx,
+            rasters,
+            map_name=map_name,
+            open_view=open_view,
+            save_if_disk=save_project,
+            arcpy=arcpy,
+        )
+
+        action = "Created" if result.created_map else "Updated"
+        messages.addMessage(
+            f"{action} map '{result.map_name}': added {len(result.added)}, "
+            f"already present {len(result.skipped_existing)}, failed {len(result.failed)}."
+        )
+        for raster, err in result.failed:
+            messages.addWarningMessage(f"Failed to add {raster.rel_path}: {err}")
+        for warn in result.warnings:
+            messages.addWarningMessage(warn)
+
+        parameters[4].value = len(result.added)
 
     def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
         return
