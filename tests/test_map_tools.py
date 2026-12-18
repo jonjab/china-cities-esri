@@ -7,6 +7,7 @@ from china_cities_esri.map_tools import (
     add_rasters_to_map,
     find_georeferenced_rasters,
     resolve_agsl_scans_dir,
+    sort_map_rasters_by_extent,
 )
 
 
@@ -119,3 +120,97 @@ def test_resolve_agsl_scans_dir(tmp_path: Path) -> None:
     aprx.write_bytes(b"")
 
     assert resolve_agsl_scans_dir(aprx) == scans.resolve()
+    assert resolve_agsl_scans_dir(aprx) == scans.resolve()
+
+
+def test_sort_map_rasters_by_extent_puts_smallest_on_top_largest_on_bottom() -> None:
+    class _Extent:
+        def __init__(self, xmin: float, ymin: float, xmax: float, ymax: float) -> None:
+            self.XMin = xmin
+            self.YMin = ymin
+            self.XMax = xmax
+            self.YMax = ymax
+
+        def projectAs(self, sr):
+            return self
+
+    class _Layer:
+        def __init__(self, name: str, ds: str, *, basemap: bool = False) -> None:
+            self.name = name
+            self.longName = name
+            self.dataSource = ds
+            self.isBasemapLayer = basemap
+            self.isWebLayer = basemap
+            self.isGroupLayer = False
+            self.isRasterLayer = not basemap
+
+        def supports(self, prop: str) -> bool:
+            return prop == "DATASOURCE"
+
+    class _Map:
+        def __init__(self, name: str, layers: list[_Layer]) -> None:
+            self.name = name
+            self._layers = layers
+
+        def listLayers(self):
+            return list(self._layers)
+
+        def moveLayer(self, ref: _Layer, mov: _Layer, pos: str) -> None:
+            self._layers.remove(mov)
+            ref_idx = self._layers.index(ref)
+            if pos == "BEFORE":
+                self._layers.insert(ref_idx, mov)
+            elif pos == "AFTER":
+                self._layers.insert(ref_idx + 1, mov)
+            else:
+                raise AssertionError(f"Unexpected pos: {pos}")
+
+    class _Aprx:
+        def __init__(self, m: _Map) -> None:
+            self.activeMap = m
+            self.isReadOnly = False
+            self.saved = False
+
+        def listMaps(self, wildcard: str = "*"):
+            return [self.activeMap]
+
+        def save(self) -> None:
+            self.saved = True
+
+    class _FakeArcpy:
+        ExecuteError = RuntimeError
+
+        @staticmethod
+        def SpatialReference(code: int):
+            return code
+
+        @staticmethod
+        def Describe(path: str):
+            extents = {
+                "big.tif": _Extent(100.0, 20.0, 120.0, 40.0),  # 20x20 deg
+                "med.tif": _Extent(104.0, 30.0, 106.0, 32.0),  # 2x2 deg
+                "tiny.png": _Extent(104.0, 30.6, 104.1, 30.7),  # 0.1x0.1 deg
+            }
+
+            class _D:
+                extent = extents[path]
+
+            return _D()
+
+    layers = [
+        _Layer("big", "big.tif"),
+        _Layer("tiny", "tiny.png"),
+        _Layer("med", "med.tif"),
+        _Layer("World Topographic Map", "https://cdn.arcgis.com/topo", basemap=True),
+    ]
+    m = _Map("agsl_scans_georeferenced", layers)
+    aprx = _Aprx(m)
+
+    res = sort_map_rasters_by_extent(aprx, arcpy=_FakeArcpy())
+    assert res.saved is True
+    assert [lyr.name for lyr in m.listLayers()] == [
+        "tiny",
+        "med",
+        "big",
+        "World Topographic Map",
+    ]

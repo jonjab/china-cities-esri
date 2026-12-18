@@ -50,7 +50,7 @@ class Toolbox:
     def __init__(self) -> None:
         self.label = "Shelley Tools"
         self.alias = "shelley_tools"
-        self.tools = [AskShelley, GitPullRepo, AddGeoreferencedScans]
+        self.tools = [AskShelley, GitPullRepo, AddGeoreferencedScans, SortRastersByExtent]
 
 
 class AskShelley:
@@ -335,6 +335,85 @@ class AddGeoreferencedScans:
             messages.addWarningMessage(warn)
 
         parameters[4].value = len(result.added)
+
+    def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+
+class SortRastersByExtent:
+    """Sort raster layers in a map so smallest extents are on top and largest on bottom."""
+
+    def __init__(self) -> None:
+        self.label = "Sort Raster Layers by Extent"
+        self.description = (
+            "Order raster layers in the active (or named) map from smallest extent on top "
+            "to largest extent on bottom so all rasters remain visible."
+        )
+        self.canRunInBackground = False
+
+    def getParameterInfo(self) -> list[arcpy.Parameter]:
+        p_map = arcpy.Parameter(
+            displayName="Map Name (optional, defaults to active map)",
+            name="map_name",
+            datatype="GPString",
+            parameterType="Optional",
+            direction="Input",
+        )
+
+        p_save = arcpy.Parameter(
+            displayName="Save Project (.aprx) Afterward",
+            name="save_project",
+            datatype="GPBoolean",
+            parameterType="Optional",
+            direction="Input",
+        )
+        p_save.value = True
+
+        p_count = arcpy.Parameter(
+            displayName="Sorted Layer Count",
+            name="sorted_count",
+            datatype="GPLong",
+            parameterType="Derived",
+            direction="Output",
+        )
+
+        return [p_map, p_save, p_count]
+
+    def isLicensed(self) -> bool:
+        return True
+
+    def updateParameters(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def updateMessages(self, parameters: list[arcpy.Parameter]) -> None:
+        return
+
+    def execute(self, parameters: list[arcpy.Parameter], messages) -> None:
+        map_tools = _load_map_tools()
+        map_name = (parameters[0].valueAsText or "").strip() or None
+        save_project = bool(parameters[1].value)
+
+        aprx = arcpy.mp.ArcGISProject("CURRENT")
+        res = map_tools.sort_map_rasters_by_extent(
+            aprx,
+            map_name=map_name,
+            save_if_disk=save_project,
+            arcpy=arcpy,
+        )
+
+        messages.addMessage(
+            f"Sorted {len(res.sorted_layers)} raster layer(s) in '{res.map_name}' "
+            "(smallest on top -> largest on bottom)."
+        )
+        if res.sorted_layers:
+            messages.addMessage(f"  Top (smallest): {res.sorted_layers[0][0]}")
+            messages.addMessage(f"  Bottom (largest): {res.sorted_layers[-1][0]}")
+        for skipped in res.skipped_layers:
+            messages.addMessage(f"  Left unchanged (non-raster/no extent): {skipped}")
+        for warn in res.warnings:
+            messages.addWarningMessage(warn)
+
+        parameters[2].value = len(res.sorted_layers)
 
     def postExecute(self, parameters: list[arcpy.Parameter]) -> None:
         return

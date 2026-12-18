@@ -195,7 +195,7 @@ def test_pyt_toolbox_parses_and_builds_parameters(monkeypatch: pytest.MonkeyPatc
 
     tb = mod.Toolbox()
     assert tb.label == "Shelley Tools"
-    assert len(tb.tools) == 3
+    assert len(tb.tools) == 4
 
     ask_tool = mod.AskShelley()
     params = ask_tool.getParameterInfo()
