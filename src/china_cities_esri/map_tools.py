@@ -334,23 +334,32 @@ def create_raster_bounding_boxes(
         raise ValueError("Project has no default geodatabase configured.")
 
     fc_path = os.path.join(str(default_gdb), fc_name)
-    if arcpy.Exists(fc_path):
-        arcpy.management.Delete(fc_path)
-
     sr_4326 = arcpy.SpatialReference(4326)
-    created = arcpy.management.CreateFeatureclass(
-        str(default_gdb),
-        fc_name,
-        "POLYGON",
-        spatial_reference=sr_4326,
-    )
-    fc_out = str(created.getOutput(0)) if hasattr(created, "getOutput") else str(created)
+    warnings: list[str] = []
+    recreate = True
 
-    arcpy.management.AddField(fc_out, "layer_name", "TEXT", field_length=255)
-    arcpy.management.AddField(fc_out, "source_path", "TEXT", field_length=500)
-    arcpy.management.AddField(fc_out, "crs_name", "TEXT", field_length=255)
-    arcpy.management.AddField(fc_out, "epsg", "LONG")
-    arcpy.management.AddField(fc_out, "area_deg2", "DOUBLE")
+    if arcpy.Exists(fc_path):
+        try:
+            arcpy.management.Delete(fc_path)
+        except handled:
+            recreate = False
+            arcpy.management.DeleteRows(fc_path)
+
+    if recreate:
+        created = arcpy.management.CreateFeatureclass(
+            str(default_gdb),
+            fc_name,
+            "POLYGON",
+            spatial_reference=sr_4326,
+        )
+        fc_out = str(created.getOutput(0)) if hasattr(created, "getOutput") else str(created)
+        arcpy.management.AddField(fc_out, "layer_name", "TEXT", field_length=255)
+        arcpy.management.AddField(fc_out, "source_path", "TEXT", field_length=500)
+        arcpy.management.AddField(fc_out, "crs_name", "TEXT", field_length=255)
+        arcpy.management.AddField(fc_out, "epsg", "LONG")
+        arcpy.management.AddField(fc_out, "area_deg2", "DOUBLE")
+    else:
+        fc_out = fc_path
 
     skipped: list[str] = []
     rows_to_insert: list[tuple[Any, str, str, str, int | None, float]] = []
@@ -380,9 +389,30 @@ def create_raster_bounding_boxes(
                 skipped.append(lyr_name)
                 continue
             raster_sr = getattr(desc, "spatialReference", None)
-            _, sr_name, epsg = has_defined_spatial_reference(desc)
-            ring = arcpy.Array(
+            has_sr, sr_name, epsg = has_defined_spatial_reference(desc)
+            if not has_sr or raster_sr is None:
+                skipped.append(lyr_name)
+                warnings.append(f"Skipped '{lyr_name}': spatial reference is Unknown/undefined.")
+                continue
+
+            xmin, ymin = float(ext.XMin), float(ext.YMin)
+            xmax, ymax = float(ext.XMax), float(ext.YMax)
+            if not all(math.isfinite(v) for v in (xmin, ymin, xmax, ymax)):
+                skipped.append(lyr_name)
+                warnings.append(f"Skipped '{lyr_name}': non-finite extent coordinates.")
+                continue
+
+            pt = getattr(arcpy, "Point", None)
+            pts = (
                 [
+                    pt(xmin, ymin),
+                    pt(xmax, ymin),
+                    pt(xmax, ymax),
+                    pt(xmin, ymax),
+                    pt(xmin, ymin),
+                ]
+                if pt is not None
+                else [
                     ext.lowerLeft,
                     ext.lowerRight,
                     ext.upperRight,
@@ -390,22 +420,49 @@ def create_raster_bounding_boxes(
                     ext.lowerLeft,
                 ]
             )
-            poly = arcpy.Polygon(ring, raster_sr) if raster_sr is not None else arcpy.Polygon(ring)
-            if raster_sr is not None and getattr(raster_sr, "factoryCode", None) != 4326:
+            ring = arcpy.Array(pts)
+            poly = arcpy.Polygon(ring, raster_sr)
+            if getattr(raster_sr, "factoryCode", None) != 4326:
                 poly = poly.projectAs(sr_4326)
+
+            pext = getattr(poly, "extent", None)
+            if pext is not None:
+                px0, py0 = float(pext.XMin), float(pext.YMin)
+                px1, py1 = float(pext.XMax), float(pext.YMax)
+                if not (
+                    all(math.isfinite(v) for v in (px0, py0, px1, py1))
+                    and -180.001 <= px0 <= 180.001
+                    and -180.001 <= px1 <= 180.001
+                    and -90.001 <= py0 <= 90.001
+                    and -90.001 <= py1 <= 90.001
+                ):
+                    skipped.append(lyr_name)
+                    warnings.append(
+                        f"Skipped '{lyr_name}': projected bounds out of WGS84 range "
+                        f"({px0:.4f}, {py0:.4f}, {px1:.4f}, {py1:.4f})."
+                    )
+                    continue
+
             area = _extent_area_deg2(ext, arcpy=arcpy)
             rows_to_insert.append(
                 (poly, lyr_name[:255], str(ds)[:500], sr_name[:255], epsg, float(area))
             )
-        except handled:
+        except handled as exc:
             skipped.append(lyr_name)
+            warnings.append(f"Skipped '{lyr_name}': {exc}")
 
+    inserted_count = 0
     with arcpy.da.InsertCursor(
         fc_out,
         ["SHAPE@", "layer_name", "source_path", "crs_name", "epsg", "area_deg2"],
     ) as cursor:
         for row in rows_to_insert:
-            cursor.insertRow(row)
+            try:
+                cursor.insertRow(row)
+                inserted_count += 1
+            except handled as exc:
+                skipped.append(row[1])
+                warnings.append(f"Failed to insert bounding box for '{row[1]}': {exc}")
 
     # Reuse existing layer pointing to fc_out if present, else add it
     bbox_layer = None
@@ -438,7 +495,6 @@ def create_raster_bounding_boxes(
     ):
         target_map.moveLayer(current_layers[0], bbox_layer, "BEFORE")
 
-    warnings: list[str] = []
     try:
         sym = bbox_layer.symbology
         if hasattr(sym, "updateRenderer"):
@@ -462,7 +518,7 @@ def create_raster_bounding_boxes(
         map_name=target_map.name,
         fc_path=fc_out,
         layer_name=str(getattr(bbox_layer, "name", fc_name)),
-        feature_count=len(rows_to_insert),
+        feature_count=inserted_count,
         skipped_layers=skipped,
         saved=saved,
         warnings=warnings,

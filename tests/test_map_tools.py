@@ -388,6 +388,191 @@ def test_create_raster_bounding_boxes_creates_fc_and_symbolizes_green(tmp_path: 
     assert top_layer.symbology.renderer.symbol.outlineWidth == 10.0
 
 
+def test_create_raster_bounding_boxes_skips_unknown_and_out_of_bounds_rasters(
+    tmp_path: Path,
+) -> None:
+    gdb_path = tmp_path / "hello_world.gdb"
+    gdb_path.mkdir()
+
+    class _SR:
+        def __init__(self, code: int, name: str) -> None:
+            self.factoryCode = code
+            self.name = name
+
+    class _Extent:
+        def __init__(self, xmin: float, ymin: float, xmax: float, ymax: float) -> None:
+            self.XMin = xmin
+            self.YMin = ymin
+            self.XMax = xmax
+            self.YMax = ymax
+            self.lowerLeft = (xmin, ymin)
+            self.lowerRight = (xmax, ymin)
+            self.upperRight = (xmax, ymax)
+            self.upperLeft = (xmin, ymax)
+
+    class _Polygon:
+        def __init__(self, ring, sr=None) -> None:
+            self.ring = ring
+            self.sr = sr
+            xs = [p[0] for p in ring]
+            ys = [p[1] for p in ring]
+            self.extent = _Extent(min(xs), min(ys), max(xs), max(ys))
+
+        def projectAs(self, target_sr):
+            return _Polygon(self.ring, target_sr)
+
+    class _Symbology:
+        class _R:
+            class _S:
+                color = None
+                outlineColor = None
+                outlineWidth = None
+
+            symbol = _S()
+
+        renderer = _R()
+
+        def updateRenderer(self, _name: str) -> None:
+            return None
+
+    class _Layer:
+        def __init__(self, name: str, ds: str) -> None:
+            self.name = name
+            self.longName = name
+            self.dataSource = ds
+            self.isBasemapLayer = False
+            self.isWebLayer = False
+            self.isGroupLayer = False
+            self.isRasterLayer = True
+            self.symbology = _Symbology()
+
+        def supports(self, prop: str) -> bool:
+            return prop == "DATASOURCE"
+
+    class _Map:
+        def __init__(self, name: str, layers: list[_Layer]) -> None:
+            self.name = name
+            self._layers = layers
+
+        def listLayers(self):
+            return list(self._layers)
+
+        def addDataFromPath(self, path: str) -> _Layer:
+            lyr = _Layer(Path(path).name, path)
+            self._layers.append(lyr)
+            return lyr
+
+        def moveLayer(self, ref: _Layer, mov: _Layer, pos: str) -> None:
+            self._layers.remove(mov)
+            idx = self._layers.index(ref)
+            self._layers.insert(idx if pos == "BEFORE" else idx + 1, mov)
+
+    class _Aprx:
+        def __init__(self, m: _Map) -> None:
+            self.activeMap = m
+            self.defaultGeodatabase = str(gdb_path)
+            self.isReadOnly = False
+
+        def listMaps(self, wildcard: str = "*"):
+            return [self.activeMap]
+
+        def save(self) -> None:
+            return None
+
+    inserted_rows: list[tuple] = []
+    deleted_rows = False
+
+    class _InsertCursor:
+        def __init__(self, fc, fields) -> None:
+            self.fc = fc
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args) -> None:
+            return None
+
+        def insertRow(self, row) -> None:
+            inserted_rows.append(tuple(row))
+
+    class _Management:
+        @staticmethod
+        def Delete(path: str) -> None:
+            raise RuntimeError("Schema lock")
+
+        @staticmethod
+        def DeleteRows(path: str) -> None:
+            nonlocal deleted_rows
+            deleted_rows = True
+
+        @staticmethod
+        def CreateFeatureclass(*args, **kwargs):
+            raise AssertionError("Should use DeleteRows when Delete hits a lock")
+
+        @staticmethod
+        def AddField(*args, **kwargs) -> None:
+            return None
+
+    class _FakeArcpy:
+        ExecuteError = RuntimeError
+        management = _Management()
+
+        class da:
+            InsertCursor = _InsertCursor
+
+        @staticmethod
+        def Exists(path: str) -> bool:
+            return True
+
+        @staticmethod
+        def SpatialReference(code: int):
+            return _SR(code, f"EPSG_{code}")
+
+        @staticmethod
+        def Point(x: float, y: float):
+            return (x, y)
+
+        @staticmethod
+        def Array(items):
+            return list(items)
+
+        @staticmethod
+        def Polygon(ring, sr=None):
+            return _Polygon(ring, sr)
+
+        @staticmethod
+        def Describe(path: str):
+            class _D:
+                pass
+
+            d = _D()
+            if "unknown" in path:
+                d.extent = _Extent(0.0, -5000.0, 5000.0, 0.0)
+                d.spatialReference = _SR(0, "Unknown")
+            elif "oob" in path:
+                d.extent = _Extent(400000.0, 3500000.0, 410000.0, 3510000.0)
+                d.spatialReference = _SR(4326, "GCS_WGS_1984")
+            else:
+                d.extent = _Extent(104.0, 30.6, 104.1, 30.7)
+                d.spatialReference = _SR(4326, "GCS_WGS_1984")
+            return d
+
+    m = _Map(
+        "cities",
+        [
+            _Layer("unknown_scan.png", "C:/scans/unknown.png"),
+            _Layer("oob_scan.tif", "C:/scans/oob.tif"),
+            _Layer("good_scan.tif", "C:/scans/good.tif"),
+        ],
+    )
+    res = create_raster_bounding_boxes(_Aprx(m), arcpy=_FakeArcpy())
+    assert deleted_rows is True
+    assert res.feature_count == 1
+    assert inserted_rows[0][1] == "good_scan.tif"
+    assert any("unknown_scan.png" in w for w in res.warnings)
+    assert any("oob_scan.tif" in w for w in res.warnings)
+
+
 def test_extract_year_from_name_handles_edge_cases() -> None:
     assert extract_year_from_name("yangzhou_1989.jpg") == ("1989", 1989)
     assert extract_year_from_name("jinan__flattened_1989x1.5.png") == ("1989", 1989)
