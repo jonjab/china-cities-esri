@@ -3,18 +3,35 @@
 from __future__ import annotations
 
 import importlib
+import inspect
 import sys
 from pathlib import Path
 
 import arcpy  # type: ignore[import-not-found]
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-SRC_DIR = REPO_ROOT / "src"
-if str(SRC_DIR) not in sys.path:
-    sys.path.insert(0, str(SRC_DIR))
+
+def _repo_root() -> Path:
+    try:
+        anchor = Path(__file__)
+    except NameError:
+        anchor = Path(inspect.getfile(Toolbox))
+    return anchor.resolve().parent.parent
+
+
+def _ensure_src_on_path() -> Path:
+    src_dir = _repo_root() / "src"
+    src_str = str(src_dir)
+    if src_str not in sys.path:
+        sys.path.insert(0, src_str)
+    importlib.invalidate_caches()
+    return src_dir
+
+
+_ensure_src_on_path()
 
 
 def _load_bridge():
+    _ensure_src_on_path()
     import china_cities_esri.shelley_bridge as bridge
 
     return importlib.reload(bridge)
@@ -155,7 +172,7 @@ class AskShelley:
         messages.addMessage("--- End Reply ---")
 
         if save_to_log:
-            log_path = REPO_ROOT / "project" / "shelley_chat_log.md"
+            log_path = _repo_root() / "project" / "shelley_chat_log.md"
             bridge.append_chat_log(log_path, prompt=raw_prompt, response=resp)
             messages.addMessage(f"Saved exchange to: {log_path}")
 
@@ -194,8 +211,9 @@ class GitPullRepo:
 
     def execute(self, parameters: list[arcpy.Parameter], messages) -> None:
         bridge = _load_bridge()
-        messages.addMessage(f"Running git pull in {REPO_ROOT}...")
-        out = bridge.git_pull_repo(REPO_ROOT)
+        repo_root = _repo_root()
+        messages.addMessage(f"Running git pull in {repo_root}...")
+        out = bridge.git_pull_repo(repo_root)
         for line in out.splitlines():
             messages.addMessage(line)
         parameters[0].value = out

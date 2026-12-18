@@ -202,3 +202,12 @@ def test_pyt_toolbox_parses_and_builds_parameters(monkeypatch: pytest.MonkeyPatc
     assert len(params) == 7
     assert params[0].name == "prompt"
     assert params[1].value == "c42GDDY"
+
+    # Simulate ArcGIS Pro clearing custom sys.path entries before execute()
+    src_dir = str(pyt_path.resolve().parent.parent / "src")
+    monkeypatch.setattr(sys, "path", [p for p in sys.path if p != src_dir])
+    monkeypatch.delitem(sys.modules, "china_cities_esri.shelley_bridge", raising=False)
+    monkeypatch.delitem(sys.modules, "china_cities_esri", raising=False)
+
+    reloaded = mod._load_bridge()
+    assert hasattr(reloaded, "ask_shelley_via_coder")

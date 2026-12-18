@@ -6,6 +6,7 @@ import json
 import os
 import shutil
 import subprocess
+import sys
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
@@ -73,6 +74,42 @@ def build_prompt(user_prompt: str, pro_context: str | None = None) -> str:
     return f"{cleaned}\n\n<arcgis_pro_context>\n{pro_context}\n</arcgis_pro_context>"
 
 
+def find_coder_exe(coder_exe: str = "coder") -> str:
+    """Locate the `coder` CLI executable across PATH and common Windows install paths."""
+    found = shutil.which(coder_exe)
+    if found:
+        return found
+    explicit = Path(coder_exe)
+    if explicit.exists():
+        return str(explicit)
+
+    if sys.platform == "win32":
+        local_app = os.environ.get("LOCALAPPDATA", "")
+        prog_files = os.environ.get("ProgramFiles", "")
+        user_prof = os.environ.get("USERPROFILE", "")
+        candidates = [
+            Path(local_app) / "Programs" / "Coder" / "coder.exe" if local_app else None,
+            Path(local_app) / "Coder" / "coder.exe" if local_app else None,
+            Path(local_app) / "Microsoft" / "WinGet" / "Links" / "coder.exe" if local_app else None,
+            Path(prog_files) / "Coder" / "coder.exe" if prog_files else None,
+            Path(user_prof) / "scoop" / "shims" / "coder.exe" if user_prof else None,
+            Path(user_prof) / ".local" / "bin" / "coder.exe" if user_prof else None,
+        ]
+        for cand in candidates:
+            if cand is not None and cand.exists():
+                return str(cand)
+
+    raise FileNotFoundError(
+        f"Could not find `{coder_exe}` on PATH. Install Coder CLI and run `coder login`."
+    )
+
+
+def _subprocess_kwargs() -> dict[str, Any]:
+    if sys.platform == "win32":
+        return {"creationflags": getattr(subprocess, "CREATE_NO_WINDOW", 0)}
+    return {}
+
+
 def ask_shelley_via_coder(
     *,
     prompt: str,
@@ -84,6 +121,7 @@ def ask_shelley_via_coder(
     coder_exe: str = "coder",
 ) -> ShelleyResponse:
     """Send a prompt to Shelley via `coder ssh` and wait for the reply."""
+    resolved_coder = find_coder_exe(coder_exe)
     payload = json.dumps(
         {
             "prompt": prompt,
@@ -95,7 +133,7 @@ def ask_shelley_via_coder(
     )
 
     cmd = [
-        coder_exe,
+        resolved_coder,
         "ssh",
         workspace,
         "--",
@@ -105,10 +143,6 @@ def ask_shelley_via_coder(
         "-m",
         "china_cities_esri.remote_runner",
     ]
-    if shutil.which(coder_exe) is None and not Path(coder_exe).exists():
-        raise FileNotFoundError(
-            f"Could not find `{coder_exe}` on PATH. Install Coder CLI and run `coder login`."
-        )
     proc = subprocess.run(
         cmd,
         input=payload,
@@ -117,6 +151,7 @@ def ask_shelley_via_coder(
         encoding="utf-8",
         timeout=timeout + 30,
         check=False,
+        **_subprocess_kwargs(),
     )
     if proc.returncode != 0:
         detail = proc.stderr.strip() or proc.stdout.strip() or f"exit code {proc.returncode}"
@@ -160,6 +195,7 @@ def git_pull_repo(repo_root: Path) -> str:
         text=True,
         encoding="utf-8",
         check=False,
+        **_subprocess_kwargs(),
     )
     out = (proc.stdout + "\n" + proc.stderr).strip()
     if proc.returncode != 0:
